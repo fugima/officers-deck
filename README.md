@@ -3,7 +3,7 @@
 A 3D starship bridge simulator that runs in the browser, on a computer, a tablet or a phone: walk the decks, fly the FTL
 Cruiser, visit the dojo.
 
-**Play: https://fugima.github.io/officers-deck/** (build 5)
+**Play: https://fugima.github.io/officers-deck/** (build 6)
 
 - **On a phone or tablet** (iPhone and iPad with Safari, Android with Chrome): the left thumb walks, the right one looks
   round, a tap picks a person. Upright or flat. For the whole screen on an iPhone: ⋯ or Share, then *Add to Home Screen*.
