@@ -2,14 +2,106 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>AGENTIC OS — OFFICER'S DECK [3D SIM]</title>
-    <script type="module" crossorigin src="./assets/index-DmNen7WF.js"></script>
-    <link rel="modulepreload" crossorigin href="./assets/three-core-BpfxzgBs.js">
-    <link rel="stylesheet" crossorigin href="./assets/index-RVDGLBLV.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover, interactive-widget=resizes-visual" />
+    <meta name="theme-color" content="#070d14" />
+    <meta name="description" content="Walk the decks of a ship at sea, fly her star cruiser, visit the dojo." />
+    <title>Officers' Deck</title>
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" type="image/png" sizes="48x48" href="./icons/favicon-48.png" />
+    <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
+    <style>
+html,
+body {
+  margin: 0;
+  background: #070d14;
+}
+/* From here on a copy of src/styles/start.css (startCover.test.ts keeps the two alike) */
+.start-cover {
+  position: absolute;
+  inset: 0;
+  z-index: 100;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  padding: 24px;
+  background: #070d14;
+  color: #e9f3f8;
+  font: 15px/1.45 "Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
+  text-align: center;
+  touch-action: none;
+  -webkit-user-select: none;
+  user-select: none;
+  cursor: default;
+}
+.start-mark {
+  width: 104px;
+  height: 104px;
+}
+.start-name {
+  margin: 18px 0 22px;
+  font: 600 27px/1.1 Bahnschrift, "DIN Alternate", "Roboto Condensed", sans-serif-condensed, "Segoe UI", system-ui, sans-serif;
+  letter-spacing: 0.02em;
+}
+.start-bar {
+  position: relative;
+  width: min(264px, 70%);
+  height: 6px;
+  overflow: hidden;
+  border-radius: 3px;
+  background: #1b2d3c;
+}
+.start-bar i,
+.start-bar b {
+  position: absolute;
+  inset: 0;
+}
+.start-bar i {
+  background: #43ecff;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.35s ease-out;
+}
+.start-bar b {
+  background: linear-gradient(90deg, transparent, rgba(233, 243, 248, 0.55), transparent);
+  animation: start-glide 1.8s linear infinite;
+}
+.start-line {
+  min-height: 22px;
+  margin: 14px 0 0;
+  color: #a8bfcc;
+}
+@keyframes start-glide {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(100%);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .start-bar b {
+    animation: none;
+    opacity: 0;
+  }
+}
+/* --- end of the copy --- */
+#cover {
+  position: fixed;
+}
+    </style>
+    <script type="module" crossorigin src="./assets/index-CYZCAuh9.js"></script>
     <meta name="robots" content="noindex">
   </head>
   <body>
+    <div id="cover" class="start-cover">
+      <img class="start-mark" alt="" width="104" height="104" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3CclipPath id='c'%3E%3Crect width='512' height='512' rx='112'/%3E%3C/clipPath%3E%3Cg clip-path='url(%23c)'%3E%3Cpath fill='%230a1826' d='M0 0h512v512H0z'/%3E%3Cpath d='M-20 330Q256 190 532 330V540H-20z' fill='%230f3145' stroke='%2343ecff' stroke-width='24'/%3E%3Cpath fill='%23e9f3f8' d='M256 120l132 392H256z'/%3E%3Cpath fill='%2393afc0' d='M256 120L124 512h132z'/%3E%3Ccircle cx='256' cy='356' r='34' fill='%23ffb454'/%3E%3C/g%3E%3C/svg%3E" />
+      <div class="start-name">Officers' Deck</div>
+      <div class="start-bar"><i></i><b></b></div>
+      <p class="start-line">Loading the ship</p>
+    </div>
     <div id="root"></div>
+    <noscript><style>.start-bar, .start-line { display: none; }</style><p style="position: fixed; z-index: 101; inset: auto 24px 20%; color: #a8bfcc; font-family: sans-serif; text-align: center">The ship needs JavaScript, which is switched off in this browser.</p></noscript>
   </body>
 </html>

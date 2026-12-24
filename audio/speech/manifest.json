@@ -1,0 +1,1218 @@
+{
+  "vega_boarding_atmo": {
+    "hash": "6d2bd8fbadcb86ea",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-AvaMultilingualNeural",
+    "speaker": "vega",
+    "bytes": 79296
+  },
+  "vega_boarding_orbit": {
+    "hash": "e859befd0b24a38c",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-AvaMultilingualNeural",
+    "speaker": "vega",
+    "bytes": 78528
+  },
+  "vega_seat_active": {
+    "hash": "0dc0bf30c1f509fe",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-AvaMultilingualNeural",
+    "speaker": "vega",
+    "bytes": 54720
+  },
+  "vega_seat_passive": {
+    "hash": "dc76ed5ab29ed506",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-AvaMultilingualNeural",
+    "speaker": "vega",
+    "bytes": 58560
+  },
+  "vega_stand_conn": {
+    "hash": "06bd4712e19638d1",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-AvaMultilingualNeural",
+    "speaker": "vega",
+    "bytes": 28992
+  },
+  "vega_stand_autonav": {
+    "hash": "72b4c65dcc195ae3",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-AvaMultilingualNeural",
+    "speaker": "vega",
+    "bytes": 29760
+  },
+  "vega_stand_passive": {
+    "hash": "dfaf70e6404b1c71",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-AvaMultilingualNeural",
+    "speaker": "vega",
+    "bytes": 41472
+  },
+  "vega_copilot_active": {
+    "hash": "cec167654a7d2393",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-AvaMultilingualNeural",
+    "speaker": "vega",
+    "bytes": 39552
+  },
+  "vega_copilot_passive": {
+    "hash": "de39866576c21044",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-AvaMultilingualNeural",
+    "speaker": "vega",
+    "bytes": 29952
+  },
+  "vega_manual_override": {
+    "hash": "0c1ed6024146cf89",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-AvaMultilingualNeural",
+    "speaker": "vega",
+    "bytes": 26688
+  },
+  "vega_all_stop": {
+    "hash": "f47e5cf26680083e",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-AvaMultilingualNeural",
+    "speaker": "vega",
+    "bytes": 35520
+  },
+  "vega_beam_return": {
+    "hash": "c5668d621a09e273",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-AvaMultilingualNeural",
+    "speaker": "vega",
+    "bytes": 51840
+  },
+  "vega_beam_station": {
+    "hash": "28e381e98834b9a5",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-AvaMultilingualNeural",
+    "speaker": "vega",
+    "bytes": 37248
+  },
+  "vega_autonav_engaged": {
+    "hash": "4776669980fe7c1b",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-AvaMultilingualNeural",
+    "speaker": "vega",
+    "bytes": 33792
+  },
+  "vega_arrived_boat": {
+    "hash": "74e794258dee1e66",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-AvaMultilingualNeural",
+    "speaker": "vega",
+    "bytes": 39936
+  },
+  "vega_landed_selene": {
+    "hash": "68404fa10c4ef16e",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-AvaMultilingualNeural",
+    "speaker": "vega",
+    "bytes": 42624
+  },
+  "vega_combat_zone": {
+    "hash": "ec64467ba2f92439",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-AvaMultilingualNeural",
+    "speaker": "vega",
+    "bytes": 27840
+  },
+  "vega_auto_retreat": {
+    "hash": "9aa5f049d1b22940",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-AvaMultilingualNeural",
+    "speaker": "vega",
+    "bytes": 48192
+  },
+  "vega_orbit_reached": {
+    "hash": "3c16e60e0dc6eeeb",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-AvaMultilingualNeural",
+    "speaker": "vega",
+    "bytes": 44160
+  },
+  "vega_atmo_entry": {
+    "hash": "c2e7420dfb574109",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-AvaMultilingualNeural",
+    "speaker": "vega",
+    "bytes": 38016
+  },
+  "vega_terrain_pullup": {
+    "hash": "1e3698b750be8725",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-AvaMultilingualNeural",
+    "speaker": "vega",
+    "bytes": 24768
+  },
+  "vega_water_cushion": {
+    "hash": "2384045aaadee8b5",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-AvaMultilingualNeural",
+    "speaker": "vega",
+    "bytes": 28800
+  },
+  "vega_ftl_engaged": {
+    "hash": "2f28c99d2d54f068",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-AvaMultilingualNeural",
+    "speaker": "vega",
+    "bytes": 28800
+  },
+  "vega_ftl_inhibited": {
+    "hash": "4adf62e1616cbbbc",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-AvaMultilingualNeural",
+    "speaker": "vega",
+    "bytes": 49152
+  },
+  "vega_ftl_override": {
+    "hash": "c32034c1f22af221",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-AvaMultilingualNeural",
+    "speaker": "vega",
+    "bytes": 43008
+  },
+  "vega_ftl_disengaged": {
+    "hash": "58c16eb7006e072c",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-AvaMultilingualNeural",
+    "speaker": "vega",
+    "bytes": 19584
+  },
+  "vega_ftl_autodrop": {
+    "hash": "0fe48bdb9dbe42f1",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-AvaMultilingualNeural",
+    "speaker": "vega",
+    "bytes": 30528
+  },
+  "vega_proximity_gov": {
+    "hash": "6e29df4b676ba4f8",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-AvaMultilingualNeural",
+    "speaker": "vega",
+    "bytes": 35136
+  },
+  "vega_autonav_disengaged": {
+    "hash": "1bd2dfdfab0fd83b",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-AvaMultilingualNeural",
+    "speaker": "vega",
+    "bytes": 30144
+  },
+  "vega_arrived_generic": {
+    "hash": "68be43da8c103f4b",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-AvaMultilingualNeural",
+    "speaker": "vega",
+    "bytes": 36864
+  },
+  "vega_arrived_core": {
+    "hash": "8bef178b165df2b2",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-AvaMultilingualNeural",
+    "speaker": "vega",
+    "bytes": 44736
+  },
+  "vega_amph_on": {
+    "hash": "21635285cb615109",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-AvaMultilingualNeural",
+    "speaker": "vega",
+    "bytes": 50304
+  },
+  "vega_amph_on_wet": {
+    "hash": "2f0d341369f73b32",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-AvaMultilingualNeural",
+    "speaker": "vega",
+    "bytes": 35904
+  },
+  "vega_amph_off": {
+    "hash": "86f60f6dc4175396",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-AvaMultilingualNeural",
+    "speaker": "vega",
+    "bytes": 30912
+  },
+  "vega_blowing_ballast": {
+    "hash": "c23e8996b4d4fa8d",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-AvaMultilingualNeural",
+    "speaker": "vega",
+    "bytes": 38976
+  },
+  "vega_splash_cut": {
+    "hash": "f18e1d1364aca203",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-AvaMultilingualNeural",
+    "speaker": "vega",
+    "bytes": 32064
+  },
+  "vega_surfaced": {
+    "hash": "79526823ce680ad0",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-AvaMultilingualNeural",
+    "speaker": "vega",
+    "bytes": 22272
+  },
+  "vega_depth_1km": {
+    "hash": "4a1eeab4824d7ac4",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-AvaMultilingualNeural",
+    "speaker": "vega",
+    "bytes": 32640
+  },
+  "vega_depth_6km": {
+    "hash": "0b6b8a20d2bb66a2",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-AvaMultilingualNeural",
+    "speaker": "vega",
+    "bytes": 43584
+  },
+  "vega_core_sight": {
+    "hash": "76526a757404ce81",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-AvaMultilingualNeural",
+    "speaker": "vega",
+    "bytes": 38208
+  },
+  "vega_core_contact": {
+    "hash": "12f717af2cad8bb3",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-AvaMultilingualNeural",
+    "speaker": "vega",
+    "bytes": 43584
+  },
+  "vega_core_cushion": {
+    "hash": "5c2109f4b390b92b",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-AvaMultilingualNeural",
+    "speaker": "vega",
+    "bytes": 35520
+  },
+  "vega_shield_water": {
+    "hash": "de2f20a9cb25c50e",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-AvaMultilingualNeural",
+    "speaker": "vega",
+    "bytes": 24000
+  },
+  "vega_shield_core": {
+    "hash": "f8da2c7964086d1b",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-AvaMultilingualNeural",
+    "speaker": "vega",
+    "bytes": 26688
+  },
+  "vega_shield_incoming": {
+    "hash": "466b50d30cdb9bde",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-AvaMultilingualNeural",
+    "speaker": "vega",
+    "bytes": 21504
+  },
+  "vega_shield_bandits": {
+    "hash": "59a2cc24236aa9ad",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-AvaMultilingualNeural",
+    "speaker": "vega",
+    "bytes": 21504
+  },
+  "vega_shield_debris": {
+    "hash": "fcbb1bf6f5b89190",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-AvaMultilingualNeural",
+    "speaker": "vega",
+    "bytes": 37632
+  },
+  "vega_shield_leviathan": {
+    "hash": "4e674bb0cfd0ed97",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-AvaMultilingualNeural",
+    "speaker": "vega",
+    "bytes": 24000
+  },
+  "vega_shield_solar": {
+    "hash": "7fd49d6aeea68fe0",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-AvaMultilingualNeural",
+    "speaker": "vega",
+    "bytes": 47232
+  },
+  "vega_shield_solar_off": {
+    "hash": "a55545b6ed46ff15",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-AvaMultilingualNeural",
+    "speaker": "vega",
+    "bytes": 31872
+  },
+  "vega_shield_down": {
+    "hash": "cc6cef584dfa4b1f",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-AvaMultilingualNeural",
+    "speaker": "vega",
+    "bytes": 29184
+  },
+  "vega_shield_restored": {
+    "hash": "026a67230e10a5b7",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-AvaMultilingualNeural",
+    "speaker": "vega",
+    "bytes": 21312
+  },
+  "vega_dolphins": {
+    "hash": "dd01706aff193d63",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-AvaMultilingualNeural",
+    "speaker": "vega",
+    "bytes": 35136
+  },
+  "vega_dolphin_leap": {
+    "hash": "144acfa34727ef02",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-AvaMultilingualNeural",
+    "speaker": "vega",
+    "bytes": 41472
+  },
+  "vega_whale_blow": {
+    "hash": "dfcf54c67df39c2f",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-AvaMultilingualNeural",
+    "speaker": "vega",
+    "bytes": 34944
+  },
+  "vega_whale_under": {
+    "hash": "394ea12aefcdc34e",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-AvaMultilingualNeural",
+    "speaker": "vega",
+    "bytes": 39168
+  },
+  "vega_whale_breach": {
+    "hash": "d05d80d2d3b714f3",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-AvaMultilingualNeural",
+    "speaker": "vega",
+    "bytes": 38976
+  },
+  "vega_leviathan": {
+    "hash": "410db10ad943c561",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-AvaMultilingualNeural",
+    "speaker": "vega",
+    "bytes": 35712
+  },
+  "vega_abyssal_ray": {
+    "hash": "de3bbfb21d2b9fcf",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-AvaMultilingualNeural",
+    "speaker": "vega",
+    "bytes": 34752
+  },
+  "vega_deep_close": {
+    "hash": "bb0a6973d343a8b4",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-AvaMultilingualNeural",
+    "speaker": "vega",
+    "bytes": 27456
+  },
+  "vega_int_hostile": {
+    "hash": "1af7fce2203b0c17",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-AvaMultilingualNeural",
+    "speaker": "vega",
+    "bytes": 37056
+  },
+  "vega_int_aggressive": {
+    "hash": "ada8c722213ade8f",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-AvaMultilingualNeural",
+    "speaker": "vega",
+    "bytes": 46656
+  },
+  "vega_int_total_war": {
+    "hash": "194d6c59d5b15145",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-AvaMultilingualNeural",
+    "speaker": "vega",
+    "bytes": 56064
+  },
+  "tac_battle_on": {
+    "hash": "64713c58387e08aa",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-GB-HollieNeural",
+    "speaker": "tactical",
+    "bytes": 54720
+  },
+  "tac_battle_off": {
+    "hash": "07c7eddd324e1cf6",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-GB-HollieNeural",
+    "speaker": "tactical",
+    "bytes": 33216
+  },
+  "tac_radar_contact": {
+    "hash": "687b7c684bbc7a8b",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-GB-HollieNeural",
+    "speaker": "tactical",
+    "bytes": 59136
+  },
+  "tac_bandits_ftl": {
+    "hash": "75282ebd7b8ddabc",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-GB-HollieNeural",
+    "speaker": "tactical",
+    "bytes": 44544
+  },
+  "tac_missile_boat": {
+    "hash": "783b4844c18520bc",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-GB-HollieNeural",
+    "speaker": "tactical",
+    "bytes": 43776
+  },
+  "tac_missile_ftl": {
+    "hash": "9701b13d631825f6",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-GB-HollieNeural",
+    "speaker": "tactical",
+    "bytes": 24960
+  },
+  "tac_hunt_warning": {
+    "hash": "c7c25e74382f24bc",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-GB-HollieNeural",
+    "speaker": "tactical",
+    "bytes": 35328
+  },
+  "tac_raid_over": {
+    "hash": "513efae26a9c8503",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-GB-HollieNeural",
+    "speaker": "tactical",
+    "bytes": 33984
+  },
+  "tac_ally_repair": {
+    "hash": "e208aca019300db1",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-GB-HollieNeural",
+    "speaker": "tactical",
+    "bytes": 33024
+  },
+  "tac_gantry_lock": {
+    "hash": "a5c226d1273b6539",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-GB-HollieNeural",
+    "speaker": "tactical",
+    "bytes": 45120
+  },
+  "tac_dark_alert": {
+    "hash": "a6520b78185ce08d",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-GB-HollieNeural",
+    "speaker": "tactical",
+    "bytes": 52224
+  },
+  "tac_suit_overload": {
+    "hash": "293b86a499307e09",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-GB-HollieNeural",
+    "speaker": "tactical",
+    "bytes": 40896
+  },
+  "tac_depot_blast": {
+    "hash": "7ef16275c494c0d5",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-GB-HollieNeural",
+    "speaker": "tactical",
+    "bytes": 49152
+  },
+  "tac_runway_kill": {
+    "hash": "13baab5a8ac51b58",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-GB-HollieNeural",
+    "speaker": "tactical",
+    "bytes": 33216
+  },
+  "off_cap_deck_comms": {
+    "hash": "e02ef673f6752012",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-AriaNeural",
+    "speaker": "comms",
+    "bytes": 36672
+  },
+  "off_cap_bridge_comms": {
+    "hash": "4dd49505845ec1cd",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-AriaNeural",
+    "speaker": "comms",
+    "bytes": 28608
+  },
+  "off_welcome_comms": {
+    "hash": "8026faa593348c78",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-AriaNeural",
+    "speaker": "comms",
+    "bytes": 21696
+  },
+  "off_aye_ready_comms": {
+    "hash": "bf2e5ebaa0ea3452",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-AriaNeural",
+    "speaker": "comms",
+    "bytes": 28992
+  },
+  "off_aye_console_comms": {
+    "hash": "307eaa3b5e249f5d",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-AriaNeural",
+    "speaker": "comms",
+    "bytes": 25920
+  },
+  "off_aye_slack_comms": {
+    "hash": "95bf5ae0bca636ad",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-AriaNeural",
+    "speaker": "comms",
+    "bytes": 33792
+  },
+  "off_clear_arch": {
+    "hash": "54e2a317ba1410d1",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-GB-OliverNeural",
+    "speaker": "architect",
+    "bytes": 21888
+  },
+  "off_greens_arch": {
+    "hash": "830663ed68b245cd",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-GB-OliverNeural",
+    "speaker": "architect",
+    "bytes": 23424
+  },
+  "off_asyouwere_arch": {
+    "hash": "98adfae08045cbb9",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-GB-OliverNeural",
+    "speaker": "architect",
+    "bytes": 31104
+  },
+  "off_rounds_scout": {
+    "hash": "a1ea21be36dda0b7",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "speaker": "scout",
+    "bytes": 12864
+  },
+  "off_good_soul": {
+    "hash": "ebceff181c8f63fc",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-BrianMultilingualNeural",
+    "speaker": "soul",
+    "bytes": 15744
+  },
+  "off_noted_soul": {
+    "hash": "db29f18fdf6be826",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-BrianMultilingualNeural",
+    "speaker": "soul",
+    "bytes": 16512
+  },
+  "off_attention_mason": {
+    "hash": "95ff2c45ca1dbe3d",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-GuyNeural",
+    "speaker": "mason",
+    "bytes": 38592
+  },
+  "off_break_mason": {
+    "hash": "7559fa5240656e72",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-GuyNeural",
+    "speaker": "mason",
+    "bytes": 31104
+  },
+  "off_nominal_sentinel": {
+    "hash": "6c4de9ea2a5f2d71",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-SteffanNeural",
+    "speaker": "sentinel",
+    "bytes": 35136
+  },
+  "off_aye_sentinel": {
+    "hash": "3dd7148a35771a2a",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-SteffanNeural",
+    "speaker": "sentinel",
+    "bytes": 33792
+  },
+  "off_welcome_strat_sent": {
+    "hash": "dbe5d3462cbe4f5f",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-SteffanNeural",
+    "speaker": "sentinel",
+    "bytes": 37248
+  },
+  "off_container_sent": {
+    "hash": "b84d0f298a936d67",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-SteffanNeural",
+    "speaker": "sentinel",
+    "bytes": 31104
+  },
+  "comms_pad_atlas": {
+    "hash": "607ceb7a1d7b804a",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-AriaNeural",
+    "speaker": "comms",
+    "bytes": 39360
+  },
+  "comms_pad_strat": {
+    "hash": "d21852cbc85471ba",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-AriaNeural",
+    "speaker": "comms",
+    "bytes": 40512
+  },
+  "comms_pad_scout": {
+    "hash": "632b777ee8d624ce",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-AriaNeural",
+    "speaker": "comms",
+    "bytes": 41088
+  },
+  "comms_strat_bridge": {
+    "hash": "7173a4c7ca00778c",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-AriaNeural",
+    "speaker": "comms",
+    "bytes": 30528
+  },
+  "comms_scout_bridge": {
+    "hash": "a3f84ffdbea8886d",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-AriaNeural",
+    "speaker": "comms",
+    "bytes": 34368
+  },
+  "arch_strat_welcome": {
+    "hash": "9df54627571d1293",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-GB-OliverNeural",
+    "speaker": "architect",
+    "bytes": 41280
+  },
+  "arch_strat_brief": {
+    "hash": "2ab4cea24b6b41c6",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-GB-OliverNeural",
+    "speaker": "architect",
+    "bytes": 35520
+  },
+  "arch_fairwinds": {
+    "hash": "13eda6ef718047b7",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-GB-OliverNeural",
+    "speaker": "architect",
+    "bytes": 20928
+  },
+  "soul_strat_sync": {
+    "hash": "1c003012f9ef05e9",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-BrianMultilingualNeural",
+    "speaker": "soul",
+    "bytes": 29952
+  },
+  "soul_strat_copy": {
+    "hash": "d41353a0bb7279e5",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-BrianMultilingualNeural",
+    "speaker": "soul",
+    "bytes": 33600
+  },
+  "scout_data_back": {
+    "hash": "578fc0e80ca12fc4",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "speaker": "scout",
+    "bytes": 30144
+  },
+  "comms_upload_return": {
+    "hash": "9232e5726296e96a",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-AriaNeural",
+    "speaker": "comms",
+    "bytes": 37824
+  },
+  "vis_strat_arrive": {
+    "hash": "9defe26f8c456583",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-ChristopherNeural",
+    "speaker": "visitor_strategist",
+    "bytes": 38784
+  },
+  "vis_strat_upload": {
+    "hash": "31654a122bfc16e4",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-ChristopherNeural",
+    "speaker": "visitor_strategist",
+    "bytes": 36480
+  },
+  "vis_strat_orders": {
+    "hash": "710edb55d8ac1d7a",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-ChristopherNeural",
+    "speaker": "visitor_strategist",
+    "bytes": 45504
+  },
+  "vis_strat_depart": {
+    "hash": "694f1cbd57114787",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-ChristopherNeural",
+    "speaker": "visitor_strategist",
+    "bytes": 57408
+  },
+  "vis_scout_arrive": {
+    "hash": "0adce1740f5220cf",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-AU-NatashaNeural",
+    "speaker": "visitor_scout",
+    "bytes": 39168
+  },
+  "vis_scout_dock": {
+    "hash": "c080758987828d66",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-AU-NatashaNeural",
+    "speaker": "visitor_scout",
+    "bytes": 40128
+  },
+  "vis_scout_report": {
+    "hash": "2dab09b67fbc34e9",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-AU-NatashaNeural",
+    "speaker": "visitor_scout",
+    "bytes": 44352
+  },
+  "vis_scout_depart": {
+    "hash": "412f96429408ac6e",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-AU-NatashaNeural",
+    "speaker": "visitor_scout",
+    "bytes": 35904
+  },
+  "vis_cargo_ramp": {
+    "hash": "323ae9788e2cd1c5",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-RogerNeural",
+    "speaker": "visitor_cargo",
+    "bytes": 50880
+  },
+  "vis_cargo_hold": {
+    "hash": "be69e36125c89379",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-RogerNeural",
+    "speaker": "visitor_cargo",
+    "bytes": 31872
+  },
+  "vis_cargo_chat": {
+    "hash": "164380513f1903d1",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-RogerNeural",
+    "speaker": "visitor_cargo",
+    "bytes": 53760
+  },
+  "okoro_1": {
+    "hash": "0e1ad753936945e9",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-NG-AbeoNeural",
+    "speaker": "okoro",
+    "bytes": 41280
+  },
+  "okoro_2": {
+    "hash": "71d33a0193706070",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-NG-AbeoNeural",
+    "speaker": "okoro",
+    "bytes": 49920
+  },
+  "okoro_3": {
+    "hash": "b30404f0518d2150",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-NG-AbeoNeural",
+    "speaker": "okoro",
+    "bytes": 38400
+  },
+  "okoro_4": {
+    "hash": "e363d69b3c9d9f0c",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-NG-AbeoNeural",
+    "speaker": "okoro",
+    "bytes": 30720
+  },
+  "okoro_5": {
+    "hash": "6765e0b4843dc9ff",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-NG-AbeoNeural",
+    "speaker": "okoro",
+    "bytes": 31680
+  },
+  "okoro_6": {
+    "hash": "855927f7df11dd3b",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-NG-AbeoNeural",
+    "speaker": "okoro",
+    "bytes": 48192
+  },
+  "okoro_7": {
+    "hash": "32d260f82135b863",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-NG-AbeoNeural",
+    "speaker": "okoro",
+    "bytes": 28800
+  },
+  "lindqvist_1": {
+    "hash": "2d2a0f3d537033e5",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-IE-EmilyNeural",
+    "speaker": "lindqvist",
+    "bytes": 46848
+  },
+  "lindqvist_2": {
+    "hash": "c65a37d76bcb3ce8",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-IE-EmilyNeural",
+    "speaker": "lindqvist",
+    "bytes": 40320
+  },
+  "lindqvist_3": {
+    "hash": "75370f6aa4ce6f26",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-IE-EmilyNeural",
+    "speaker": "lindqvist",
+    "bytes": 35904
+  },
+  "lindqvist_4": {
+    "hash": "b5a13ad8bed5db37",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-IE-EmilyNeural",
+    "speaker": "lindqvist",
+    "bytes": 27648
+  },
+  "lindqvist_5": {
+    "hash": "b0b44db36a65e771",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-IE-EmilyNeural",
+    "speaker": "lindqvist",
+    "bytes": 49152
+  },
+  "lindqvist_6": {
+    "hash": "97befd6ef521221d",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-IE-EmilyNeural",
+    "speaker": "lindqvist",
+    "bytes": 32256
+  },
+  "reyes_1": {
+    "hash": "967d5ca985cb1d5a",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-EricNeural",
+    "speaker": "reyes",
+    "bytes": 28800
+  },
+  "reyes_2": {
+    "hash": "c05c7d944c7a9126",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-EricNeural",
+    "speaker": "reyes",
+    "bytes": 25728
+  },
+  "reyes_3": {
+    "hash": "d2596f7a17b8f6f7",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-EricNeural",
+    "speaker": "reyes",
+    "bytes": 40128
+  },
+  "reyes_4": {
+    "hash": "b0f0e2b7e90666a5",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-EricNeural",
+    "speaker": "reyes",
+    "bytes": 28800
+  },
+  "reyes_5": {
+    "hash": "85e6133e246f2251",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-EricNeural",
+    "speaker": "reyes",
+    "bytes": 43584
+  },
+  "reyes_6": {
+    "hash": "57020040133fa810",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-EricNeural",
+    "speaker": "reyes",
+    "bytes": 31680
+  },
+  "tanaka_1": {
+    "hash": "d74370b7e79ae4e5",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-SG-LunaNeural",
+    "speaker": "tanaka",
+    "bytes": 49152
+  },
+  "tanaka_2": {
+    "hash": "ab0b04a3d0208072",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-SG-LunaNeural",
+    "speaker": "tanaka",
+    "bytes": 42048
+  },
+  "tanaka_3": {
+    "hash": "940ae33e4348899c",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-SG-LunaNeural",
+    "speaker": "tanaka",
+    "bytes": 47808
+  },
+  "tanaka_4": {
+    "hash": "5274f9eee155ebb3",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-SG-LunaNeural",
+    "speaker": "tanaka",
+    "bytes": 30144
+  },
+  "tanaka_5": {
+    "hash": "7410d7707964ec2e",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-SG-LunaNeural",
+    "speaker": "tanaka",
+    "bytes": 29568
+  },
+  "tanaka_6": {
+    "hash": "6e0310b3eedec033",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-SG-LunaNeural",
+    "speaker": "tanaka",
+    "bytes": 46848
+  },
+  "marlow_1": {
+    "hash": "ee58ba3f1d700dee",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-NZ-MitchellNeural",
+    "speaker": "marlow",
+    "bytes": 39936
+  },
+  "marlow_2": {
+    "hash": "e30b497e8b33b30b",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-NZ-MitchellNeural",
+    "speaker": "marlow",
+    "bytes": 40896
+  },
+  "marlow_3": {
+    "hash": "4f1b6e8c1db86367",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-NZ-MitchellNeural",
+    "speaker": "marlow",
+    "bytes": 41856
+  },
+  "marlow_4": {
+    "hash": "ebcbd482ddf04323",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-NZ-MitchellNeural",
+    "speaker": "marlow",
+    "bytes": 36864
+  },
+  "marlow_5": {
+    "hash": "b706a9e2fbcba824",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-NZ-MitchellNeural",
+    "speaker": "marlow",
+    "bytes": 35904
+  },
+  "marlow_6": {
+    "hash": "4c7418b11ab7bbca",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-NZ-MitchellNeural",
+    "speaker": "marlow",
+    "bytes": 30336
+  },
+  "off_note_scout": {
+    "hash": "8acd135c561c7081",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "speaker": "scout",
+    "bytes": 16128
+  },
+  "scout_checksum": {
+    "hash": "e29804d5a5809c4e",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "speaker": "scout",
+    "bytes": 35712
+  },
+  "scout_safe_skies": {
+    "hash": "4fe0661410b5e7e4",
+    "engine": "edge",
+    "model": "msedge-tts",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "speaker": "scout",
+    "bytes": 15744
+  }
+}
