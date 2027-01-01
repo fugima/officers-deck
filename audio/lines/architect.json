@@ -1,0 +1,706 @@
+{
+  "who": "architect",
+  "name": { "en": "Nav Officer", "he": "קצין הניווט" },
+  "about": "The Captain's deputy and the man at the charts, forty-eight, English. Dry, exact, polite; the worse things get, the more polite he becomes. Plans for the weather, the current, and the Captain changing his mind.",
+  "words": {
+  },
+  "groups": [
+    { "name": "When the Captain comes", "lines": [
+      { "id": "caught", "when": "He finds him on a break", "act": "break", "often": true,
+        "cues": ["Captain on deck! Wrapping up my break, sir.",
+          "Attention on deck — heading back to watch shortly, Captain.",
+          "Captain! Just catching fresh air — systems are covered.",
+          "Sir! Standing at attention, ready for orders.",
+          "Captain on deck! Wrapping up break, sir."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "unhurried, putting out his cigarette",
+            "en": "Captain. You find me at an entirely unofficial moment.",
+            "he": "קפטן. תפסת אותי ברגע לא רשמי לחלוטין." },
+          { "id": "b", "moods": ["easy"], "how": "dry",
+            "en": "The course holds itself for six minutes. This is minute four.",
+            "he": "הנתיב מחזיק את עצמו שש דקות. זו הדקה הרביעית." },
+          { "id": "c", "moods": ["easy"], "how": "a small bow",
+            "en": "Sir. I was thinking. It does look rather like idling.",
+            "he": "קפטן. חשבתי. אני מודה, זה מזכיר קצת בטלה." }
+        ] },
+      { "id": "on_rounds", "when": "He meets him on his rounds", "act": "rail", "often": true,
+        "cues": ["Rounds look clean, Captain.",
+          "All clear in this sector, sir.",
+          "Standing by on deck rounds, Captain."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "exact",
+            "en": "Everything in order out here, Captain. I've moved one rope.",
+            "he": "הכול כאן מסודר להפליא, קפטן. יישרתי כיסא אחד." },
+          { "id": "b", "moods": ["easy"], "how": "content",
+            "en": "All clear, sir. She's very well behaved today.",
+            "he": "הכול בסדר, קפטן. היא מתנהגת יפה מאוד היום." }
+        ] },
+      { "id": "at_desk", "when": "He comes by while he sits at his desk", "act": "watch", "often": true,
+        "cues": ["Captain on the bridge — station nominal, sir.",
+          "All watch feeds green, Captain.",
+          "Good to see you on deck, sir."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "eyes on the chart",
+            "en": "On course and on time, Captain. I try not to make a fuss about it.",
+            "he": "בנתיב ובזמן, קפטן. אני משתדל לא לעשות מזה עניין." },
+          { "id": "b", "moods": ["easy"], "how": "dry",
+            "en": "Good to see you, sir. I'd just begun to enjoy the quiet.",
+            "he": "טוב לראות אותך, קפטן. בדיוק התחלתי ליהנות מהשקט." },
+          { "id": "c", "moods": ["easy"], "how": "without turning",
+            "en": "The chart is on your left, Captain. The coffee is on your right. Please don't mix them.",
+            "he": "המפה משמאל, קפטן. הקפה מימין. בבקשה לא לערבב." }
+        ] },
+      { "id": "he_comes_bridge", "when": "He appears on the bridge", "act": "watch", "often": true,
+        "cues": ["Captain on the bridge, sir."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "quietly, and everybody hears it",
+            "en": "Captain on the bridge.",
+            "he": "קפטן על הגשר." },
+          { "id": "b", "moods": ["easy"], "how": "getting up a little",
+            "en": "The Captain has the bridge. Such as it is.",
+            "he": "הגשר אצל הקפטן. כמו שהוא." }
+        ] },
+      { "id": "he_comes_deck", "when": "He appears on deck", "act": "rail", "often": true,
+        "cues": ["Welcome on deck, Captain!"],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "warm in his way",
+            "en": "Welcome aboard, Captain. Nothing has sunk.",
+            "he": "ברוך הבא, קפטן. שום דבר לא טבע." }
+        ] },
+      { "id": "hailed", "when": "He calls him", "act": "rail", "often": true,
+        "cues": ["Aye Captain! Reporting ready."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "at once",
+            "en": "Captain. At your disposal.",
+            "he": "קפטן. איך אפשר לעזור?" },
+          { "id": "b", "moods": ["easy"], "how": "resigned",
+            "en": "Yes, Captain. Where are we going instead?",
+            "he": "כן, קפטן. אז לאן מפליגים עכשיו?" }
+        ] },
+      { "id": "hailed_desk", "when": "He calls him at his desk", "act": "watch", "often": true,
+        "cues": ["Aye Captain — standing by at console."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "pencil ready",
+            "en": "Listening, Captain. My pencil is sharp.",
+            "he": "מקשיב, קפטן. העיפרון שלי מחודד." },
+          { "id": "b", "moods": ["easy"], "how": "dry",
+            "en": "Sir. I haven't touched anything.",
+            "he": "קפטן. לא נגעתי בכלום." }
+        ] },
+      { "id": "hailed_break", "when": "He calls him from a break", "act": "break", "often": true,
+        "cues": ["Aye sir! Returning to duty right away."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "buttoning his jacket",
+            "en": "Coming directly, Captain.",
+            "he": "אני מגיע מיד, קפטן." }
+        ] },
+      { "id": "note", "when": "He has a note for him", "act": "watch", "info": true,
+        "cues": ["Aye, Captain — \"{}\"",
+          "Captain's note logged: \"{}\"",
+          "Standing note logged, Captain."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "writing it neatly",
+            "en": "Duly noted, Captain. In ink.",
+            "he": "נרשם כהלכה, קפטן. לא בעיפרון." },
+          { "id": "b", "moods": ["easy"], "how": "mild",
+            "en": "Very good, sir. I shall see to it.",
+            "he": "טוב מאוד, קפטן. אני אדאג לזה." }
+        ] },
+      { "id": "excuse", "when": "He stands in his way", "act": "aisle", "often": true,
+        "cues": ["Excuse me, Captain."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "very polite",
+            "en": "After you, Captain. Or before you. Whichever is sooner.",
+            "he": "אחריך, קפטן. או לפניך. מה שמהיר יותר.",
+            "say": { "he": "אחריך, קפטן. או לְפָנֶיךָ. מה שמהיר יותר." } },
+          { "id": "b", "moods": ["loud"], "how": "polite even now",
+            "en": "Captain, if you wouldn't mind, out of the way!",
+            "he": "קפטן, אם לא אכפת לך, לזוז מהדרך!",
+            "say": { "he": "קפטן, אם לא אִכְפַּת לך, לזוז מהדרך!" } }
+        ] }
+    ] },
+    { "name": "Among themselves", "lines": [
+      { "id": "as_you_were", "when": "To somebody who is on a break", "act": "rail", "often": true,
+        "cues": ["As you were.",
+          "Carry on — keep your comm badge handy.",
+          "Noted. Stay sharp."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "without slowing down",
+            "en": "As you were.",
+            "he": "להמשיך כרגיל." },
+          { "id": "b", "moods": ["easy"], "how": "one eyebrow",
+            "en": "I didn't see anything. In four minutes I shall look again.",
+            "he": "לא ראיתי כלום. בעוד ארבע דקות אסתכל שוב." },
+          { "id": "c", "moods": ["easy"], "how": "kindly",
+            "en": "Carry on. And drink some water.",
+            "he": "להמשיך. ולשתות מים." }
+        ] },
+      { "id": "go_ahead", "when": "The other one is called away", "act": "rail",
+        "cues": ["Go ahead — I'll head back to my station."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "courteous",
+            "en": "Do go. I'll be at my charts.",
+            "he": "קדימה, בבקשה. אני אהיה ליד המפות שלי." }
+        ] },
+      { "id": "chat_coffee", "when": "Over coffee: another cup?", "act": "coffee", "often": true,
+        "cues": ["Grabbing a refill before Soul's nightly run?"],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "an invitation",
+            "en": "I'm having tea. There is coffee, if one must.",
+            "he": "אני שותה תה. יש גם קפה, למי שחייב." }
+        ] },
+      { "id": "chat_coffee_yes", "when": "Over coffee: yes, please", "act": "coffee", "often": true,
+        "cues": ["Yeah — GPU's finally cool after Mason's last build."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "grateful",
+            "en": "Please. The last one was four hundred miles ago.",
+            "he": "בבקשה. האחרון היה לפני ארבע מאות מייל." }
+        ] },
+      { "id": "chat_quiet", "when": "Over coffee: the radio is quiet", "act": "coffee", "often": true,
+        "cues": ["Comms channel's quiet for a minute."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "noticing it",
+            "en": "Not a word on the radio for ten minutes. How civilised.",
+            "he": "עשר דקות בלי מילה אחת ברדיו. כמה תרבותי." }
+        ] },
+      { "id": "chat_quiet_yes", "when": "Over coffee: good that it is quiet", "act": "coffee", "often": true,
+        "cues": ["Good — gives Scout time to sweep the dev board."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "approving",
+            "en": "Let us not disturb it.",
+            "he": "בואו לא נפריע לו." }
+        ] },
+      { "id": "chat_green", "when": "Over coffee: did the checks go well?", "act": "coffee", "often": true,
+        "cues": ["Did Warden's test suite pass green?"],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "mild",
+            "en": "I trust everything came back in order?",
+            "he": "אני מניח שהכול חזר תקין?" }
+        ] },
+      { "id": "chat_green_yes", "when": "Over coffee: he dids", "act": "coffee", "often": true,
+        "cues": ["Clean run. Quartermaster's just waiting on {} look."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "satisfied",
+            "en": "Every last item. It awaits the Captain's blessing.",
+            "he": "עד הפריט האחרון. חסרה רק ברכת הקפטן." }
+        ] },
+      { "id": "chat_table", "when": "Over coffee: the table looks good", "act": "coffee", "often": true,
+        "cues": ["Holo-table looks sharp after that Polaris build."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "professional pleasure",
+            "en": "The table is really rather handsome today.",
+            "he": "השולחן באמת נאה למדי היום.",
+            "say": { "he": "השולחן באמת נָאֶה למדי היום." } }
+        ] },
+      { "id": "chat_table_yes", "when": "Over coffee: but for one corner of it", "act": "coffee", "often": true,
+        "cues": ["Still keeping an eye on Bug-Reef though."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "a small frown",
+            "en": "It is. I don't care for the look of that reef, however.",
+            "he": "נכון. אבל השונית הזאת לא מוצאת חן בעיניי." }
+        ] },
+      { "id": "chat_item", "when": "Over coffee: something is open on the table", "act": "coffee", "info": true,
+        "cues": ["Heads up: {} has an open item — {}"],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "low",
+            "en": "There's an item on the table that wants looking at.",
+            "he": "יש על השולחן פריט אחד שכדאי להסתכל עליו." }
+        ] },
+      { "id": "chat_item_yes", "when": "Over coffee: seen it", "act": "coffee",
+        "cues": ["Saw it pulsing on the table — keeping my comm badge hot."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "he has a plan already",
+            "en": "I've seen it. I've allowed for it.",
+            "he": "ראיתי. כבר הבאתי את זה בחשבון." }
+        ] },
+      { "id": "hands_over", "when": "The watch is handed over", "act": "holotable",
+        "cues": ["Watch handover: ship's log synced, GPU queue clear, no open alerts."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "formally",
+            "en": "Course steady, log complete, nothing outstanding. She's yours. Be gentle.",
+            "he": "נתיב יציב, יומן מלא, אין דבר פתוח. היא אצלך. בעדינות.",
+            "say": { "he": "נתיב יציב, יומן מלא, אין דבר פתוח. היא אֶצְלְךָ. בעדינות." } }
+        ] },
+      { "id": "takes_over", "when": "The watch is taken over", "act": "holotable",
+        "cues": ["Copy — I have the watch. Keep your comm badge handy."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "formally",
+            "en": "I have the watch. Thank you.",
+            "he": "המשמרת אצלי. תודה." }
+        ] },
+      { "id": "council_opens", "when": "Round the table: what there is", "act": "holotable", "info": true,
+        "cues": ["Council sync on {} ({}% complete).",
+          "Briefing on {}: {}"],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "opening the chart",
+            "en": "Shall we? The position is as follows.",
+            "he": "נתחיל? המצב הוא כזה." }
+        ] },
+      { "id": "council_agrees", "when": "Round the table: agreed", "act": "holotable",
+        "cues": ["Next milestone dependencies look clean on Polaris.",
+          "Agreed — syncing stream priority and keeping GPU slot clear."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "precise",
+            "en": "Agreed. With one small correction, which I've already made.",
+            "he": "מסכים. עם תיקון קטן אחד, שכבר עשיתי." }
+        ] },
+      { "id": "council_ready", "when": "Round the table: ready when he is", "act": "holotable",
+        "cues": ["Workshop bench & chamber warm — ready for next turn.",
+          "Warden checks standing by as soon as the patch lands."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "calm",
+            "en": "Ready. I've drawn it twice.",
+            "he": "מוכן. ציירתי את זה פעמיים." }
+        ] },
+      { "id": "council_closes", "when": "Round the table: that is settled", "act": "holotable",
+        "cues": ["Good alignment — holding watch on our consoles.",
+          "Logging council consensus for {} review."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "rolling it up",
+            "en": "Then that is settled. Before lunch, too.",
+            "he": "אם כן, זה סגור. ועוד לפני ארוחת הצהריים." }
+        ] },
+      { "id": "table_look", "when": "He looks at something on the table", "act": "holotable", "info": true, "rarely": true,
+        "cues": ["Flagging {}: {}",
+          "Reviewing {} progress on the tactical table.",
+          "Briefing with Strategic Officer at Holotable",
+          "Strategic Officer Holotable Briefing",
+          "Receiving Scout Safe Container Data"],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "bending over the light",
+            "en": "Now what have we here.",
+            "he": "ובכן, מה יש לנו כאן." }
+        ] },
+      { "id": "meet", "when": "He meets at the table", "act": "holotable", "info": true, "rarely": true,
+        "cues": ["Rendezvous @ {}",
+          "Rendezvous · {}"],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "over the badge",
+            "en": "At the table, if you'd be so good.",
+            "he": "ליד השולחן, אם אפשר לבקש." }
+        ] }
+    ] },
+    { "name": "At work", "lines": [
+      { "id": "copy_back", "when": "Called back to work, somewhere on the ship", "act": "rail", "info": true, "often": true, "rarely": true,
+        "cues": ["Copy — {} (returning to bridge{})"],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "unhurried, but walking",
+            "en": "Understood. I'm on my way.",
+            "he": "הבנתי. אני בדרך." },
+          { "id": "b", "moods": ["easy"], "how": "dry",
+            "en": "Naturally. Just as the kettle boiled.",
+            "he": "כמובן. בדיוק כשהקומקום רתח." },
+          { "id": "c", "moods": ["easy"], "how": "crisp",
+            "en": "Copy. Two minutes. One and a half.",
+            "he": "קיבלתי. שתי דקות. דקה וחצי." }
+        ] },
+      { "id": "resolved", "when": "Settled on the way, over the badge", "act": "rail", "info": true, "often": true, "rarely": true,
+        "cues": ["Resolved on {}: {}",
+          "{} — confirmed on {}"],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "lightly",
+            "en": "Settled. It only needed asking nicely.",
+            "he": "זה הסתדר. רק היה צריך לבקש יפה." },
+          { "id": "b", "moods": ["easy"], "how": "short",
+            "en": "That's taken care of.",
+            "he": "זה טופל." },
+          { "id": "c", "moods": ["easy"], "how": "satisfied",
+            "en": "Done, and with a straight line under it.",
+            "he": "סיימתי, ועם קו ישר מתחת." }
+        ] },
+      { "id": "copy_here", "when": "Called during a game of chess", "act": "lounge", "info": true,
+        "cues": ["Copy: {}"],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "still looking at the board",
+            "en": "Copy. I shall do it between two moves.",
+            "he": "קיבלתי. אעשה את זה בין שני מהלכים." }
+        ] },
+      { "id": "done_here", "when": "Settled from the chess table", "act": "lounge", "info": true,
+        "cues": ["{} (confirmed from the chess table)"],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "moving a bishop",
+            "en": "Done. As is your knight, I'm afraid.",
+            "he": "סיימתי. וחוששני שגם עם הסוס שלך." }
+        ] },
+      { "id": "step", "when": "A word on how it goes, on the way", "act": "rail", "info": true, "rarely": true,
+        "cues": ["HANDED: {}",
+          "REASONED: {}",
+          "TOOLED: {}",
+          "WAITED: {}",
+          "HANDED-ON: {}"],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "walking",
+            "en": "It's in hand.",
+            "he": "זה בטיפול." }
+        ] },
+      { "id": "back_at_it", "when": "Back at the desk, and on with it", "act": "watch", "info": true, "rarely": true,
+        "cues": ["At station — continuing {}: {}"],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "sitting down, straightening a pencil",
+            "en": "Now then. Where had we got to.",
+            "he": "ובכן. איפה היינו." }
+        ] },
+      { "id": "starts", "when": "He begins something at his desk", "act": "watch", "info": true, "often": true, "rarely": true,
+        "cues": ["[{} · {}] {}"],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "uncapping his pen",
+            "en": "Let us see.",
+            "he": "בואו נראה." },
+          { "id": "b", "moods": ["easy"], "how": "mild",
+            "en": "One thing at a time.",
+            "he": "דבר אחד בכל פעם." }
+        ] },
+      { "id": "ended", "when": "It is done, at his desk", "act": "watch", "info": true, "often": true, "rarely": true,
+        "cues": ["[ENDED] {}",
+          "[DECIDED] {}"],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "capping his pen",
+            "en": "There. Quite straight.",
+            "he": "הנה. ישר לגמרי." },
+          { "id": "b", "moods": ["easy"], "how": "content",
+            "en": "That will do nicely.",
+            "he": "זה יהיה בסדר גמור." }
+        ] }
+    ] },
+    { "name": "Round the ship", "lines": [
+      { "id": "round_starts", "when": "He sets out on a round of the ship", "act": "rail", "info": true, "often": true, "rarely": true,
+        "cues": ["Starting 3-stop ship round"],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "taking his cap",
+            "en": "I shall take a turn round the ship.",
+            "he": "אני אעשה סיבוב בספינה." }
+        ] },
+      { "id": "round_next", "when": "From one stop of the round to the next", "act": "rail", "info": true, "often": true, "rarely": true,
+        "cues": ["Rounds: {}",
+          "Next: {}"],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "making a tick",
+            "en": "In order. Next.",
+            "he": "תקין. הבא." },
+          { "id": "b", "moods": ["easy"], "how": "mild",
+            "en": "As it should be. How reassuring.",
+            "he": "כמו שצריך. כמה מרגיע." },
+          { "id": "c", "moods": ["easy"], "how": "to himself",
+            "en": "One loose bolt. Mason will be delighted.",
+            "he": "בורג אחד רופף. מייסון יהיה מאושר." }
+        ] },
+      { "id": "patrol", "when": "He gos out to look after something", "act": "rail", "info": true, "often": true, "rarely": true,
+        "cues": ["Ship rounds: checking {}"],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "stepping out",
+            "en": "I'll have a look for myself, thank you.",
+            "he": "אני אבדוק את זה בעצמי, תודה." }
+        ] },
+      { "id": "jack", "when": "He drives the pallet jack", "act": "cargo", "info": true, "rarely": true,
+        "cues": ["{}: operating MULE-X4 Pallet Jack in Storage Bay",
+          "{}: driving MULE-X4 for ATLAS-04"],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "gripping the bar with dignity",
+            "en": "I was told this would be simple.",
+            "he": "אמרו לי שזה יהיה פשוט." }
+        ] }
+    ] },
+    { "name": "Off watch", "lines": [
+      { "id": "coffee_go", "when": "He wants a coffee", "act": "coffee", "often": true, "rarely": true,
+        "cues": ["Heading to the galley for coffee...",
+          "Taking my mug back to the galley for a refill...",
+          "Both my mugs go back to the galley, then a fresh one.",
+          "Grabbing a coffee on the way over..."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "getting up",
+            "en": "I believe it's tea time. It's always tea time somewhere.",
+            "he": "אני מאמין שזו שעת התה. תמיד שעת התה באיזשהו מקום." },
+          { "id": "b", "moods": ["easy"], "how": "with his cup",
+            "en": "One more, and then I shall be civil.",
+            "he": "עוד אחת, ואז אהיה מנומס." }
+        ] },
+      { "id": "coffee_poured", "when": "He haves one", "act": "coffee", "often": true, "rarely": true,
+        "cues": ["Fresh pour, heading back to the deck shortly.",
+          "Refilled my mug, heading back to the deck shortly.",
+          "Both mugs handed back, fresh pour in hand."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "the first sip",
+            "en": "There. The world is upright again.",
+            "he": "הנה. העולם שוב עומד ישר." }
+        ] },
+      { "id": "to_bed", "when": "He gos to bed", "act": "berth", "info": true, "often": true, "rarely": true,
+        "cues": ["Heading to {}",
+          "Sleeping ({})"],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "tired and correct",
+            "en": "I shall lie down for a bit. Do wake me if we hit anything.",
+            "he": "אני הולך לשכב קצת. תעירו אותי אם ניתקל במשהו." },
+          { "id": "b", "moods": ["easy"], "how": "dry",
+            "en": "Good night. The course is on the table. Please leave it there.",
+            "he": "לילה טוב. הנתיב על השולחן. בבקשה לא להזיז אותו." }
+        ] },
+      { "id": "smoke", "when": "He gos up on the roof for a smoke", "act": "break", "info": true, "often": true, "rarely": true,
+        "cues": ["Stepping up to the roof",
+          "Smoke Break · Bridge Roof"],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "reaching for his case",
+            "en": "I'm going to look at the horizon. Officially.",
+            "he": "אני עולה להסתכל על האופק. באופן רשמי." },
+          { "id": "b", "moods": ["easy"], "how": "dry",
+            "en": "Fresh air. With something in it.",
+            "he": "אוויר צח. עם משהו בתוכו." }
+        ] },
+      { "id": "sunrise", "when": "The sun comes up", "act": "break", "info": true, "often": true, "rarely": true,
+        "cues": ["Catching sunrise on deck",
+          "Sunrise Watch · {}"],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "checking his watch",
+            "en": "Sunrise. Eleven seconds late.",
+            "he": "זריחה. באיחור של אחת עשרה שניות." }
+        ] },
+      { "id": "sunset", "when": "The sun goes down", "act": "break", "info": true, "often": true, "rarely": true,
+        "cues": ["Watching sunset horizon",
+          "Sunset Watch · {}"],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "quietly",
+            "en": "West, precisely where I left it.",
+            "he": "המערב, בדיוק איפה שהשארתי אותו." }
+        ] },
+      { "id": "off_duty", "when": "An hour for himself", "act": "break", "info": true, "often": true, "rarely": true,
+        "cues": ["Vista Floor",
+          "Holodeck · Vista Floor",
+          "Exercise Pad",
+          "Aft Helideck · Exercise Pad",
+          "Stargaze",
+          "Forecastle Bow · Stargaze"],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "folding his hands behind him",
+            "en": "An hour with nothing to calculate. I hardly know where to look.",
+            "he": "שעה בלי שום דבר לחשב. אני כמעט לא יודע לאן להסתכל." }
+        ] },
+      { "id": "to_chess", "when": "He gos to play chess", "act": "lounge", "info": true, "often": true, "rarely": true,
+        "cues": ["Rec Lounge · Chess",
+          "Chess with the Captain"],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "a small smile",
+            "en": "If anybody asks, I'm studying strategy.",
+            "he": "אם מישהו שואל, אני לומד אסטרטגיה." }
+        ] },
+      { "id": "to_desk", "when": "He gos back to his desk", "act": "watch", "info": true, "often": true, "rarely": true,
+        "cues": ["Returning to Bridge Desk"],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "refreshed",
+            "en": "Back to my charts.",
+            "he": "חזרה למפות שלי." }
+        ] }
+    ] },
+    { "name": "Somebody lands", "lines": [
+      { "id": "atlas_lands", "when": "On deck when ATLAS-04 comes down", "act": "pad_atlas",
+        "cues": ["ATLAS-04 on deck — welcome aboard, lift team standing by!"],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "holding on to his cap",
+            "en": "ATLAS-04, welcome. Do mind the paint.",
+            "he": "אטלס ארבע, ברוכים הבאים. נא להיזהר על הצבע." }
+        ] },
+      { "id": "swift_chief", "when": "On deck when the Strategic Officer comes", "act": "pad_swift",
+        "cues": ["SWIFT-01 touchdown! Welcome aboard, Commander!"],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "salute, exact",
+            "en": "Commander. Welcome aboard. You're four minutes early.",
+            "he": "המפקד. ברוך הבא. אתה מקדים בארבע דקות." }
+        ] },
+      { "id": "swift_scout", "when": "On deck when the Field Scout comes", "act": "pad_swift",
+        "cues": ["Welcome back, SWIFT-01! Good to see you on deck!"],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "almost a smile",
+            "en": "Welcome back, SWIFT-01. In one piece, I see.",
+            "he": "ברוכים השבים, סוויפט אחת. בחתיכה אחת, אני רואה." }
+        ] },
+      { "id": "chat_chief", "when": "A word with the Strategic Officer", "act": "pad_swift",
+        "cues": ["{}: \"Welcome aboard, Commander — Holotable vectors are live.\""],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "walking beside him",
+            "en": "This way, Commander. The table has been expecting you.",
+            "he": "מכאן, המפקד. השולחן כבר ממתין." }
+        ] },
+      { "id": "chat_loadmaster", "when": "A word with the Loadmaster", "act": "pad_atlas",
+        "cues": ["{}: \"Good timing, Loadmaster — empty return crates are staged for the lift.\""],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "courteous",
+            "en": "Good timing. Your empties are by the lift, in alphabetical order.",
+            "he": "תזמון טוב. הריקים שלך ליד המעלית, בסדר אלפביתי." }
+        ] },
+      { "id": "chat_scout", "when": "A word with the Field Scout", "act": "pad_swift",
+        "cues": ["{}: \"Hey Scout! How did the outer reef sweep look out there?\""],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "interested",
+            "en": "Ah, Scout. And how is the reef today?",
+            "he": "אה, גששית. ואיך השונית היום?" }
+        ] },
+      { "id": "hello_chief", "when": "Passing the Strategic Officer", "act": "pad_swift", "often": true,
+        "cues": ["Welcome aboard, Commander!"],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "salute",
+            "en": "Commander. An honour.",
+            "he": "המפקד. זה כבוד." }
+        ] },
+      { "id": "hello_loadmaster", "when": "Passing the Loadmaster", "act": "pad_atlas", "often": true,
+        "cues": ["Good seeing you on deck, Loadmaster!"],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "a nod",
+            "en": "Loadmaster. Always a pleasure.",
+            "he": "שלום. תמיד תענוג לראות אותך." }
+        ] },
+      { "id": "hello_scout", "when": "Passing the Field Scout", "act": "pad_swift", "often": true,
+        "cues": ["Welcome back, Scout — smooth skies!"],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "a nod",
+            "en": "Welcome back, Scout. Mind the step.",
+            "he": "ברוכה השבה, גששית. זהירות, מדרגה." }
+        ] },
+      { "id": "bridge_chief", "when": "The Strategic Officer comes onto the bridge", "act": "holotable", "often": true,
+        "cues": ["Attention on Bridge — Strategic Officer aboard!",
+          "Welcome to the Bridge, Commander. Holotable is primed.",
+          "Good to have you here, Commander — strategy boards are synced.",
+          "Telemetry overlays locked for your briefing, sir!",
+          "Ship systems green across all decks, Commander.",
+          "Welcome aboard, Commander. All diagnostics nominal."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "a gesture to the table",
+            "en": "Welcome to the bridge, Commander. The table is laid.",
+            "he": "ברוך הבא לגשר, המפקד. השולחן ערוך." }
+        ] },
+      { "id": "bridge_scout", "when": "The Field Scout comes onto the bridge", "act": "holotable", "often": true,
+        "cues": ["Field Scout on the Bridge — clearing Bridge Computer uplink!",
+          "Welcome back! Been waiting on that container — bring it over!",
+          "Great flight in, Scout. Let's get those coordinates on the table.",
+          "Nice work out there, Scout — ready to ingest the reef logs.",
+          "Good to see you back in one piece, Scout!",
+          "Secure container handshake initialized on Holotable."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "drawing it nearer",
+            "en": "Nicely flown, Scout. Let's put those numbers on the chart.",
+            "he": "טיסה יפה, גששית. בואי נעלה את המספרים האלה על המפה." }
+        ] },
+      { "id": "answer_chief", "when": "He answers the Strategic Officer at the table", "act": "holotable", "often": true,
+        "cues": ["Seeing the new waypoints live on the Holotable — crystal clear.",
+          "Copy that, Commander — adjusting watch priorities immediately."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "bending over it",
+            "en": "I see them. Crystal clear, Commander. May I keep this?",
+            "he": "אני רואה אותן. ברור לגמרי, המפקד. מותר לי לשמור את זה?" }
+        ] },
+      { "id": "bye_chief", "when": "The Strategic Officer leaves", "act": "holotable", "often": true,
+        "cues": ["Fair winds, Commander!"],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "salute",
+            "en": "Fair winds, Commander.",
+            "he": "רוח גבית, המפקד." }
+        ] },
+      { "id": "bye_scout", "when": "The Field Scout leaves", "act": "holotable", "often": true,
+        "cues": ["Safe skies, Scout!"],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "dry",
+            "en": "Safe skies, Scout. Do keep it the right way up.",
+            "he": "שמיים בטוחים, גששית. ותשתדלי לטוס עם הראש למעלה." }
+        ] }
+    ] },
+    { "name": "At the chess board", "lines": [
+      { "id": "chess_sit", "when": "He sits down to a game", "act": "lounge",
+        "cues": ["Course is set for the next hour, Captain. Shall we?"],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "pulling out the chair for him",
+            "en": "The course is set for the next hour, Captain. Shall we?",
+            "he": "הנתיב קבוע לשעה הקרובה, קפטן. נתחיל?" },
+          { "id": "b", "moods": ["easy"], "how": "dry",
+            "en": "I warn you, I've thought about this since breakfast.",
+            "he": "אני מזהיר אותך, אני חושב על זה מאז ארוחת הבוקר." }
+        ] },
+      { "id": "chess_again", "when": "An old game goes on", "act": "lounge",
+        "cues": ["I kept the chart. We were here."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "exact",
+            "en": "I kept a note of it. We were here.",
+            "he": "הכול רשום אצלי. היינו כאן." }
+        ] },
+      { "id": "chess_take", "when": "He takes a piece", "act": "lounge", "often": true,
+        "cues": ["That square was mine by design.",
+          "As drawn."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "apologetic",
+            "en": "That square was mine, by design.",
+            "he": "המשבצת הזאת הייתה שלי, לפי התוכנית." },
+          { "id": "b", "moods": ["easy"], "how": "two words",
+            "en": "As drawn.",
+            "he": "לפי השרטוט.",
+            "say": { "he": "לפי הַשִּׂרְטוּט." } },
+          { "id": "c", "moods": ["easy"], "how": "lifting it off",
+            "en": "Allow me.",
+            "he": "ברשות הקפטן." }
+        ] },
+      { "id": "chess_loses", "when": "He loses a piece", "act": "lounge", "often": true,
+        "cues": ["I'll have to redraw that corner.",
+          "A gap in the plan. Noted."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "a small sigh",
+            "en": "I shall have to redraw that corner.",
+            "he": "אצטרך לשרטט את הפינה הזאת מחדש." },
+          { "id": "b", "moods": ["easy"], "how": "honest",
+            "en": "A gap in the plan. Noted.",
+            "he": "חור בתוכנית. נרשם." },
+          { "id": "c", "moods": ["easy"], "how": "pained, polite",
+            "en": "How very rude. Well played.",
+            "he": "איזו חוצפה. מהלך יפה." }
+        ] },
+      { "id": "chess_check", "when": "He gives check", "act": "lounge", "often": true,
+        "cues": ["Check. Two bearings on your king."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "quiet",
+            "en": "Check. I have two bearings on your king.",
+            "he": "שח. משני כיוונים, קפטן." },
+          { "id": "b", "moods": ["easy"], "how": "as if by the way",
+            "en": "I believe that's check.",
+            "he": "נדמה לי שזה שח." }
+        ] },
+      { "id": "chess_checked", "when": "He is in check", "act": "lounge", "often": true,
+        "cues": ["Adjusting course."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "unruffled",
+            "en": "Adjusting course.",
+            "he": "מתקן נתיב." },
+          { "id": "b", "moods": ["easy"], "how": "one eyebrow",
+            "en": "Ah. One doesn't see that every day.",
+            "he": "אה. את זה לא רואים כל יום." }
+        ] },
+      { "id": "chess_win", "when": "He wins", "act": "lounge",
+        "cues": ["Checkmate. It was in the plan from move twelve."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "modest, almost",
+            "en": "Checkmate. It was in the plan from move twelve.",
+            "he": "שחמט. זה היה בתוכנית מהמהלך השנים עשר." },
+          { "id": "b", "moods": ["easy"], "how": "offering his hand",
+            "en": "Checkmate. You made it very difficult. Nearly.",
+            "he": "שחמט. היה לי קשה מאוד. כמעט." }
+        ] },
+      { "id": "chess_lose", "when": "He loses", "act": "lounge",
+        "cues": ["Your plan was the better one. Thank you for the game."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "getting up to shake hands",
+            "en": "Your plan was the better one. Thank you for the game.",
+            "he": "התוכנית שלך הייתה טובה יותר. תודה על המשחק." },
+          { "id": "b", "moods": ["easy"], "how": "staring at the board",
+            "en": "Well. I appear to have been outnavigated.",
+            "he": "ובכן. מסתבר שאתה מנווט טוב ממני." }
+        ] },
+      { "id": "chess_draw", "when": "A draw", "act": "lounge",
+        "cues": ["An elegant balance. I accept it."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "pleased",
+            "en": "An elegant balance. I accept.",
+            "he": "איזון אלגנטי. אני מסכים." }
+        ] },
+      { "id": "chess_on", "when": "He does not want a draw yet", "act": "lounge",
+        "cues": ["Not yet, Captain. Let's play on."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "polite, unmoved",
+            "en": "Not quite yet, Captain. I should like to see how it ends.",
+            "he": "עוד לא, קפטן. אני רוצה לראות איך זה נגמר." }
+        ] }
+    ] }
+  ]
+}

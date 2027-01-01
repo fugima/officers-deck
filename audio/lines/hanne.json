@@ -1,0 +1,50 @@
+{
+  "who": "hanne",
+  "name": { "en": "Hanne, watch", "he": "האנה, משמרת" },
+  "about": "On the watch, from Skagen in Denmark, thirty. Loves bad weather and says so; cheerful before breakfast.",
+  "manner": "cheerful, fresh, quick",
+  "like": "aquila",
+  "only": [
+    "morning.a", "hello.a", "evening.a", "morning_to", "hello_to", "evening_to", "friend_morning", "friend_hello",
+    "friend_evening", "cold", "bye.a", "bye.b", "greets_him.c", "greets_him.e", "greets_him.h", "after_you.b",
+    "after_you.d", "yields_one.a", "yields_one.c", "yields_one.e", "yields_many.b", "yields_many.d", "thanks.b", "thanks.d",
+    "same_way.a", "same_way.b", "full.a", "full.b", "watch_quiet.a", "watch_blows.a", "for_once", "terrace_blows",
+    "heard_pipes", "take_coat", "long_enough", "canteen_left", "always_soup", "still_meet", "every_time", "look_tired",
+    "the_light", "down_here", "breathe_less", "busy_day", "ask_tomorrow", "old_boots", "chess_guess", "asleep",
+    "book_face", "book_face_yes", "shark_do", "to_the_new", "then_it_hums", "painted_door", "what_colour", "nobody_dares",
+    "not_paint", "real_ones", "boat_two", "lunch_queue", "hard_over", "always_does", "light_keel", "a_fish",
+    "fish_blink", "they_answer", "jellyfish", "count_steps", "how_many", "start_again", "shark_in_it", "what_say",
+    "i_know", "at_meeting", "so_could_you", "no_name", "not_humming", "five_minutes", "it_was_five", "an_hour",
+    "had_to", "red_lamp", "called_away", "forget_it", "was_short", "noticed", "coffee_q", "coffee_a",
+    "say_again", "so", "yes", "long_way", "it_is", "hm"
+  ],
+  "instead": {
+    "watch_quiet.a": {
+      "en": "All quiet, Captain! I could get used to it.",
+      "he": "הכול רגוע, קפטן! אני יכולה להתרגל לזה." },
+    "watch_quiet.b": {
+      "moods": ["easy"],
+      "how": "to the Captain, whom they like",
+      "en": "Nothing at all, Captain. Not even a seagull.",
+      "he": "כלום, קפטן. אפילו לא שחף." },
+    "watch_blows.a": {
+      "en": "It's blowing beautifully, Captain. I love it.",
+      "he": "איזו רוח יפה, קפטן. אני מתה על זה." },
+    "watch_blows.b": {
+      "moods": ["easy"],
+      "how": "to the Captain, whom they like",
+      "en": "Hold on to the railing today, Captain!",
+      "he": "היום כדאי להחזיק חזק, קפטן!" },
+    "i_know.a": {
+      "he": "אני יודעת." },
+    "not_humming.a": {
+      "he": "אני לא מזמזמת." },
+    "to_the_new.a": {
+      "say": { "he": "את זה מְסַפְּרִים לכל החדשים." } },
+    "at_meeting.a": {
+      "say": { "he": "מילה אחת בַּיְּשִׁיבָה הייתה עוזרת." } },
+    "hard_over.a": {
+      "say": { "he": "פְּנִייָּה חדה, ממש ליד המגדל!" } }
+  },
+  "without": ["@name/Hanne"]
+}

@@ -1,0 +1,45 @@
+{
+  "who": "emil",
+  "name": { "en": "Emil, laboratory", "he": "אמיל, המעבדה" },
+  "about": "A professor from Trinidad, fifty-nine. Talks more than anybody aboard, mostly about whatever he found this morning, and falls asleep in the library over it.",
+  "manner": "excited, enthusiastic, breathless with delight",
+  "like": "aquila",
+  "man": true,
+  "only": [
+    "morning.a", "hello.a", "evening.a", "morning_to", "hello_to", "evening_to", "friend_morning", "friend_hello",
+    "friend_evening", "cold", "bye.c", "bye.d", "greets_him.b", "greets_him.e", "greets_him.g", "after_you.b",
+    "after_you.e", "yields_one.a", "yields_one.c", "yields_one.e", "yields_many.b", "yields_many.e", "thanks.b", "thanks.e",
+    "same_way.b", "same_way.c", "full.c", "full.d", "lab_glows.a", "quiet_sea", "for_once", "heard_pipes",
+    "take_coat", "long_watch", "long_enough", "always_soup", "still_meet", "stair_quicker", "every_time", "the_light",
+    "down_here", "warm_in_here", "breathe_less", "ask_tomorrow", "old_boots", "chess_who", "chess_guess", "chess_again",
+    "book_face", "shark_do", "core_hums", "to_the_new", "four_years", "then_it_hums", "what_colour", "not_paint",
+    "tomatoes", "real_ones", "counts_them", "lunch_queue", "hard_over", "galley_light", "always_does", "was_me",
+    "a_fish", "they_answer", "my_cake", "jellyfish", "now_worried", "how_many", "shark_in_it", "front_door",
+    "what_say", "hold_breath", "report", "i_know", "since_when", "so_could_you", "no_name", "humming",
+    "not_humming", "the_lift", "it_was_five", "had_to", "three_samples", "called_away", "yesterday", "forget_it",
+    "all_right", "noticed", "coffee_a", "say_again", "so", "yes", "long_way", "it_is",
+    "hm"
+  ],
+  "instead": {
+    "lab_glows.a": {
+      "en": "Captain! You have to see this. It glows! By itself!",
+      "he": "קפטן! אתה חייב לראות את זה. זה זוהר! לבד!" },
+    "lab_glows.b": {
+      "moods": ["easy"],
+      "how": "to the Captain, whom they like",
+      "en": "Come by the laboratory, Captain, and bring time. Lots of time.",
+      "he": "תבוא למעבדה, קפטן, ותביא זמן. הרבה זמן." },
+    "lab_glows.c": {
+      "moods": ["easy"],
+      "how": "to the Captain, whom they like",
+      "en": "We found a new one, Captain! Blue! No, wait, now it's green.",
+      "he": "מצאנו אחד חדש, קפטן! כחול! לא, רגע, עכשיו הוא ירוק." },
+    "to_the_new.a": {
+      "say": { "he": "את זה מְסַפְּרִים לכל החדשים." } },
+    "counts_them.a": {
+      "say": { "he": "ויקטור סוֹפֵר אותן. כל בוקר." } },
+    "since_when.a": {
+      "say": { "he": "מחכים לו מִשִּׁלְשׁוֹם." } }
+  },
+  "without": ["@name/Emil"]
+}

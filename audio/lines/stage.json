@@ -1,0 +1,85 @@
+{
+  "who": "stage",
+  "name": { "en": "The stage's people", "he": "אנשי הבמה" },
+  "about": "Noa calls the show on both of HoloStage's stages. She has done it for years: short, clear, friendly, never in a hurry, loud enough for the last row. In Hebrew she speaks to everybody at once.",
+  "words": {
+  },
+  "groups": [
+    { "name": "Noa calls: in the theater", "lines": [
+      { "id": "places", "when": "A new set comes on in the theater", "act": "reading", "often": true,
+        "cues": ["places"],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "calling out to everybody backstage, friendly and clear",
+            "en": "Places, please!",
+            "he": "למקומות, בבקשה!" },
+          { "id": "b", "moods": ["easy"], "how": "calling out, clear and brisk",
+            "en": "Everyone to your places!",
+            "he": "כולם למקומות!" },
+          { "id": "c", "moods": ["easy"], "how": "calling out, already looking forward to it",
+            "en": "Next one, places!",
+            "he": "הבא בתור, למקומות!" }
+        ] },
+      { "id": "curtain", "when": "The curtain goes up", "act": "reading", "often": true,
+        "cues": ["curtain"],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "one short clear call",
+            "en": "Curtain!",
+            "he": "מסך!" },
+          { "id": "b", "moods": ["easy"], "how": "a breath of waiting, then the call",
+            "en": "And… curtain up!",
+            "he": "ו… מרימים מסך!" }
+        ] },
+      { "id": "thanks", "when": "The act is over", "act": "reading", "often": true,
+        "cues": ["thanks"],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "warm, the work is done",
+            "en": "Thank you, everyone.",
+            "he": "תודה לכולם." },
+          { "id": "b", "moods": ["easy"], "how": "pleased",
+            "en": "Lovely. Thank you.",
+            "he": "יפה מאוד. תודה." },
+          { "id": "c", "moods": ["easy"], "how": "letting go, a smile in it",
+            "en": "And rest.",
+            "he": "ועכשיו, לנוח." }
+        ] }
+    ] },
+    { "name": "Noa calls: on the film stage", "lines": [
+      { "id": "roll", "when": "A new set comes on at the film stage", "act": "reading", "often": true,
+        "cues": ["roll"],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "calling over the noise, then quieter",
+            "en": "Quiet on set, please! Roll camera.",
+            "he": "שקט בסט, בבקשה! מצלמה." },
+          { "id": "b", "moods": ["easy"], "how": "clear, businesslike",
+            "en": "Stand by! Camera rolling.",
+            "he": "להתכונן! מצלמה רצה." },
+          { "id": "c", "moods": ["easy"], "how": "calling out, friendly",
+            "en": "Quiet, please! We're rolling.",
+            "he": "בשקט, בבקשה! מצלמים." }
+        ] },
+      { "id": "action", "when": "The scene begins", "act": "reading", "often": true,
+        "cues": ["action"],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "one short clear call",
+            "en": "Action!",
+            "he": "אקשן!" },
+          { "id": "b", "moods": ["easy"], "how": "a breath of waiting, then the call",
+            "en": "And… action!",
+            "he": "ו… אקשן!" }
+        ] },
+      { "id": "cut", "when": "The scene is over", "act": "reading", "often": true,
+        "cues": ["cut"],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "one clear call, then relaxed",
+            "en": "Cut! Thank you.",
+            "he": "קאט! תודה." },
+          { "id": "b", "moods": ["easy"], "how": "pleased",
+            "en": "And cut. Nice one.",
+            "he": "ו… קאט. יופי של טייק." },
+          { "id": "c", "moods": ["easy"], "how": "clear, already at the next thing",
+            "en": "Cut! Check the take.",
+            "he": "קאט! בודקים את הטייק." }
+        ] }
+    ] }
+  ]
+}

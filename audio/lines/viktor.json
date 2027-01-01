@@ -1,0 +1,38 @@
+{
+  "who": "viktor",
+  "name": { "en": "Viktor, garden", "he": "ויקטור, הגן" },
+  "about": "Keeps the garden, from Umea in Sweden, thirty-three. Shy with people and tender with tomatoes, which he counts every morning.",
+  "manner": "gentle, shy, tender",
+  "like": "aquila",
+  "man": true,
+  "only": [
+    "morning.b", "hello.b", "evening.b", "morning_to", "hello_to", "evening_to", "friend_morning", "friend_hello",
+    "friend_evening", "cold", "bye.b", "bye.c", "greets_him.b", "greets_him.e", "greets_him.h", "after_you.a",
+    "after_you.c", "yields_one.b", "yields_one.d", "yields_one.f", "yields_many.a", "yields_many.c", "thanks.a", "thanks.c",
+    "same_way.a", "same_way.b", "full.b", "full.c", "green.a", "for_once", "heard_pipes", "still_raining",
+    "take_coat", "long_enough", "always_soup", "three_lifts", "still_meet", "every_time", "the_light", "is_it_tuesday",
+    "down_here", "breathe_less", "ask_tomorrow", "new_boots", "old_boots", "chess_guess", "book_face", "shark",
+    "shark_do", "shark_back", "to_the_new", "then_it_hums", "what_colour", "paint_sleeve", "not_paint", "not_ask",
+    "lunch_queue", "cruiser_in", "hard_over", "my_coffee", "always_does", "a_fish", "talks_pumps", "they_answer",
+    "they_run", "jellyfish", "how_many", "film_friday", "shark_in_it", "always_shark", "what_say", "i_know",
+    "so_could_you", "my_cup", "no_name", "my_name", "not_humming", "it_was_five", "last_coffee", "had_to",
+    "called_away", "forget_it", "noticed", "coffee_a", "valve", "say_again", "no", "so",
+    "yes", "long_way", "it_is", "hm"
+  ],
+  "instead": {
+    "green.a": {
+      "en": "Come and see the garden, Captain. It's the only green for forty miles.",
+      "he": "בוא לראות את הגן, קפטן. זה הירוק היחיד ברדיוס של ארבעים מייל." },
+    "green.b": {
+      "moods": ["easy"],
+      "how": "to the Captain, whom they like",
+      "en": "The tomatoes ask about you, Captain.",
+      "he": "העגבניות שואלות עליך, קפטן." },
+    "green.c": {
+      "moods": ["easy"],
+      "how": "to the Captain, whom they like",
+      "en": "Forty-one tomatoes this morning, Captain. Yesterday it was forty-two.",
+      "he": "ארבעים ואחת עגבניות הבוקר, קפטן. אתמול היו ארבעים ושתיים." }
+  },
+  "without": ["@name/Viktor"]
+}

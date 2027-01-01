@@ -1,0 +1,41 @@
+{
+  "who": "sami",
+  "name": { "en": "Sami, off duty", "he": "סמי, לא במשמרת" },
+  "about": "Works nights and is off duty by day, from Tampere in Finland, thirty-one. Happy, though nobody would know it from his face.",
+  "manner": "deadpan, content, dry",
+  "like": "aquila",
+  "man": true,
+  "only": [
+    "morning.a", "hello.a", "evening.a", "morning_to", "hello_to", "evening_to", "friend_morning", "friend_hello",
+    "friend_evening", "cold", "bye.a", "bye.b", "greets_him.a", "greets_him.d", "greets_him.g", "after_you.b",
+    "after_you.d", "yields_one.a", "yields_one.c", "yields_one.e", "yields_many.b", "yields_many.d", "thanks.b", "thanks.d",
+    "same_way.b", "same_way.c", "full.a", "full.b", "off_duty.a", "on_my_way.a", "for_once", "heard_pipes",
+    "still_raining", "take_coat", "long_enough", "always_soup", "three_lifts", "still_meet", "every_time", "the_light",
+    "is_it_tuesday", "down_here", "breathe_less", "ask_tomorrow", "new_boots", "old_boots", "chess_guess", "book_face",
+    "shark", "shark_do", "shark_back", "to_the_new", "then_it_hums", "what_colour", "paint_sleeve", "not_paint",
+    "not_ask", "real_ones", "lunch_queue", "cruiser_in", "hard_over", "my_coffee", "always_does", "a_fish",
+    "talks_pumps", "they_answer", "they_run", "jellyfish", "how_many", "film_friday", "shark_in_it", "always_shark",
+    "what_say", "i_know", "so_could_you", "my_cup", "no_name", "my_name", "not_humming", "it_was_five",
+    "last_coffee", "had_to", "called_away", "forget_it", "noticed", "coffee_a", "valve", "say_again",
+    "no", "so", "yes", "long_way", "it_is", "hm"
+  ],
+  "instead": {
+    "off_duty.a": {
+      "en": "Off duty, Captain. This is my happy face.",
+      "he": "לא במשמרת, קפטן. אלה הפנים השמחות שלי." },
+    "off_duty.b": {
+      "moods": ["easy"],
+      "how": "to the Captain, whom they like",
+      "en": "I am resting, Captain. It's going well.",
+      "he": "אני נח, קפטן. זה הולך טוב." },
+    "on_my_way.a": {
+      "en": "I was just leaving, Captain. An hour ago.",
+      "he": "בדיוק התכוונתי ללכת, קפטן. לפני שעה." },
+    "on_my_way.b": {
+      "moods": ["easy"],
+      "how": "to the Captain, whom they like",
+      "en": "On my way, Captain. No hurry, I hope.",
+      "he": "אני בדרך, קפטן. אין לחץ, נכון?" }
+  },
+  "without": ["@name/Sami"]
+}

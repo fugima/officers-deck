@@ -1,0 +1,50 @@
+{
+  "who": "nora",
+  "name": { "en": "Nora, watch", "he": "נורה, משמרת" },
+  "about": "On the watch, from Wellington in New Zealand, fifty-nine. Knows everything about everybody, and laughs about most of it.",
+  "manner": "chatty, about to laugh, confiding",
+  "like": "aquila",
+  "only": [
+    "morning.b", "hello.b", "evening.b", "morning_to", "hello_to", "evening_to", "friend_morning", "friend_hello",
+    "friend_evening", "cold", "bye.a", "bye.d", "greets_him.c", "greets_him.f", "greets_him.h", "after_you.a",
+    "after_you.c", "yields_one.b", "yields_one.d", "yields_one.f", "yields_many.a", "yields_many.c", "thanks.a", "thanks.c",
+    "same_way.a", "same_way.b", "full.a", "full.d", "watch_quiet.a", "watch_blows.a", "quiet_sea", "for_once",
+    "heard_pipes", "take_coat", "long_watch", "long_enough", "always_soup", "still_meet", "stair_quicker", "every_time",
+    "the_light", "down_here", "warm_in_here", "breathe_less", "ask_tomorrow", "old_boots", "chess_who", "chess_guess",
+    "chess_again", "book_face", "shark_do", "core_hums", "to_the_new", "four_years", "then_it_hums", "what_colour",
+    "not_paint", "tomatoes", "real_ones", "counts_them", "lunch_queue", "hard_over", "galley_light", "always_does",
+    "was_me", "a_fish", "they_answer", "my_cake", "jellyfish", "now_worried", "how_many", "shark_in_it",
+    "front_door", "what_say", "hold_breath", "report", "i_know", "since_when", "so_could_you", "no_name",
+    "humming", "not_humming", "the_lift", "it_was_five", "had_to", "red_lamp", "called_away", "yesterday",
+    "forget_it", "all_right", "noticed", "coffee_a", "say_again", "so", "yes", "long_way",
+    "it_is", "hm"
+  ],
+  "instead": {
+    "watch_quiet.a": {
+      "en": "Quiet as anything, Captain. So, what's the gossip?",
+      "he": "שקט כמו שצריך, קפטן. אז מה, יש רכילות?" },
+    "watch_quiet.b": {
+      "moods": ["easy"],
+      "how": "to the Captain, whom they like",
+      "en": "Nothing out there but whales, Captain. And they keep to themselves.",
+      "he": "אין שם כלום חוץ מלווייתנים, קפטן. והם לא מדברים עם אף אחד." },
+    "watch_blows.a": {
+      "en": "Blowing a bit, Captain. Nothing a cup of tea won't fix.",
+      "he": "קצת נושב, קפטן. שום דבר שכוס תה לא תסדר.",
+      "say": { "he": "קצת נושב, קפטן. שום דבר שכוס תֵּה לא תסדר." } },
+    "watch_blows.b": {
+      "moods": ["easy"],
+      "how": "to the Captain, whom they like",
+      "en": "She's picking up out there, Captain. I've got my good eye on it.",
+      "he": "הרוח מתחזקת בחוץ, קפטן. העין הטובה שלי עליה." },
+    "was_me.a": {
+      "he": "זאת הייתי אני." },
+    "now_worried.a": {
+      "he": "עכשיו אני מודאגת." },
+    "i_know.a": {
+      "he": "אני יודעת." },
+    "not_humming.a": {
+      "he": "אני לא מזמזמת." }
+  },
+  "without": ["@name/Nora"]
+}

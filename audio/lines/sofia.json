@@ -1,0 +1,54 @@
+{
+  "who": "sofia",
+  "name": { "en": "Sofia, deck crew", "he": "סופיה, סיפון הטיסה" },
+  "about": "On the flight deck, from Salvador in Brazil, thirty. Used to shouting over engines; loves every machine that lands on her deck.",
+  "manner": "lively, warm, delighted",
+  "like": "aquila",
+  "only": [
+    "morning.b", "hello.b", "evening.b", "morning_to", "hello_to", "evening_to", "friend_morning", "friend_hello",
+    "friend_evening", "cold", "bye.a", "bye.d", "greets_him.c", "greets_him.f", "greets_him.h", "after_you.c",
+    "after_you.e", "yields_one.b", "yields_one.d", "yields_one.f", "yields_many.c", "yields_many.e", "thanks.c", "thanks.e",
+    "same_way.a", "same_way.c", "full.a", "full.d", "deck_cruiser.a", "deck_clear.a", "quiet_sea", "for_once",
+    "heard_pipes", "take_coat", "long_watch", "long_enough", "always_soup", "still_meet", "stair_quicker", "every_time",
+    "the_light", "down_here", "warm_in_here", "breathe_less", "ask_tomorrow", "old_boots", "chess_who", "chess_guess",
+    "chess_again", "book_face", "shark_do", "core_hums", "to_the_new", "four_years", "then_it_hums", "what_colour",
+    "not_paint", "tomatoes", "real_ones", "counts_them", "lunch_queue", "hard_over", "galley_light", "always_does",
+    "was_me", "a_fish", "they_answer", "my_cake", "jellyfish", "now_worried", "how_many", "shark_in_it",
+    "front_door", "what_say", "hold_breath", "report", "i_know", "since_when", "so_could_you", "no_name",
+    "humming", "not_humming", "the_lift", "it_was_five", "had_to", "quay_in_way", "called_away", "yesterday",
+    "forget_it", "all_right", "noticed", "coffee_a", "say_again", "so", "yes", "long_way",
+    "it_is", "hm"
+  ],
+  "instead": {
+    "after_you.e": {
+      "he": "תיכנס, קפטן, אני לא ממהרת." },
+    "deck_cruiser.a": {
+      "en": "Your cruiser, Captain! What a beauty. I went round her twice.",
+      "he": "הסיירת שלך, קפטן! איזו יפהפייה. הקפתי אותה פעמיים." },
+    "deck_cruiser.b": {
+      "moods": ["easy"],
+      "how": "to the Captain, whom they like",
+      "en": "She's sitting pretty on my deck, Captain. Take your time.",
+      "he": "היא עומדת יפה על הסיפון שלי, קפטן. קח את הזמן." },
+    "deck_clear.a": {
+      "en": "The deck's all yours, Captain. Come down whenever you like!",
+      "he": "הסיפון כולו שלך, קפטן. תנחת מתי שנוח!",
+      "say": { "he": "הסיפון כולו שלך, קפטן. תִּנְחַת מתי שנוח!" } },
+    "deck_clear.b": {
+      "moods": ["easy"],
+      "how": "to the Captain, whom they like",
+      "en": "Deck's clear, Captain. I even swept it.",
+      "he": "הסיפון פנוי, קפטן. אפילו טאטאתי." },
+    "was_me.a": {
+      "he": "זאת הייתי אני." },
+    "now_worried.a": {
+      "he": "עכשיו אני מודאגת." },
+    "i_know.a": {
+      "he": "אני יודעת." },
+    "not_humming.a": {
+      "he": "אני לא מזמזמת." },
+    "chess_who.a": {
+      "say": { "he": "מי ניצח אתמול בְּשַׁחְמָט? ניחוש אחד." } }
+  },
+  "without": ["@name/Sofia"]
+}

@@ -1,0 +1,38 @@
+{
+  "who": "kwame",
+  "name": { "en": "Kwame, officer of the watch", "he": "קוואמה, קצין המשמרת" },
+  "about": "Officer of the watch, from Accra in Ghana, thirty-six. Few words, and all of them count; people do what he says before he has finished.",
+  "manner": "sure of himself, brief, friendly underneath",
+  "like": "aquila",
+  "man": true,
+  "only": [
+    "morning.a", "hello.a", "evening.a", "morning_to", "hello_to", "evening_to", "friend_morning", "friend_hello",
+    "friend_evening", "cold", "bye.c", "bye.d", "greets_him.a", "greets_him.c", "greets_him.f", "after_you.c",
+    "after_you.e", "yields_one.a", "yields_one.c", "yields_one.e", "yields_many.c", "yields_many.e", "thanks.c", "thanks.e",
+    "same_way.a", "same_way.b", "full.c", "full.d", "officer_aboard.a", "for_once", "heard_pipes", "still_raining",
+    "take_coat", "long_enough", "always_soup", "three_lifts", "still_meet", "every_time", "the_light", "is_it_tuesday",
+    "down_here", "breathe_less", "ask_tomorrow", "new_boots", "old_boots", "chess_guess", "book_face", "shark",
+    "shark_do", "shark_back", "to_the_new", "then_it_hums", "what_colour", "paint_sleeve", "not_paint", "not_ask",
+    "real_ones", "lunch_queue", "cruiser_in", "hard_over", "my_coffee", "always_does", "a_fish", "talks_pumps",
+    "they_answer", "they_run", "jellyfish", "how_many", "film_friday", "shark_in_it", "always_shark", "what_say",
+    "i_know", "so_could_you", "my_cup", "no_name", "my_name", "not_humming", "it_was_five", "last_coffee",
+    "had_to", "red_lamp", "called_away", "forget_it", "noticed", "coffee_a", "valve", "say_again",
+    "no", "so", "yes", "long_way", "it_is", "hm"
+  ],
+  "instead": {
+    "officer_aboard.a": {
+      "en": "Good to have you aboard, Captain. She's in good hands.",
+      "he": "טוב שאתה איתנו, קפטן. התחנה בידיים טובות." },
+    "officer_aboard.b": {
+      "moods": ["easy"],
+      "how": "to the Captain, whom they like",
+      "en": "Captain. The station is yours, whenever you want her.",
+      "he": "קפטן. התחנה מחכה לפקודות." },
+    "officer_aboard.c": {
+      "moods": ["easy"],
+      "how": "to the Captain, whom they like",
+      "en": "Welcome back, Captain. Nothing burned down while you were gone.",
+      "he": "ברוך השב, קפטן. שום דבר לא נשרף בינתיים." }
+  },
+  "without": ["@name/Kwame"]
+}

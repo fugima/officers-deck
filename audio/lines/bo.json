@@ -1,0 +1,42 @@
+{
+  "who": "bo",
+  "name": { "en": "Bo, docks", "he": "בו, הרציפים" },
+  "about": "At the docks, from Dalian in China, thirty, the biggest man aboard and the gentlest.",
+  "manner": "gentle, good-natured, a big soft voice",
+  "like": "aquila",
+  "man": true,
+  "only": [
+    "morning.b", "hello.b", "evening.b", "morning_to", "hello_to", "evening_to", "friend_morning", "friend_hello",
+    "friend_evening", "cold", "bye.a", "bye.d", "greets_him.c", "greets_him.f", "greets_him.h", "after_you.a",
+    "after_you.d", "yields_one.b", "yields_one.d", "yields_one.f", "yields_many.a", "yields_many.d", "thanks.a", "thanks.d",
+    "same_way.a", "same_way.b", "full.a", "full.d", "dock_boat.a", "dock_free.a", "quiet_sea", "for_once",
+    "heard_pipes", "take_coat", "long_watch", "long_enough", "always_soup", "still_meet", "stair_quicker", "every_time",
+    "the_light", "down_here", "warm_in_here", "breathe_less", "ask_tomorrow", "old_boots", "chess_who", "chess_guess",
+    "chess_again", "book_face", "shark_do", "core_hums", "to_the_new", "four_years", "then_it_hums", "what_colour",
+    "not_paint", "tomatoes", "real_ones", "counts_them", "lunch_queue", "hard_over", "galley_light", "always_does",
+    "was_me", "a_fish", "they_answer", "my_cake", "jellyfish", "now_worried", "how_many", "shark_in_it",
+    "front_door", "what_say", "hold_breath", "report", "i_know", "since_when", "so_could_you", "no_name",
+    "humming", "not_humming", "the_lift", "it_was_five", "had_to", "crates", "calm_sea", "called_away",
+    "yesterday", "forget_it", "all_right", "noticed", "coffee_a", "say_again", "so", "yes",
+    "long_way", "it_is", "hm"
+  ],
+  "instead": {
+    "dock_boat.a": {
+      "en": "Your boat's fine, Captain. I gave her an extra line.",
+      "he": "הספינה שלך בסדר, קפטן. קשרתי אותה פעמיים." },
+    "dock_boat.b": {
+      "moods": ["easy"],
+      "how": "to the Captain, whom they like",
+      "en": "She's resting well in dock two, Captain.",
+      "he": "היא נחה יפה ברציף שתיים, קפטן." },
+    "dock_free.a": {
+      "en": "Dock two's free, Captain. I keep it clean for you.",
+      "he": "רציף שתיים פנוי, קפטן. אני שומר אותו נקי בשבילך." },
+    "dock_free.b": {
+      "moods": ["easy"],
+      "how": "to the Captain, whom they like",
+      "en": "Nobody parks in dock two, Captain. I ask them nicely.",
+      "he": "אף אחד לא עוגן ברציף שתיים, קפטן. אני מבקש יפה." }
+  },
+  "without": ["@name/Bo"]
+}

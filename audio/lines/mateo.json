@@ -1,0 +1,43 @@
+{
+  "who": "mateo",
+  "name": { "en": "Mateo, off duty", "he": "מתאו, לא במשמרת" },
+  "about": "Retired from the engines and never left, from Cartagena in Colombia, sixty-two. Everything reminds him of a story, and it is a long one.",
+  "manner": "storytelling, hearty, deep",
+  "like": "aquila",
+  "man": true,
+  "only": [
+    "morning.b", "hello.b", "evening.b", "morning_to", "hello_to", "evening_to", "friend_morning", "friend_hello",
+    "friend_evening", "cold", "bye.a", "bye.d", "greets_him.b", "greets_him.d", "greets_him.g", "after_you.c",
+    "after_you.e", "yields_one.b", "yields_one.d", "yields_one.f", "yields_many.c", "yields_many.e", "thanks.c", "thanks.e",
+    "same_way.a", "same_way.b", "full.a", "full.d", "off_duty.a", "on_my_way.a", "for_once", "terrace_blows",
+    "heard_pipes", "take_coat", "long_enough", "canteen_left", "always_soup", "still_meet", "every_time", "look_tired",
+    "the_light", "down_here", "breathe_less", "busy_day", "ask_tomorrow", "old_boots", "chess_guess", "asleep",
+    "book_face", "book_face_yes", "shark_do", "to_the_new", "then_it_hums", "painted_door", "what_colour", "nobody_dares",
+    "not_paint", "real_ones", "boat_two", "lunch_queue", "hard_over", "always_does", "light_keel", "a_fish",
+    "fish_blink", "they_answer", "jellyfish", "count_steps", "how_many", "start_again", "shark_in_it", "what_say",
+    "i_know", "at_meeting", "so_could_you", "no_name", "not_humming", "five_minutes", "it_was_five", "an_hour",
+    "had_to", "called_away", "forget_it", "was_short", "noticed", "coffee_q", "coffee_a", "say_again",
+    "so", "yes", "long_way", "it_is", "hm"
+  ],
+  "instead": {
+    "off_duty.a": {
+      "en": "Off duty, Captain! Sit with us, I was at the good part.",
+      "he": "לא במשמרת, קפטן! תשב איתנו, בדיוק הגעתי לחלק הטוב." },
+    "off_duty.b": {
+      "moods": ["easy"],
+      "how": "to the Captain, whom they like",
+      "en": "Officially I'm asleep, Captain.",
+      "he": "רשמית אני ישן, קפטן." },
+    "on_my_way.a": {
+      "en": "I was on my way, Captain, and then somebody asked me for a story.",
+      "he": "הייתי בדרך, קפטן, ואז מישהו ביקש ממני סיפור." },
+    "on_my_way.b": {
+      "moods": ["easy"],
+      "how": "to the Captain, whom they like",
+      "en": "On my way, Captain! At my age that's news.",
+      "he": "בדרך, קפטן! בגיל שלי אלה כבר חדשות." },
+    "at_meeting.a": {
+      "say": { "he": "מילה אחת בַּיְּשִׁיבָה הייתה עוזרת." } }
+  },
+  "without": ["@name/Mateo"]
+}

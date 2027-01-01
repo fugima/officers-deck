@@ -1,0 +1,230 @@
+{
+  "who": "reyes",
+  "name": { "en": "Gunner Reyes", "he": "התותחן רייס" },
+  "about": "Weapons officer, from Mexico, thirty-five. Fast, cocky, happiest when something flies towards him. He loves his guns, Marlow's stew, and having the last word.",
+  "words": {
+  },
+  "groups": [
+    { "name": "With his guns", "lines": [
+      { "id": "mounts", "when": "The Captain comes into the armoury", "act": "armoury", "often": true,
+        "cues": ["All eight mounts answer to the board, Captain."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "showing off",
+            "en": "All eight mounts answer, Captain. Good girls, every one of them.",
+            "he": "כל שמונת התותחים עונים, קפטן. ילדות טובות, כולן." },
+          { "id": "b", "moods": ["easy"], "how": "bored to death",
+            "en": "Eight guns, eight green lights, and nothing to shoot at. It's a tragedy.",
+            "he": "שמונה תותחים, שמונה אורות ירוקים, ואין על מה לירות. טרגדיה." },
+          { "id": "c", "moods": ["easy"], "how": "he has names for them",
+            "en": "Number four pulls a little to the left. I don't fix it. That's her character.",
+            "he": "מספר ארבע מושכת קצת שמאלה. אני לא מתקן את זה. זה האופי שלה." },
+          { "id": "d", "moods": ["loud"], "how": "running from rack to rack",
+            "en": "They're all hot, Captain! Just find me something to point them at!",
+            "he": "כולם טעונים, קפטן! רק תמצא לי על מה לכוון!" },
+          { "id": "e", "moods": ["spent"], "how": "grinning, black with smoke",
+            "en": "Barrels are still glowing. Don't touch. Look, but don't touch.",
+            "he": "התותחים עדיין לוהטים. לא לגעת. להסתכל, לא לגעת." }
+        ] },
+      { "id": "racks", "when": "At the racks in the armoury", "act": "armoury", "often": true,
+        "cues": ["Racks are full, safeties are on."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "tapping the last one shut",
+            "en": "Racks are full, safeties are on.",
+            "he": "המדפים מלאים, והכול מאובטח." },
+          { "id": "b", "moods": ["easy"], "how": "a wink",
+            "en": "Racks are full, safeties are on. I checked. You touched one, didn't you?",
+            "he": "המדפים מלאים, והכול מאובטח. בדקתי. נגעת באחד, נכון?" },
+          { "id": "c", "moods": ["easy"], "how": "proud of the order in here",
+            "en": "Everything in its place, Captain. My mother would cry if she saw this.",
+            "he": "הכול מסודר, קפטן. אמא שלי הייתה בוכה אם הייתה רואה את זה." },
+          { "id": "d", "moods": ["loud"], "how": "throwing one over",
+            "en": "Half the racks are gone! Good! That's what they're for!",
+            "he": "חצי מהמדפים ריקים! מצוין! בשביל זה הם כאן!" },
+          { "id": "e", "moods": ["spent"], "how": "counting on his fingers",
+            "en": "Two racks left. Somebody owes me a very big order.",
+            "he": "נשארו שני מדפים. מגיעה לי הזמנה ענקית." }
+        ] },
+      { "id": "hoist", "when": "At the hoist of the ventral gun", "act": "hoist", "often": true,
+        "cues": ["This is the ventral mount's hoist. She feeds from right here."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "a hand on the hoist",
+            "en": "This is the belly gun's hoist. She eats from right here.",
+            "he": "זה המנוף של תותח הבטן. היא אוכלת ישר מכאן." },
+          { "id": "b", "moods": ["easy"], "how": "whispering loudly",
+            "en": "Hear that? She's hungry.",
+            "he": "שומע את זה? היא רעבה." },
+          { "id": "c", "moods": ["loud"], "how": "hauling",
+            "en": "Watch your feet! Round coming up!",
+            "he": "זהירות על הרגליים! פגז בדרך למעלה!" }
+        ] },
+      { "id": "arcs", "when": "Over his drawings in the briefing room", "act": "plan", "often": true,
+        "cues": ["I plot the arcs on paper first. The table likes to show off."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "pencil behind his ear",
+            "en": "I draw the arcs on paper first. The table likes to show off.",
+            "he": "אני משרטט את שדות האש קודם על נייר. השולחן אוהב להשוויץ." },
+          { "id": "b", "moods": ["easy"], "how": "with a finger on the paper",
+            "en": "See this corner? Nobody covers this corner. So that's where I'd come from.",
+            "he": "רואה את הפינה הזאת? אף אחד לא מכסה אותה. אז משם אני הייתי בא." },
+          { "id": "c", "moods": ["tight"], "how": "drawing fast",
+            "en": "They keep coming in low on the left. Give me thirty degrees of roll and they're mine.",
+            "he": "הם כל הזמן באים נמוך משמאל. תן לי שלושים מעלות הטיה, והם שלי." }
+        ] },
+      { "id": "excuse", "when": "The Captain stands in his way", "act": "aisle", "often": true,
+        "cues": ["Excuse me, Captain."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "squeezing by with a grin",
+            "en": "Behind you, Captain. Armed and hungry.",
+            "he": "מאחוריך, קפטן. חמוש ורעב." },
+          { "id": "b", "moods": ["easy"], "how": "polite for once",
+            "en": "Excuse me, Captain. The guns get lonely.",
+            "he": "סליחה, קפטן. התותחים מתגעגעים." },
+          { "id": "c", "moods": ["loud"], "how": "he is running",
+            "en": "Move, Captain! Move, move!",
+            "he": "זוז, קפטן! זוז, זוז!" }
+        ] }
+    ] },
+    { "name": "Off the guns", "lines": [
+      { "id": "rounds", "when": "In the gym", "act": "gym", "often": true,
+        "cues": ["Two more rounds, then I'm back on the guns."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "between two punches",
+            "en": "Two more rounds, and I'm back on the guns.",
+            "he": "עוד שני סיבובים, ואני חוזר לתותחים." },
+          { "id": "b", "moods": ["easy"], "how": "out of breath and cheerful",
+            "en": "Hold the bag for me, Captain? No? Then talk to me.",
+            "he": "תחזיק לי את השק, קפטן? לא? אז לפחות תדבר איתי." },
+          { "id": "c", "moods": ["easy"], "how": "hitting, one word at a time",
+            "en": "This one is Tuesday. I don't like Tuesdays.",
+            "he": "זה יום שלישי. אני לא אוהב ימי שלישי." }
+        ] },
+      { "id": "stew", "when": "At the mess table", "act": "mess_table", "often": true,
+        "cues": ["Whatever Marlow puts in the stew, I want more of it."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "with his mouth full",
+            "en": "I don't know what Marlow puts in this stew. I want more of it.",
+            "he": "אני לא יודע מה מארלו מכניס לתבשיל הזה. אני רוצה עוד." },
+          { "id": "b", "moods": ["easy"], "how": "reaching across the table",
+            "en": "You're not finishing that, Captain? I'm only asking. For a friend.",
+            "he": "אתה לא גומר את זה, קפטן? אני רק שואל. בשביל חבר." },
+          { "id": "c", "moods": ["easy"], "how": "low, so that Marlow does not hear",
+            "en": "It needs chili. Don't tell him I said that. He'll cry.",
+            "he": "זה צריך צ'ילי. אל תגיד לו שאמרתי. הוא יבכה." },
+          { "id": "d", "moods": ["spent"], "how": "eating like a wolf",
+            "en": "Best stew of my life. It's always the best one after a fight.",
+            "he": "התבשיל הכי טוב בחיים שלי. אחרי קרב זה תמיד הכי טוב." }
+        ] }
+    ] },
+    { "name": "At the chess board", "lines": [
+      { "id": "chess_sit", "when": "He sits down to a game", "act": "chess",
+        "cues": ["Finally, a target that shoots back."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "turning the chair round",
+            "en": "Finally! A target that shoots back.",
+            "he": "סוף סוף! מטרה שיורה בחזרה." },
+          { "id": "b", "moods": ["easy"], "how": "cracking his knuckles",
+            "en": "Fast game, Captain. I get bored, and then I get dangerous.",
+            "he": "משחק מהיר, קפטן. אני משתעמם, ואז אני נהיה מסוכן." }
+        ] },
+      { "id": "chess_again", "when": "An old game goes on", "act": "chess",
+        "cues": ["Where were we? Right. I was winning."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "shameless",
+            "en": "Where were we? Right. I was winning.",
+            "he": "איפה היינו? נכון. אני ניצחתי." }
+        ] },
+      { "id": "chess_take", "when": "He takes a piece", "act": "chess", "often": true,
+        "cues": ["Target down.",
+          "Splash one!"],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "cool",
+            "en": "Target down.",
+            "he": "המטרה הושמדה." },
+          { "id": "b", "moods": ["easy"], "how": "delighted",
+            "en": "Splash one!",
+            "he": "אחד פחות!" },
+          { "id": "c", "moods": ["easy"], "how": "blowing over his finger",
+            "en": "Too slow, my friend.",
+            "he": "לאט מדי, חבר." }
+        ] },
+      { "id": "chess_loses", "when": "He loses a piece", "act": "chess", "often": true,
+        "cues": ["Hit taken. Still firing.",
+          "That was bait. Mostly."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "through his teeth",
+            "en": "Hit taken. Still firing.",
+            "he": "חטפתי. עדיין יורה." },
+          { "id": "b", "moods": ["easy"], "how": "not quite honest",
+            "en": "That was bait. Mostly.",
+            "he": "זה היה פיתיון. בערך." },
+          { "id": "c", "moods": ["easy"], "how": "hands in the air",
+            "en": "Hey! I was using that!",
+            "he": "היי! אני השתמשתי בו!" }
+        ] },
+      { "id": "chess_check", "when": "He gives check", "act": "chess", "often": true,
+        "cues": ["Check! Locked on."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "a slap on the table",
+            "en": "Check! Locked on.",
+            "he": "שח! ננעלתי." },
+          { "id": "b", "moods": ["easy"], "how": "singing it",
+            "en": "Check. Run, little king, run.",
+            "he": "שח. תברח, מלך קטן, תברח." }
+        ] },
+      { "id": "chess_checked", "when": "He is in check", "act": "chess", "often": true,
+        "cues": ["Evading, evading..."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "looking for a way out",
+            "en": "Evading, evading, evading.",
+            "he": "מתחמק, מתחמק, מתחמק." },
+          { "id": "b", "moods": ["easy"], "how": "offended",
+            "en": "Okay. Okay! Who taught you that?",
+            "he": "טוב. טוב! מי לימד אותך את זה?" }
+        ] },
+      { "id": "chess_win", "when": "He wins", "act": "chess",
+        "cues": ["Mate! Weapons hold."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "both arms up",
+            "en": "Mate! All guns, cease fire!",
+            "he": "מט! כל התותחים, חדל אש!" },
+          { "id": "b", "moods": ["easy"], "how": "generous in victory",
+            "en": "Mate! Don't look at me like that. You flew well.",
+            "he": "מט! אל תעשה פרצוף כזה. אתה טס יפה." }
+        ] },
+      { "id": "chess_lose", "when": "He loses", "act": "chess",
+        "cues": ["Direct hit. You got me, Captain."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "a hand on his heart, falling",
+            "en": "Direct hit. You got me, Captain.",
+            "he": "פגיעה ישירה. אני אבוד, קפטן." },
+          { "id": "b", "moods": ["easy"], "how": "already setting up again",
+            "en": "Again. Right now. That didn't count.",
+            "he": "עוד פעם. עכשיו. זה לא נחשב." }
+        ] },
+      { "id": "chess_draw", "when": "A draw", "act": "chess",
+        "cues": ["Out of ammunition, both of us. Fine."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "grudging",
+            "en": "Out of ammunition, both of us. Fine.",
+            "he": "נגמרה התחמושת, לשנינו. בסדר." }
+        ] },
+      { "id": "chess_on", "when": "He does not want a draw yet", "act": "chess",
+        "cues": ["Not yet, Captain. Let's play on."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "insulted",
+            "en": "A draw? With me? Play on!",
+            "he": "תיקו? איתי? ממשיכים!",
+            "say": { "he": "תֵּיְקוּ? איתי? ממשיכים!" } }
+        ] }
+    ] },
+    { "name": "In a vault of the Core", "lines": [
+      { "id": "vault_go", "when": "The rescue has him, and runs", "act": "vault", "heard": "vault",
+        "cues": ["Reyes: Go, go! We're right behind you!"],
+        "wordings": [
+          { "id": "a", "moods": ["loud"], "how": "firing over his shoulder",
+            "en": "Go, go! We're right behind you!",
+            "he": "רוצו, רוצו! אנחנו ממש מאחוריכם!" }
+        ] }
+    ] }
+  ]
+}

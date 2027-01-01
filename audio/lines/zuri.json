@@ -1,0 +1,46 @@
+{
+  "who": "zuri",
+  "name": { "en": "Zuri, engines", "he": "זורי, המכונות" },
+  "about": "At the pumps, from Zanzibar, thirty-four. Cool and dry; trusts machines more than people, and talks to them more, too.",
+  "manner": "cool, dry, dependable",
+  "like": "aquila",
+  "only": [
+    "morning.a", "hello.a", "evening.a", "morning_to", "hello_to", "evening_to", "friend_morning", "friend_hello",
+    "friend_evening", "cold", "bye.c", "bye.d", "greets_him.b", "greets_him.e", "greets_him.g", "after_you.a",
+    "after_you.c", "yields_one.a", "yields_one.c", "yields_one.e", "yields_many.a", "yields_many.c", "thanks.a", "thanks.c",
+    "same_way.a", "same_way.c", "full.c", "full.d", "pumps.a", "quiet_sea", "for_once", "heard_pipes",
+    "take_coat", "long_watch", "long_enough", "always_soup", "still_meet", "stair_quicker", "every_time", "the_light",
+    "down_here", "warm_in_here", "breathe_less", "ask_tomorrow", "old_boots", "chess_who", "chess_guess", "chess_again",
+    "book_face", "shark_do", "core_hums", "to_the_new", "four_years", "then_it_hums", "what_colour", "not_paint",
+    "tomatoes", "real_ones", "counts_them", "lunch_queue", "hard_over", "galley_light", "always_does", "was_me",
+    "a_fish", "they_answer", "my_cake", "jellyfish", "now_worried", "how_many", "shark_in_it", "front_door",
+    "what_say", "hold_breath", "report", "i_know", "since_when", "so_could_you", "no_name", "humming",
+    "not_humming", "the_lift", "it_was_five", "had_to", "quay_in_way", "at_four", "called_away", "yesterday",
+    "forget_it", "all_right", "noticed", "coffee_a", "say_again", "so", "yes", "long_way",
+    "it_is", "hm"
+  ],
+  "instead": {
+    "pumps.a": {
+      "en": "The pumps are fine, Captain. If not, you'd hear it from me first.",
+      "he": "המשאבות בסדר, קפטן. אם לא, ממני תשמע את זה קודם." },
+    "pumps.b": {
+      "moods": ["easy"],
+      "how": "to the Captain, whom they like",
+      "en": "All pumps running, Captain. One of them is in a mood.",
+      "he": "כל המשאבות עובדות, קפטן. לאחת מהן יש מצב רוח." },
+    "pumps.c": {
+      "moods": ["easy"],
+      "how": "to the Captain, whom they like",
+      "en": "We're dry inside, Captain. That's all you need to know.",
+      "he": "אצלנו הכול יבש, קפטן. זה כל מה שצריך לדעת." },
+    "was_me.a": {
+      "he": "זאת הייתי אני." },
+    "now_worried.a": {
+      "he": "עכשיו אני מודאגת." },
+    "i_know.a": {
+      "he": "אני יודעת." },
+    "not_humming.a": {
+      "he": "אני לא מזמזמת." }
+  },
+  "without": ["@name/Zuri"]
+}

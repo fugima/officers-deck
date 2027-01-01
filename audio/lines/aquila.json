@@ -1,0 +1,1199 @@
+{
+  "who": "aquila",
+  "name": { "en": "Aquila's people", "he": "אנשי אקווילה" },
+  "about": "What the thirty people of Aquila Station say to one another and to the Captain, before the lift and in it. Each of them says some of it, in their own voice and manner; what is only theirs is in their own book (viktor.json). In Hebrew a line is worded so that it fits whoever it is said to.",
+  "shared": "everybody at Aquila Station",
+  "words": {
+    "name": { "moods": ["easy"], "once": "en", "words": [
+      { "key": "Tomas", "en": "Tomas.", "he": "תומאס." },
+      { "key": "Ada", "en": "Ada.", "he": "עדה." },
+      { "key": "Idris", "en": "Idris.", "he": "אידריס." },
+      { "key": "Nora", "en": "Nora.", "he": "נורה." },
+      { "key": "Pavel", "en": "Pavel.", "he": "פאבל." },
+      { "key": "Mei", "en": "Mei.", "he": "מיי." },
+      { "key": "Luis", "en": "Luis.", "he": "לואיס." },
+      { "key": "Hanne", "en": "Hanne.", "he": "האנה." },
+      { "key": "Kwame", "en": "Kwame.", "he": "קוואמה." },
+      { "key": "Sofia", "en": "Sofia.", "he": "סופיה." },
+      { "key": "Anton", "en": "Anton.", "he": "אנטון." },
+      { "key": "Leila", "en": "Leila.", "he": "ליילה." },
+      { "key": "Bo", "en": "Bo.", "he": "בו." },
+      { "key": "Ines", "en": "Ines.", "he": "אינס." },
+      { "key": "Marek", "en": "Marek.", "he": "מארק." },
+      { "key": "Yuki", "en": "Yuki.", "he": "יוקי." },
+      { "key": "Arjun", "en": "Arjun.", "he": "ארג'ון." },
+      { "key": "Freya", "en": "Freya.", "he": "פרייה." },
+      { "key": "Emil", "en": "Emil.", "he": "אמיל." },
+      { "key": "Rosa", "en": "Rosa.", "he": "רוזה." },
+      { "key": "Viktor", "en": "Viktor.", "he": "ויקטור." },
+      { "key": "Zuri", "en": "Zuri.", "he": "זורי." },
+      { "key": "Hugo", "en": "Hugo.", "he": "הוגו." },
+      { "key": "Olga", "en": "Olga.", "he": "אולגה." },
+      { "key": "Noah", "en": "Noah.", "he": "נואה." },
+      { "key": "Carla", "en": "Carla.", "he": "קרלה." },
+      { "key": "Sami", "en": "Sami.", "he": "סמי." },
+      { "key": "Elin", "en": "Elin.", "he": "אלין." },
+      { "key": "Mateo", "en": "Mateo.", "he": "מתאו." },
+      { "key": "Priya", "en": "Priya.", "he": "פריה." }
+    ] }
+  },
+  "groups": [
+    { "name": "Hello and goodbye", "lines": [
+      { "id": "morning", "when": "Two who hardly know each other meet in the morning", "act": "lift_two",
+        "cues": ["Morning."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "in passing, friendly",
+            "en": "Morning.",
+            "he": "בוקר טוב." },
+          { "id": "b", "moods": ["easy"], "how": "in passing, friendly",
+            "en": "Good morning.",
+            "he": "בוקר אור." }
+        ] },
+      { "id": "hello", "when": "Two who hardly know each other meet by day", "act": "lift_two",
+        "cues": ["Hello."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "in passing, friendly",
+            "en": "Hello there.",
+            "he": "שלום שלום." },
+          { "id": "b", "moods": ["easy"], "how": "in passing, friendly",
+            "en": "Hey.",
+            "he": "היי." }
+        ] },
+      { "id": "evening", "when": "Two who hardly know each other meet in the evening", "act": "lift_two",
+        "cues": ["Evening."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "in passing, friendly",
+            "en": "Evening.",
+            "he": "ערב טוב." },
+          { "id": "b", "moods": ["easy"], "how": "in passing, friendly",
+            "en": "Good evening.",
+            "he": "ערב טוב, ערב טוב." }
+        ] },
+      { "id": "morning_to", "when": "Good morning to somebody by name", "act": "lift_two", "tail": "name",
+        "cues": ["Morning, {name}."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "friendly, going on to a name",
+            "en": "Morning,",
+            "he": "בוקר טוב," }
+        ] },
+      { "id": "hello_to", "when": "Hello to somebody by name", "act": "lift_two", "tail": "name",
+        "cues": ["Hello, {name}."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "friendly, going on to a name",
+            "en": "Hello,",
+            "he": "שלום," }
+        ] },
+      { "id": "evening_to", "when": "Good evening to somebody by name", "act": "lift_two", "tail": "name",
+        "cues": ["Evening, {name}."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "friendly, going on to a name",
+            "en": "Evening,",
+            "he": "ערב טוב," }
+        ] },
+      { "id": "friend_morning", "when": "A friend answers in the morning", "act": "lift_two", "head": "name",
+        "cues": ["{name}! Morning."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "glad to see a friend",
+            "en": "Good morning to you!",
+            "he": "בוקר מצוין!" }
+        ] },
+      { "id": "friend_hello", "when": "A friend answers by day", "act": "lift_two", "head": "name",
+        "cues": ["{name}! Hello."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "glad to see a friend",
+            "en": "Hello, hello!",
+            "he": "אהלן, אהלן!" }
+        ] },
+      { "id": "friend_evening", "when": "A friend answers in the evening", "act": "lift_two", "head": "name",
+        "cues": ["{name}! Evening."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "glad to see a friend",
+            "en": "Good evening!",
+            "he": "ערב נפלא!" }
+        ] },
+      { "id": "cold", "when": "Two who are not on speaking terms", "act": "lift_two",
+        "cues": ["{name}."],
+        "wordings": [
+          { "id": "a", "moods": ["tight"], "how": "cold, hardly a nod",
+            "en": "Right. Hello.",
+            "he": "כן. שלום." }
+        ] },
+      { "id": "bye", "when": "A friend gets out", "act": "lift_two", "tail": "name",
+        "cues": ["See you, {name}.",
+          "Later, {name}.",
+          "Take care, {name}.",
+          "Mind how you go, {name}."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "warm, going on to a name",
+            "en": "See you,",
+            "he": "נתראה," },
+          { "id": "b", "moods": ["easy"], "how": "warm, going on to a name",
+            "en": "Later,",
+            "he": "להתראות," },
+          { "id": "c", "moods": ["easy"], "how": "warm, going on to a name",
+            "en": "Take care,",
+            "he": "כל טוב," },
+          { "id": "d", "moods": ["easy"], "how": "warm, going on to a name",
+            "en": "Mind how you go,",
+            "he": "נסיעה טובה," }
+        ] }
+    ] },
+    { "name": "With the Captain in the lift", "lines": [
+      { "id": "greets_him", "when": "The Captain gets in", "act": "lift",
+        "cues": ["Captain. Where to?",
+          "Captain.",
+          "Captain. Which way?",
+          "Good to see you, Captain. Where to?"],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "friendly, making room",
+            "en": "Captain. Where to?",
+            "he": "קפטן. לאן?" },
+          { "id": "b", "moods": ["easy"], "how": "friendly, making room",
+            "en": "Captain!",
+            "he": "קפטן!" },
+          { "id": "c", "moods": ["easy"], "how": "friendly, making room",
+            "en": "Captain. Which way today?",
+            "he": "קפטן. לאן היום?" },
+          { "id": "d", "moods": ["easy"], "how": "friendly, making room",
+            "en": "Good to see you, Captain. Where to?",
+            "he": "טוב לראות אותך, קפטן. לאן?" },
+          { "id": "e", "moods": ["easy"], "how": "friendly, making room",
+            "en": "Ah, the Captain! Come in, come in.",
+            "he": "אה, הקפטן! בוא, תיכנס." },
+          { "id": "f", "moods": ["easy"], "how": "friendly, making room",
+            "en": "There's room for one more, Captain.",
+            "he": "יש מקום לעוד אחד, קפטן." },
+          { "id": "g", "moods": ["easy"], "how": "friendly, making room",
+            "en": "Captain. You say when.",
+            "he": "קפטן. רק תגיד מתי." },
+          { "id": "h", "moods": ["easy"], "how": "friendly, making room",
+            "en": "Hello, Captain. Busy day?",
+            "he": "שלום, קפטן. יום עמוס?" }
+        ] },
+      { "id": "after_you", "when": "The door is free, and the Captain stands before it too", "act": "lift",
+        "cues": ["After you, Captain.",
+          "You first, Captain.",
+          "Please, Captain. After you.",
+          "Go ahead, Captain."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "polite, a small gesture at the door",
+            "en": "After you, Captain.",
+            "he": "אחריך, קפטן." },
+          { "id": "b", "moods": ["easy"], "how": "polite, a small gesture at the door",
+            "en": "You first, Captain.",
+            "he": "אתה ראשון, קפטן." },
+          { "id": "c", "moods": ["easy"], "how": "polite, a small gesture at the door",
+            "en": "Please, Captain. After you.",
+            "he": "בבקשה, קפטן. אחריך." },
+          { "id": "d", "moods": ["easy"], "how": "polite, a small gesture at the door",
+            "en": "Go ahead, Captain.",
+            "he": "קדימה, קפטן, תיכנס." },
+          { "id": "e", "moods": ["easy"], "how": "polite, a small gesture at the door",
+            "en": "Go on, Captain, I'm in no hurry.",
+            "he": "תיכנס, קפטן, אני לא ממהר." }
+        ] },
+      { "id": "yields_one", "when": "The Captain wants to go another way: one gets out", "act": "lift",
+        "cues": ["All yours, Captain. I'll take the next one.",
+          "I was going the other way, Captain. I'll take another.",
+          "No trouble, Captain. I'll get the next one.",
+          "Then this is my stop, Captain. I'll take another.",
+          "Of course, Captain. I'll wait for the next one."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "good-natured, already on the way out",
+            "en": "All yours, Captain. I'll take the next one.",
+            "he": "כולה שלך, קפטן. אני אקח את הבאה." },
+          { "id": "b", "moods": ["easy"], "how": "good-natured, already on the way out",
+            "en": "I was going the other way, Captain. I'll take another.",
+            "he": "אני בכלל בכיוון השני, קפטן. אקח אחרת." },
+          { "id": "c", "moods": ["easy"], "how": "good-natured, already on the way out",
+            "en": "No trouble, Captain. I'll get the next one.",
+            "he": "אין בעיה, קפטן. אחכה לבאה." },
+          { "id": "d", "moods": ["easy"], "how": "good-natured, already on the way out",
+            "en": "Then this is my stop, Captain. I'll take another.",
+            "he": "אז זו התחנה שלי, קפטן. אקח אחרת." },
+          { "id": "e", "moods": ["easy"], "how": "good-natured, already on the way out",
+            "en": "Of course, Captain. I'll wait for the next one.",
+            "he": "כמובן, קפטן. אני אחכה לבאה." },
+          { "id": "f", "moods": ["easy"], "how": "good-natured, already on the way out",
+            "en": "She's yours, Captain. I could do with the walk.",
+            "he": "היא שלך, קפטן. קצת הליכה לא תזיק לי." }
+        ] },
+      { "id": "yields_many", "when": "The Captain wants to go another way: several get out", "act": "lift",
+        "cues": ["All yours, Captain. We'll take the next one.",
+          "We are going the other way, Captain. We'll take another.",
+          "No trouble, Captain. We'll get the next one.",
+          "Then this is our stop, Captain. We'll take another.",
+          "Of course, Captain. We'll wait for the next one."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "good-natured, for the others too",
+            "en": "All yours, Captain. We'll take the next one.",
+            "he": "כולה שלך, קפטן. אנחנו ניקח את הבאה." },
+          { "id": "b", "moods": ["easy"], "how": "good-natured, for the others too",
+            "en": "We're going the other way, Captain. We'll take another.",
+            "he": "אנחנו בכיוון השני, קפטן. ניקח אחרת." },
+          { "id": "c", "moods": ["easy"], "how": "good-natured, for the others too",
+            "en": "No trouble, Captain. We'll get the next one.",
+            "he": "אין בעיה, קפטן. נחכה לבאה." },
+          { "id": "d", "moods": ["easy"], "how": "good-natured, for the others too",
+            "en": "Then this is our stop, Captain. We'll take another.",
+            "he": "אז זו התחנה שלנו, קפטן. ניקח אחרת." },
+          { "id": "e", "moods": ["easy"], "how": "good-natured, for the others too",
+            "en": "Of course, Captain. We'll wait for the next one.",
+            "he": "כמובן, קפטן. אנחנו נחכה לבאה." }
+        ] },
+      { "id": "thanks", "when": "The Captain lets them off first", "act": "lift",
+        "cues": ["Thank you, Captain.",
+          "Very kind, Captain.",
+          "Much obliged, Captain.",
+          "That is good of you, Captain."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "pleased, getting out",
+            "en": "Thank you, Captain.",
+            "he": "תודה, קפטן." },
+          { "id": "b", "moods": ["easy"], "how": "pleased, getting out",
+            "en": "Very kind, Captain.",
+            "he": "אתה נדיב מאוד, קפטן." },
+          { "id": "c", "moods": ["easy"], "how": "pleased, getting out",
+            "en": "Much obliged, Captain.",
+            "he": "תודה רבה לך, קפטן." },
+          { "id": "d", "moods": ["easy"], "how": "pleased, getting out",
+            "en": "That's good of you, Captain.",
+            "he": "תודה, קפטן. זה ממש נחמד." },
+          { "id": "e", "moods": ["easy"], "how": "pleased, getting out",
+            "en": "Cheers, Captain.",
+            "he": "אלוף, קפטן. תודה." }
+        ] },
+      { "id": "same_way", "when": "The Captain goes where they go", "act": "lift",
+        "cues": ["Same for me, Captain.",
+          "My way too, Captain.",
+          "That suits me, Captain."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "content",
+            "en": "Same for me, Captain.",
+            "he": "גם אני לשם, קפטן." },
+          { "id": "b", "moods": ["easy"], "how": "content",
+            "en": "My way too, Captain.",
+            "he": "זה גם הכיוון שלי, קפטן." },
+          { "id": "c", "moods": ["easy"], "how": "content",
+            "en": "That suits me, Captain.",
+            "he": "מתאים לי, קפטן." }
+        ] },
+      { "id": "full", "when": "The pod is full", "act": "lift",
+        "cues": ["Full. I'll take the next one.",
+          "No room. Next one, then.",
+          "I'll wait. It's full.",
+          "Not with my elbows. Next one."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "resigned, half to themselves",
+            "en": "Full. I'll take the next one.",
+            "he": "מלא. אקח את הבאה." },
+          { "id": "b", "moods": ["easy"], "how": "resigned, half to themselves",
+            "en": "No room. Next one, then.",
+            "he": "אין מקום. אז הבאה." },
+          { "id": "c", "moods": ["easy"], "how": "resigned, half to themselves",
+            "en": "I'll wait. It's full.",
+            "he": "אני אחכה. מלא שם." },
+          { "id": "d", "moods": ["easy"], "how": "resigned, half to themselves",
+            "en": "Not with my elbows. Next one.",
+            "he": "לא עם המרפקים שלי. הבאה." }
+        ] }
+    ] },
+    { "name": "To the Captain, about their work", "lines": [
+      { "id": "watch_quiet", "when": "The watch reports: a quiet day", "act": "lift",
+        "cues": ["All quiet on the watch, Captain."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "to the Captain, whom they like",
+            "en": "All quiet on the watch, Captain.",
+            "he": "הכול רגוע במשמרת, קפטן." }
+        ] },
+      { "id": "watch_blows", "when": "The watch reports: wind", "act": "lift",
+        "cues": ["It is blowing up outside, Captain. We have an eye on it."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "to the Captain, whom they like",
+            "en": "It's blowing up outside, Captain. We have an eye on it.",
+            "he": "הרוח מתחזקת בחוץ, קפטן. אנחנו עם יד על הדופק." }
+        ] },
+      { "id": "officer_aboard", "when": "The officer of the watch sees him", "act": "lift",
+        "cues": ["Good to have you aboard, Captain."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "to the Captain, whom they like",
+            "en": "Good to have you aboard, Captain.",
+            "he": "טוב שאתה איתנו, קפטן." }
+        ] },
+      { "id": "deck_cruiser", "when": "The deck crew, with his cruiser on the deck", "act": "lift",
+        "cues": ["Your cruiser stands well, Captain. We went round her twice."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "to the Captain, whom they like",
+            "en": "Your cruiser stands well, Captain. We went round her twice.",
+            "he": "הסיירת שלך עומדת יפה, קפטן. עברנו עליה פעמיים." }
+        ] },
+      { "id": "deck_clear", "when": "The deck crew, with the deck empty", "act": "lift",
+        "cues": ["The deck is clear for you, Captain, whenever you like."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "to the Captain, whom they like",
+            "en": "The deck's clear for you, Captain, whenever you like.",
+            "he": "הסיפון פנוי בשבילך, קפטן, מתי שתרצה." }
+        ] },
+      { "id": "dock_boat", "when": "At the docks, with his boat in dock two", "act": "lift",
+        "cues": ["Your boat lies well in dock two, Captain."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "to the Captain, whom they like",
+            "en": "Your boat lies well in dock two, Captain.",
+            "he": "הספינה שלך עומדת יפה ברציף שתיים, קפטן." }
+        ] },
+      { "id": "dock_free", "when": "At the docks, with dock two empty", "act": "lift",
+        "cues": ["Dock two is yours, Captain, day and night."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "to the Captain, whom they like",
+            "en": "Dock two is yours, Captain, day and night.",
+            "he": "רציף שתיים שלך, קפטן, יום ולילה." }
+        ] },
+      { "id": "lab_glows", "when": "The laboratory asks him in", "act": "lift",
+        "cues": ["Come by the laboratory some time, Captain. We have something that glows."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "to the Captain, whom they like",
+            "en": "Come by the laboratory some time, Captain. We have something that glows.",
+            "he": "תקפוץ פעם למעבדה, קפטן. יש לנו משהו שזוהר." }
+        ] },
+      { "id": "soup", "when": "The cook sees him", "act": "lift",
+        "cues": ["There is soup, Captain. There is always soup."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "to the Captain, whom they like",
+            "en": "There's soup, Captain. There's always soup.",
+            "he": "יש מרק, קפטן. תמיד יש מרק." }
+        ] },
+      { "id": "green", "when": "The gardener asks him in", "act": "lift",
+        "cues": ["Come and see the garden, Captain. It is the only green for forty miles."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "to the Captain, whom they like",
+            "en": "Come and see the garden, Captain. It's the only green for forty miles.",
+            "he": "בוא לראות את הגן, קפטן. זה הירוק היחיד ברדיוס של ארבעים מייל." }
+        ] },
+      { "id": "pumps", "when": "The pump room reports", "act": "lift",
+        "cues": ["The pumps are fine, Captain. I would tell you."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "to the Captain, whom they like",
+            "en": "The pumps are fine, Captain. I'd tell you.",
+            "he": "המשאבות בסדר, קפטן. אחרת הייתי אומר לך." }
+        ] },
+      { "id": "cold_down", "when": "The diver has been down", "act": "lift",
+        "cues": ["Cold down there today, Captain."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "to the Captain, whom they like",
+            "en": "Cold down there today, Captain.",
+            "he": "קר שם למטה היום, קפטן." }
+        ] },
+      { "id": "off_duty", "when": "Somebody who is off duty", "act": "lift",
+        "cues": ["Off duty, Captain. Officially."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "to the Captain, whom they like",
+            "en": "Off duty, Captain. Officially.",
+            "he": "לא במשמרת, קפטן. רשמית." }
+        ] },
+      { "id": "on_my_way", "when": "Somebody who should be somewhere else", "act": "lift",
+        "cues": ["I was just on my way, Captain."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "to the Captain, whom they like",
+            "en": "I was just on my way, Captain.",
+            "he": "בדיוק הייתי בדרך, קפטן." }
+        ] }
+    ] },
+    { "name": "Small talk", "lines": [
+      { "id": "quiet_sea", "when": "Small talk about a quiet sea", "act": "lift_two",
+        "cues": ["Quiet sea today."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"],
+            "en": "Quiet sea today.",
+            "he": "הים רגוע היום." }
+        ] },
+      { "id": "for_once", "when": "...and the answer", "act": "lift_two",
+        "cues": ["For once."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "dry",
+            "en": "For once.",
+            "he": "סוף סוף." }
+        ] },
+      { "id": "terrace_blows", "when": "Small talk about the wind", "act": "lift_two",
+        "cues": ["It blows up on the terrace."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"],
+            "en": "It's blowing hard up on the terrace.",
+            "he": "נושבת רוח חזקה במרפסת." }
+        ] },
+      { "id": "heard_pipes", "when": "...and the answer", "act": "lift_two",
+        "cues": ["I heard it in the pipes."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"],
+            "en": "I could hear it in the pipes.",
+            "he": "שמעתי את זה בצינורות." }
+        ] },
+      { "id": "still_raining", "when": "Small talk about the rain", "act": "lift_two",
+        "cues": ["Still raining up there?"],
+        "wordings": [
+          { "id": "a", "moods": ["easy"],
+            "en": "Still raining up there?",
+            "he": "עדיין יורד גשם למעלה?" }
+        ] },
+      { "id": "take_coat", "when": "...and the answer", "act": "lift_two",
+        "cues": ["Take a coat."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "dry",
+            "en": "Take a coat.",
+            "he": "כדאי לקחת מעיל." }
+        ] },
+      { "id": "long_watch", "when": "Small talk after a watch", "act": "lift_two",
+        "cues": ["Long watch?"],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "with sympathy",
+            "en": "Long watch?",
+            "he": "משמרת ארוכה?" }
+        ] },
+      { "id": "long_enough", "when": "...and the answer", "act": "lift_two",
+        "cues": ["Long enough."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "tired, half a laugh",
+            "en": "Long enough.",
+            "he": "ארוכה מספיק." }
+        ] },
+      { "id": "canteen_left", "when": "Small talk about food", "act": "lift_two",
+        "cues": ["Is there anything left in the canteen?"],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "hungry, hopeful",
+            "en": "Anything left in the canteen?",
+            "he": "נשאר משהו בחדר האוכל?" }
+        ] },
+      { "id": "always_soup", "when": "...and the answer", "act": "lift_two",
+        "cues": ["Soup. There is always soup."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "resigned to it",
+            "en": "Soup. There's always soup.",
+            "he": "מרק. תמיד יש מרק." }
+        ] },
+      { "id": "three_lifts", "when": "Small talk about the lift", "act": "lift_two",
+        "cues": ["Three lifts now."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"],
+            "en": "Three lifts we've got now.",
+            "he": "שלוש מעליות יש לנו עכשיו." }
+        ] },
+      { "id": "still_meet", "when": "...and the answer", "act": "lift_two",
+        "cues": ["And still we meet."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "amused",
+            "en": "And still we meet.",
+            "he": "ובכל זאת אנחנו נפגשים." }
+        ] },
+      { "id": "stair_quicker", "when": "Small talk about the stair", "act": "lift_two",
+        "cues": ["The stair would have been quicker."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "a sigh",
+            "en": "The stairs would've been quicker.",
+            "he": "במדרגות היה יותר מהר." }
+        ] },
+      { "id": "every_time", "when": "...and the answer", "act": "lift_two",
+        "cues": ["You say that every time."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "teasing",
+            "en": "You say that every time.",
+            "he": "כל פעם אותו משפט." }
+        ] },
+      { "id": "look_tired", "when": "Small talk about a face", "act": "lift_two",
+        "cues": ["You look tired."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "kindly",
+            "en": "You look tired.",
+            "he": "לילה קצר, מה?" }
+        ] },
+      { "id": "the_light", "when": "...and the answer", "act": "lift_two",
+        "cues": ["It is the light in here."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "quick, a little offended",
+            "en": "It's the light in here.",
+            "he": "זה האור פה." }
+        ] },
+      { "id": "is_it_tuesday", "when": "Small talk about the day", "act": "lift_two",
+        "cues": ["Is it Tuesday?"],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "honestly not sure",
+            "en": "Is it Tuesday?",
+            "he": "היום יום שלישי?" }
+        ] },
+      { "id": "down_here", "when": "...and the answer", "act": "lift_two",
+        "cues": ["It is down here."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "dry",
+            "en": "It is down here.",
+            "he": "כאן למטה, כן." }
+        ] },
+      { "id": "warm_in_here", "when": "Small talk in a full pod", "act": "lift_two",
+        "cues": ["Warm in here."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"],
+            "en": "Warm in here.",
+            "he": "חם פה." }
+        ] },
+      { "id": "breathe_less", "when": "...and the answer", "act": "lift_two",
+        "cues": ["Breathe less."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "deadpan",
+            "en": "Breathe less.",
+            "he": "לנשום פחות." }
+        ] },
+      { "id": "busy_day", "when": "Small talk about work", "act": "lift_two",
+        "cues": ["Busy day?"],
+        "wordings": [
+          { "id": "a", "moods": ["easy"],
+            "en": "Busy day?",
+            "he": "יום עמוס?" }
+        ] },
+      { "id": "ask_tomorrow", "when": "...and the answer", "act": "lift_two",
+        "cues": ["Ask me tomorrow."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "a tired laugh",
+            "en": "Ask me tomorrow.",
+            "he": "נדבר על זה מחר." }
+        ] },
+      { "id": "new_boots", "when": "Small talk about boots", "act": "lift_two",
+        "cues": ["New boots?"],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "looking down, impressed",
+            "en": "New boots?",
+            "he": "נעליים חדשות?" }
+        ] },
+      { "id": "old_boots", "when": "...and the answer", "act": "lift_two",
+        "cues": ["Old boots. New laces."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "proud",
+            "en": "Old boots. New laces.",
+            "he": "נעליים ישנות. שרוכים חדשים.",
+            "say": { "he": "נעליים ישנות. שְׂרוֹכִים חדשים." } }
+        ] }
+    ] },
+    { "name": "Stories among friends", "lines": [
+      { "id": "chess_who", "when": "Who won at chess: the question", "act": "lift_two",
+        "cues": ["Did you hear who won at chess last night?"],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "bursting to tell it",
+            "en": "Guess who won at chess last night.",
+            "he": "מי ניצח אתמול בשחמט? ניחוש אחד." }
+        ] },
+      { "id": "chess_guess", "when": "...the guess", "act": "lift_two", "tail": "name", "sample": "Priya",
+        "cues": ["Let me guess. {name}."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "knowing the answer already",
+            "en": "Let me guess:",
+            "he": "הניחוש שלי:" }
+        ] },
+      { "id": "chess_again", "when": "...and it is right", "act": "lift_two", "head": "name", "sample": "Priya",
+        "cues": ["{name}. Again."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "shaking the head",
+            "en": "Again.",
+            "he": "שוב." }
+        ] },
+      { "id": "asleep", "when": "Somebody asleep in the library", "act": "lift_two", "head": "name", "sample": "Emil",
+        "cues": ["{name}. Asleep in the library."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "delighted to tell it",
+            "en": "Asleep in the library.",
+            "he": "שינה עמוקה, בספרייה." }
+        ] },
+      { "id": "book_face", "when": "...the question", "act": "lift_two",
+        "cues": ["With the book on the face?"],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "about to laugh",
+            "en": "With the book on the face?",
+            "he": "עם הספר על הפנים?" }
+        ] },
+      { "id": "book_face_yes", "when": "...and yes", "act": "lift_two",
+        "cues": ["With the book on the face."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "solemn, then a laugh",
+            "en": "With the book on the face.",
+            "he": "עם הספר על הפנים." }
+        ] },
+      { "id": "shark", "when": "A shark at the window", "act": "lift_two",
+        "cues": ["A shark looked in at the lounge window."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "as if it were nothing",
+            "en": "A shark looked in at the lounge window.",
+            "he": "כריש הציץ אתמול דרך החלון של הטרקלין." }
+        ] },
+      { "id": "shark_do", "when": "...the question", "act": "lift_two",
+        "cues": ["What did you do?"],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "wide-eyed",
+            "en": "And what did you do?",
+            "he": "ומה קרה?" }
+        ] },
+      { "id": "shark_back", "when": "...and the answer", "act": "lift_two",
+        "cues": ["I looked back."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "deadpan",
+            "en": "I looked back.",
+            "he": "הצצתי בחזרה." }
+        ] },
+      { "id": "core_hums", "when": "The Core hums at night", "act": "lift_two",
+        "cues": ["They say the Core hums at night."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "lowered voice",
+            "en": "They say the Core hums at night.",
+            "he": "אומרים שהליבה מזמזמת בלילות." }
+        ] },
+      { "id": "to_the_new", "when": "...somebody does not believe it", "act": "lift_two",
+        "cues": ["They tell that to everybody who is new."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "waving it away",
+            "en": "They tell that to everybody who's new.",
+            "he": "את זה מספרים לכל החדשים." }
+        ] },
+      { "id": "four_years", "when": "...but", "act": "lift_two",
+        "cues": ["I have been here four years."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "quietly",
+            "en": "I've been here four years.",
+            "he": "אני כאן כבר ארבע שנים." }
+        ] },
+      { "id": "then_it_hums", "when": "...and then", "act": "lift_two",
+        "cues": ["Then it hums."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "after a moment, serious",
+            "en": "Then it hums.",
+            "he": "אז היא מזמזמת." }
+        ] },
+      { "id": "painted_door", "when": "The pump room door has been painted", "act": "lift_two", "tail": "name", "sample": "Hugo",
+        "cues": ["Somebody has painted the pump room door. {name}."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "gossip, the name comes last",
+            "en": "Somebody's painted the pump room door. It was",
+            "he": "מישהו מרח צבע על הדלת של חדר המשאבות. החשד נופל על" }
+        ] },
+      { "id": "what_colour", "when": "...the question", "act": "lift_two",
+        "cues": ["What colour?"],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "fearing the worst",
+            "en": "What colour?",
+            "he": "באיזה צבע?" }
+        ] },
+      { "id": "nobody_dares", "when": "...and the answer", "act": "lift_two",
+        "cues": ["Nobody dares to ask."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "lowered voice",
+            "en": "Nobody dares to ask.",
+            "he": "אף אחד לא מעז לשאול." }
+        ] },
+      { "id": "paint_sleeve", "when": "Something on a sleeve", "act": "lift_two",
+        "cues": ["You have paint on your sleeve."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "curious",
+            "en": "Is that paint on your sleeve?",
+            "he": "זה צבע, שם על השרוול?",
+            "say": { "he": "זה צבע, שם על הַשַּׁרְווּל?" } }
+        ] },
+      { "id": "not_paint", "when": "...the answer", "act": "lift_two",
+        "cues": ["It is not paint."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "flat",
+            "en": "It's not paint.",
+            "he": "זה לא צבע." }
+        ] },
+      { "id": "not_ask", "when": "...and that is that", "act": "lift_two",
+        "cues": ["I will not ask."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "taking a step back",
+            "en": "Then I won't ask.",
+            "he": "אז לא שאלתי." }
+        ] },
+      { "id": "tomatoes", "when": "The garden has tomatoes", "act": "lift_two",
+        "cues": ["The garden has tomatoes."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "as if it were gold",
+            "en": "The garden has tomatoes.",
+            "he": "יש עגבניות בגן." }
+        ] },
+      { "id": "real_ones", "when": "...the question", "act": "lift_two",
+        "cues": ["Real ones?"],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "not daring to believe it",
+            "en": "Real ones?",
+            "he": "אמיתיות?" }
+        ] },
+      { "id": "counts_them", "when": "...and the warning", "act": "lift_two",
+        "cues": ["Viktor counts them. Every morning."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "a warning",
+            "en": "Viktor counts them. Every morning.",
+            "he": "ויקטור סופר אותן. כל בוקר." }
+        ] },
+      { "id": "boat_two", "when": "The Captain's boat is in", "act": "lift_two",
+        "cues": ["The Captain's boat is in dock two."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"],
+            "en": "The Captain's boat is in dock two.",
+            "he": "הספינה של הקפטן ברציף שתיים." }
+        ] },
+      { "id": "lunch_queue", "when": "...and what that means", "act": "lift_two",
+        "cues": ["Then there will be a queue for lunch."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "a groan",
+            "en": "Then there'll be a queue for lunch.",
+            "he": "אז יהיה תור לארוחת הצהריים." }
+        ] },
+      { "id": "cruiser_in", "when": "The cruiser has come in", "act": "lift_two",
+        "cues": ["Did you see the cruiser come in?"],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "still excited",
+            "en": "Did you see the cruiser come in?",
+            "he": "איזו כניסה הייתה לסיירת!" }
+        ] },
+      { "id": "hard_over", "when": "...how", "act": "lift_two",
+        "cues": ["Hard over, right past the tower."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "excited, showing it with a hand",
+            "en": "Hard over, right past the tower!",
+            "he": "פנייה חדה, ממש ליד המגדל!" }
+        ] },
+      { "id": "my_coffee", "when": "...and what came of it", "act": "lift_two",
+        "cues": ["My coffee saw it too."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "looking down at a stain",
+            "en": "My coffee saw it too.",
+            "he": "גם הקפה שלי ראה." }
+        ] },
+      { "id": "galley_light", "when": "The galley light was on", "act": "lift_two",
+        "cues": ["Somebody left the galley light on."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"],
+            "en": "Somebody left the galley light on.",
+            "he": "מישהו השאיר את האור במטבח דולק." }
+        ] },
+      { "id": "always_does", "when": "...the answer", "act": "lift_two",
+        "cues": ["Somebody always does."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "shrugging",
+            "en": "Somebody always does.",
+            "he": "תמיד מישהו משאיר." }
+        ] },
+      { "id": "was_me", "when": "...and the truth", "act": "lift_two",
+        "cues": ["It was me."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "small voice, guilty",
+            "en": "It was me.",
+            "he": "זה הייתי אני." }
+        ] },
+      { "id": "light_keel", "when": "A light past the keel", "act": "lift_two",
+        "cues": ["I saw a light last night. Down past the keel."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "lowered voice",
+            "en": "I saw a light last night. Down past the keel.",
+            "he": "ראיתי אור אתמול בלילה. למטה, מתחת לשדרית." }
+        ] },
+      { "id": "a_fish", "when": "...the question", "act": "lift_two",
+        "cues": ["A fish?"],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "hopeful",
+            "en": "A fish?",
+            "he": "דג?" }
+        ] },
+      { "id": "fish_blink", "when": "...and the answer", "act": "lift_two",
+        "cues": ["Fish do not blink twice and wait."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "slowly, a shiver",
+            "en": "Fish don't blink twice and wait.",
+            "he": "דגים לא מהבהבים פעמיים ומחכים." }
+        ] },
+      { "id": "talks_pumps", "when": "Somebody talks to the pumps", "act": "lift_two", "head": "name", "sample": "Zuri",
+        "cues": ["{name}. Talking to the pumps again."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "amused",
+            "en": "Talking to the pumps again.",
+            "he": "שוב בשיחות עם המשאבות." }
+        ] },
+      { "id": "they_answer", "when": "...the question", "act": "lift_two",
+        "cues": ["Do they answer?"],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "curious",
+            "en": "Do they answer?",
+            "he": "והן עונות?" }
+        ] },
+      { "id": "they_run", "when": "...and the answer", "act": "lift_two",
+        "cues": ["They run, don't they?"],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "defending it",
+            "en": "They run, don't they?",
+            "he": "הן עובדות, לא?" }
+        ] },
+      { "id": "my_cake", "when": "The cake is gone", "act": "lift_two",
+        "cues": ["Somebody ate my cake. It was in the laboratory fridge."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "outraged",
+            "en": "Somebody ate my cake. It was in the laboratory fridge.",
+            "he": "מישהו אכל לי את העוגה. היא הייתה במקרר של המעבדה." }
+        ] },
+      { "id": "jellyfish", "when": "...the question", "act": "lift_two",
+        "cues": ["Next to the jellyfish?"],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "alarmed",
+            "en": "Next to the jellyfish?",
+            "he": "ליד המדוזות?" }
+        ] },
+      { "id": "now_worried", "when": "...and now", "act": "lift_two",
+        "cues": ["Now I am worried."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "after a moment",
+            "en": "Now I'm worried.",
+            "he": "עכשיו אני מודאג." }
+        ] },
+      { "id": "count_steps", "when": "Counting the stairs", "act": "lift_two",
+        "cues": ["I wanted to count the steps of the stair."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"],
+            "en": "I wanted to count the steps on the stairs.",
+            "he": "רציתי לספור את המדרגות." }
+        ] },
+      { "id": "how_many", "when": "...the question", "act": "lift_two",
+        "cues": ["How many are there?"],
+        "wordings": [
+          { "id": "a", "moods": ["easy"],
+            "en": "How many are there?",
+            "he": "וכמה יש?" }
+        ] },
+      { "id": "start_again", "when": "...and the answer", "act": "lift_two",
+        "cues": ["Somebody said hello. I had to start again."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "bitter, half laughing",
+            "en": "Somebody said hello. I had to start again.",
+            "he": "מישהו אמר שלום. נאלצתי להתחיל מחדש." }
+        ] },
+      { "id": "film_friday", "when": "A film on Friday", "act": "lift_two",
+        "cues": ["There is a film on Friday."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "looking forward to it",
+            "en": "There's a film on Friday.",
+            "he": "יש סרט ביום שישי." }
+        ] },
+      { "id": "shark_in_it", "when": "...the question", "act": "lift_two",
+        "cues": ["Is there a shark in it?"],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "suspicious",
+            "en": "Is there a shark in it?",
+            "he": "יש בו כריש?" }
+        ] },
+      { "id": "always_shark", "when": "...and the answer", "act": "lift_two",
+        "cues": ["There is always a shark in it."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "resigned",
+            "en": "There's always a shark in it.",
+            "he": "תמיד יש בו כריש." }
+        ] },
+      { "id": "front_door", "when": "Somebody new", "act": "lift_two",
+        "cues": ["The new one asked me where the front door is."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "still laughing about it",
+            "en": "The new one asked me where the front door is.",
+            "he": "החדש שאל אותי איפה הדלת הראשית." }
+        ] },
+      { "id": "what_say", "when": "...the question", "act": "lift_two",
+        "cues": ["What did you say?"],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "grinning already",
+            "en": "And what did you say?",
+            "he": "ומה הייתה התשובה?" }
+        ] },
+      { "id": "hold_breath", "when": "...and the answer", "act": "lift_two",
+        "cues": ["Down. And hold your breath."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "deadpan",
+            "en": "Down. And hold your breath.",
+            "he": "למטה. ולעצור את הנשימה." }
+        ] }
+    ] },
+    { "name": "Something to settle", "lines": [
+      { "id": "report", "when": "A report is late", "act": "lift_two",
+        "cues": ["I am still waiting for that report."],
+        "wordings": [
+          { "id": "a", "moods": ["tight"], "how": "annoyed, keeping it down",
+            "en": "I'm still waiting for that report.",
+            "he": "הדוח הזה עדיין לא אצלי." }
+        ] },
+      { "id": "i_know", "when": "...the answer", "act": "lift_two",
+        "cues": ["I know."],
+        "wordings": [
+          { "id": "a", "moods": ["tight"], "how": "short, guilty",
+            "en": "I know.",
+            "he": "אני יודע." }
+        ] },
+      { "id": "since_when", "when": "...and since when", "act": "lift_two",
+        "cues": ["Since the day before yesterday."],
+        "wordings": [
+          { "id": "a", "moods": ["tight"], "how": "pointed",
+            "en": "Since the day before yesterday.",
+            "he": "מחכים לו משלשום." }
+        ] },
+      { "id": "at_meeting", "when": "Nobody said anything at the meeting", "act": "lift_two",
+        "cues": ["You could have said something at the meeting."],
+        "wordings": [
+          { "id": "a", "moods": ["tight"], "how": "hurt, sharp",
+            "en": "You could have said something at the meeting.",
+            "he": "מילה אחת בישיבה הייתה עוזרת." }
+        ] },
+      { "id": "so_could_you", "when": "...the answer", "act": "lift_two",
+        "cues": ["So could you."],
+        "wordings": [
+          { "id": "a", "moods": ["tight"], "how": "sharp",
+            "en": "So could you.",
+            "he": "זה נכון לשני הצדדים." }
+        ] },
+      { "id": "my_cup", "when": "Whose cup it was", "act": "lift_two",
+        "cues": ["Was that my cup you had?"],
+        "wordings": [
+          { "id": "a", "moods": ["tight"], "how": "suspicious",
+            "en": "Was that my cup you had?",
+            "he": "זאת הייתה הכוס שלי, נכון?" }
+        ] },
+      { "id": "no_name", "when": "...the answer", "act": "lift_two",
+        "cues": ["It had no name on it."],
+        "wordings": [
+          { "id": "a", "moods": ["tight"], "how": "innocent",
+            "en": "It had no name on it.",
+            "he": "לא היה כתוב עליה כלום." }
+        ] },
+      { "id": "my_name", "when": "...and the proof", "act": "lift_two",
+        "cues": ["It had my name on it."],
+        "wordings": [
+          { "id": "a", "moods": ["tight"], "how": "cold",
+            "en": "It had my name on it.",
+            "he": "היה עליה השם שלי." }
+        ] },
+      { "id": "humming", "when": "Somebody hums", "act": "lift_two",
+        "cues": ["You are humming again."],
+        "wordings": [
+          { "id": "a", "moods": ["tight"], "how": "irritated",
+            "en": "You're humming again.",
+            "he": "שוב הזמזום הזה.",
+            "say": { "he": "שוב הַזִּמְזוּם הזה." } }
+        ] },
+      { "id": "not_humming", "when": "...the answer", "act": "lift_two",
+        "cues": ["I am not humming."],
+        "wordings": [
+          { "id": "a", "moods": ["tight"], "how": "irritated too",
+            "en": "I'm not humming.",
+            "he": "אני לא מזמזם." }
+        ] },
+      { "id": "the_lift", "when": "...then", "act": "lift_two",
+        "cues": ["Then it is the lift."],
+        "wordings": [
+          { "id": "a", "moods": ["tight"], "how": "not believing a word",
+            "en": "Then it's the lift.",
+            "he": "אז זאת המעלית." }
+        ] },
+      { "id": "five_minutes", "when": "Somebody was late", "act": "lift_two",
+        "cues": ["You said five minutes."],
+        "wordings": [
+          { "id": "a", "moods": ["tight"], "how": "accusing",
+            "en": "You said five minutes.",
+            "he": "סיכמנו על חמש דקות." }
+        ] },
+      { "id": "it_was_five", "when": "...the answer", "act": "lift_two",
+        "cues": ["It was five minutes."],
+        "wordings": [
+          { "id": "a", "moods": ["tight"], "how": "stubborn",
+            "en": "It was five minutes.",
+            "he": "אלה היו חמש דקות." }
+        ] },
+      { "id": "an_hour", "when": "...and the clock", "act": "lift_two",
+        "cues": ["It was an hour."],
+        "wordings": [
+          { "id": "a", "moods": ["tight"], "how": "very exact",
+            "en": "It was an hour.",
+            "he": "זאת הייתה שעה." }
+        ] },
+      { "id": "last_coffee", "when": "The last coffee", "act": "lift_two",
+        "cues": ["You took the last coffee."],
+        "wordings": [
+          { "id": "a", "moods": ["tight"], "how": "accusing, a look",
+            "en": "You took the last coffee.",
+            "he": "מישהו לקח את הקפה האחרון." }
+        ] },
+      { "id": "had_to", "when": "...the answer", "act": "lift_two",
+        "cues": ["Somebody had to."],
+        "wordings": [
+          { "id": "a", "moods": ["tight"], "how": "not sorry at all",
+            "en": "Somebody had to.",
+            "he": "מישהו היה חייב." }
+        ] },
+      { "id": "crates", "when": "Crates in the way", "act": "lift_two",
+        "cues": ["Your crates are still on my quay."],
+        "wordings": [
+          { "id": "a", "moods": ["tight"], "how": "annoyed",
+            "en": "Your crates are still on my quay.",
+            "he": "הארגזים עדיין על הרציף שלי." }
+        ] },
+      { "id": "quay_in_way", "when": "...the answer", "act": "lift_two",
+        "cues": ["Your quay is still in my way."],
+        "wordings": [
+          { "id": "a", "moods": ["tight"], "how": "giving it back",
+            "en": "Your quay is still in my way.",
+            "he": "הרציף הזה עדיין באמצע הדרך שלי." }
+        ] },
+      { "id": "at_four", "when": "A call in the night", "act": "lift_two",
+        "cues": ["You rang me up at four. For a lamp."],
+        "wordings": [
+          { "id": "a", "moods": ["tight"], "how": "still tired and angry",
+            "en": "You rang me at four in the morning. For a lamp.",
+            "he": "טלפון בארבע בבוקר. בגלל מנורה." }
+        ] },
+      { "id": "red_lamp", "when": "...the answer", "act": "lift_two",
+        "cues": ["It was a red lamp."],
+        "wordings": [
+          { "id": "a", "moods": ["tight"], "how": "defending it",
+            "en": "It was a red lamp.",
+            "he": "זאת הייתה מנורה אדומה." }
+        ] },
+      { "id": "three_samples", "when": "The samples did not come", "act": "lift_two",
+        "cues": ["I was promised three samples."],
+        "wordings": [
+          { "id": "a", "moods": ["tight"], "how": "disappointed, sharp",
+            "en": "I was promised three samples.",
+            "he": "הבטיחו לי שלוש דגימות." }
+        ] },
+      { "id": "calm_sea", "when": "...the answer", "act": "lift_two",
+        "cues": ["And I was promised a calm sea."],
+        "wordings": [
+          { "id": "a", "moods": ["tight"], "how": "giving it back",
+            "en": "And I was promised a calm sea.",
+            "he": "ולי הבטיחו ים רגוע." }
+        ] },
+      { "id": "tray", "when": "A tray on the table", "act": "lift_two",
+        "cues": ["You left your tray on the table."],
+        "wordings": [
+          { "id": "a", "moods": ["tight"], "how": "strict",
+            "en": "You left your tray on the table.",
+            "he": "המגש נשאר על השולחן." }
+        ] },
+      { "id": "called_away", "when": "...the answer", "act": "lift_two",
+        "cues": ["I was called away."],
+        "wordings": [
+          { "id": "a", "moods": ["tight"], "how": "an excuse",
+            "en": "I was called away.",
+            "he": "קראו לי." }
+        ] },
+      { "id": "always_called", "when": "...and the judgement", "act": "lift_two",
+        "cues": ["You are always called away."],
+        "wordings": [
+          { "id": "a", "moods": ["tight"], "how": "not having it",
+            "en": "You're always called away.",
+            "he": "תמיד קוראים." }
+        ] }
+    ] },
+    { "name": "And how it is settled", "lines": [
+      { "id": "yesterday", "when": "Somebody wants to make up", "act": "lift_two",
+        "cues": ["About yesterday."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "awkward, making the first step",
+            "en": "About yesterday.",
+            "he": "לגבי אתמול." }
+        ] },
+      { "id": "forget_it", "when": "...the answer", "act": "lift_two",
+        "cues": ["Forget it."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "kindly",
+            "en": "Forget it.",
+            "he": "כבר שכחתי." }
+        ] },
+      { "id": "all_right", "when": "...and good", "act": "lift_two",
+        "cues": ["All right."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "relieved",
+            "en": "All right.",
+            "he": "בסדר." }
+        ] },
+      { "id": "was_short", "when": "Somebody was short", "act": "lift_two",
+        "cues": ["I was short with you."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "sorry",
+            "en": "I was short with you.",
+            "he": "אתמול דיברתי לא יפה." }
+        ] },
+      { "id": "noticed", "when": "...the answer", "act": "lift_two",
+        "cues": ["I had noticed."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "dry, not unfriendly",
+            "en": "I noticed.",
+            "he": "שמתי לב." }
+        ] },
+      { "id": "coffee_q", "when": "...an offer", "act": "lift_two",
+        "cues": ["Coffee?"],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "hopeful",
+            "en": "Coffee?",
+            "he": "קפה?" }
+        ] },
+      { "id": "coffee_a", "when": "...taken", "act": "lift_two",
+        "cues": ["Coffee."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "peace, a smile",
+            "en": "Coffee.",
+            "he": "קפה." }
+        ] },
+      { "id": "valve", "when": "Somebody was wrong", "act": "lift_two",
+        "cues": ["You were right. About the valve."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "it costs something to say it",
+            "en": "You were right. About the valve.",
+            "he": "בקשר לשסתום. טעיתי." }
+        ] },
+      { "id": "say_again", "when": "...the answer", "act": "lift_two",
+        "cues": ["Say that again."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "enjoying it",
+            "en": "Say that again.",
+            "he": "אפשר לשמוע את זה שוב?" }
+        ] },
+      { "id": "no", "when": "...no", "act": "lift_two",
+        "cues": ["No."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "quick, half a smile",
+            "en": "No.",
+            "he": "לא." }
+        ] }
+    ] },
+    { "name": "Nobody knows what to say", "lines": [
+      { "id": "so", "when": "A silence in the lift", "act": "lift_two",
+        "cues": ["So."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "awkward, looking at the floor",
+            "en": "So.",
+            "he": "אז." }
+        ] },
+      { "id": "yes", "when": "...the answer", "act": "lift_two",
+        "cues": ["Yes."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "awkward, nodding",
+            "en": "Yes.",
+            "he": "כן." }
+        ] },
+      { "id": "long_way", "when": "A long ride", "act": "lift_two",
+        "cues": ["Long way."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "awkward, looking up",
+            "en": "Long way.",
+            "he": "דרך ארוכה." }
+        ] },
+      { "id": "it_is", "when": "...the answer", "act": "lift_two",
+        "cues": ["It is."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "awkward",
+            "en": "It is.",
+            "he": "ארוכה, כן." }
+        ] },
+      { "id": "hm", "when": "Nothing at all", "act": "lift_two",
+        "cues": ["Hm."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "a hum behind closed lips",
+            "en": "Hmm.",
+            "he": "הממ." }
+        ] }
+    ] }
+  ]
+}

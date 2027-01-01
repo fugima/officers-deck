@@ -1,0 +1,84 @@
+{
+  "who": "cargo_crew",
+  "name": { "en": "Cargo Loadmaster", "he": "איש המטען" },
+  "about": "He comes with ATLAS-04 and brings the crates, forty-five. A very big man with a very big voice, good-natured, careful with anything that hangs from a hook.",
+  "words": {
+  },
+  "groups": [
+    { "name": "On the ramp of ATLAS-04", "lines": [
+      { "id": "ramp", "when": "The ramp comes down", "act": "pad_atlas",
+        "cues": ["Ramp down! Send MULE-X4 up the Cargo Elevator with empty crates!"],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "bellowing cheerfully",
+            "en": "Ramp's down! Send up your empties, folks!",
+            "he": "הרמפה למטה! תשלחו למעלה את הריקים, חבר'ה!" },
+          { "id": "b", "moods": ["easy"], "how": "clapping his hands",
+            "en": "All right, shop's open! Bring me those crates!",
+            "he": "יאללה, החנות פתוחה! תביאו לי את הארגזים!" }
+        ] },
+      { "id": "holds", "when": "The cargo lift is moving", "act": "pad_atlas", "often": true, "rarely": true,
+        "cues": ["Holding clear while Cargo Elevator rails cycle."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "an arm out to keep others back",
+            "en": "Whoa. Let her come all the way up first.",
+            "he": "רגע. קודם שתעלה עד הסוף." }
+        ] },
+      { "id": "bring", "when": "The pallet jack comes up the ramp", "act": "pad_atlas", "often": true,
+        "cues": ["Nice double stack! Bring both empty crates straight up the ramp!",
+          "Wave on in — bring that empty crate right aboard!",
+          "Ramp's clear — pull right up for the full cargo crates!"],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "waving it in",
+            "en": "Come on, come on, come on. Straight up. Beautiful!",
+            "he": "בוא, בוא, בוא. ישר למעלה. יופי!" },
+          { "id": "b", "moods": ["easy"], "how": "impressed",
+            "en": "Now that's how you stack a crate! Bring her on in.",
+            "he": "ככה מסדרים ארגז! תכניס אותה." }
+        ] },
+      { "id": "loaded", "when": "The crates are on", "act": "pad_atlas", "often": true,
+        "cues": ["Two full crates secured on forks — ride safe down the elevator!",
+          "Full cargo crate locked — clear of ramp, back to the lift!",
+          "Empty crates strapped in — thank you, bay crew!"],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "slapping the crate twice",
+            "en": "Strapped, locked, good to go. Easy on the way down!",
+            "he": "קשור, נעול, אפשר לזוז. לאט בירידה!" },
+          { "id": "b", "moods": ["easy"], "how": "proud of his work",
+            "en": "That's on there good. You could turn the ship over.",
+            "he": "זה יושב חזק. אפשר להפוך את הספינה." }
+        ] },
+      { "id": "leaves", "when": "He is done and flies home", "act": "pad_atlas",
+        "cues": ["Final cargo stowed! Wrapping up on the pad — see you next resupply!"],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "wiping his forehead",
+            "en": "That's the last of it. See you next run, folks!",
+            "he": "זה האחרון. נתראה בסיבוב הבא, חבר'ה!" },
+          { "id": "b", "moods": ["easy"], "how": "climbing the ramp",
+            "en": "All stowed! Don't eat it all at once!",
+            "he": "הכול ארוז! לא לאכול הכול בבת אחת!" }
+        ] }
+    ] },
+    { "name": "On deck", "lines": [
+      { "id": "chat", "when": "Somebody stops for a word with him", "act": "pad_atlas",
+        "cues": ["Appreciate it! Bring the empties up and we'll load full cells right onto your forks."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "grateful",
+            "en": "Much obliged! You bring the empties, I'll bring the coffee.",
+            "he": "תודה רבה! אתם מביאים את הריקים, ואני מביא את הקפה." },
+          { "id": "b", "moods": ["easy"], "how": "a deep laugh",
+            "en": "Good to be here! It only took two storms.",
+            "he": "טוב להיות כאן! זה לקח רק שתי סערות." }
+        ] },
+      { "id": "nods", "when": "Somebody greets him in passing", "act": "pad_atlas", "often": true,
+        "cues": ["Great to be back — ramp's open!"],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "a huge wave",
+            "en": "Hey there! Good to be back!",
+            "he": "היי! טוב לחזור!" },
+          { "id": "b", "moods": ["easy"], "how": "thumb over his shoulder",
+            "en": "Howdy! Mind the forklift.",
+            "he": "אהלן! זהירות על המלגזה." }
+        ] }
+    ] }
+  ]
+}

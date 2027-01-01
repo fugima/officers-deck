@@ -1,0 +1,43 @@
+{
+  "who": "pavel",
+  "name": { "en": "Pavel, watch", "he": "פאבל, משמרת" },
+  "about": "On the watch, from Varna in Bulgaria, thirty-two, with a big black beard. Says the funniest things without moving his face.",
+  "manner": "deadpan, dry, deep",
+  "like": "aquila",
+  "man": true,
+  "only": [
+    "morning.b", "hello.b", "evening.b", "morning_to", "hello_to", "evening_to", "friend_morning", "friend_hello",
+    "friend_evening", "cold", "bye.b", "bye.c", "greets_him.a", "greets_him.d", "greets_him.f", "after_you.b",
+    "after_you.d", "yields_one.b", "yields_one.d", "yields_one.f", "yields_many.b", "yields_many.d", "thanks.b", "thanks.d",
+    "same_way.a", "same_way.b", "full.b", "full.c", "watch_quiet.a", "watch_blows.a", "for_once", "terrace_blows",
+    "heard_pipes", "take_coat", "long_enough", "canteen_left", "always_soup", "still_meet", "every_time", "look_tired",
+    "the_light", "down_here", "breathe_less", "busy_day", "ask_tomorrow", "old_boots", "chess_guess", "asleep",
+    "book_face", "book_face_yes", "shark_do", "to_the_new", "then_it_hums", "painted_door", "what_colour", "nobody_dares",
+    "not_paint", "real_ones", "boat_two", "lunch_queue", "hard_over", "always_does", "light_keel", "a_fish",
+    "fish_blink", "they_answer", "jellyfish", "count_steps", "how_many", "start_again", "shark_in_it", "what_say",
+    "i_know", "at_meeting", "so_could_you", "no_name", "not_humming", "five_minutes", "it_was_five", "an_hour",
+    "had_to", "red_lamp", "called_away", "forget_it", "was_short", "noticed", "coffee_q", "coffee_a",
+    "say_again", "so", "yes", "long_way", "it_is", "hm"
+  ],
+  "instead": {
+    "watch_quiet.a": {
+      "en": "Quiet, Captain. Suspiciously quiet.",
+      "he": "שקט, קפטן. שקט חשוד." },
+    "watch_quiet.b": {
+      "moods": ["easy"],
+      "how": "to the Captain, whom they like",
+      "en": "Nothing to report, Captain. I report it anyway.",
+      "he": "אין מה לדווח, קפטן. אני מדווח בכל זאת." },
+    "watch_blows.a": {
+      "en": "The wind is rising, Captain. The tower sings already.",
+      "he": "הרוח עולה, קפטן. המגדל כבר התחיל לשיר." },
+    "watch_blows.b": {
+      "moods": ["easy"],
+      "how": "to the Captain, whom they like",
+      "en": "Rough outside, Captain. Finally something to look at.",
+      "he": "סוער בחוץ, קפטן. סוף סוף יש על מה להסתכל." },
+    "at_meeting.a": {
+      "say": { "he": "מילה אחת בַּיְּשִׁיבָה הייתה עוזרת." } }
+  },
+  "without": ["@name/Pavel"]
+}

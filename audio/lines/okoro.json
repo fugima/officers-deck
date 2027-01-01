@@ -1,0 +1,261 @@
+{
+  "who": "okoro",
+  "name": { "en": "Chief Okoro", "he": "צ'יף אוקורו" },
+  "about": "Chief engineer, from Nigeria, fifty-two, big and gentle. He speaks of the engine as of a daughter: proud, worried, amused. He takes his time over a joke and never over a valve.",
+  "words": {
+  },
+  "groups": [
+    { "name": "At his engines", "lines": [
+      { "id": "hum", "when": "The Captain comes by at the core's controls", "act": "engine", "often": true,
+        "cues": ["Core's humming in B flat, Captain. That's how I like her."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "proud, listening to her",
+            "en": "She's humming in B flat, Captain. That is how I like her.",
+            "he": "היא מזמזמת לה מינור, קפטן. ככה אני אוהב אותה." },
+          { "id": "b", "moods": ["easy"], "how": "with a chuckle",
+            "en": "Put your hand on the rail. Feel that? That is a happy engine.",
+            "he": "שים יד על הצינור. מרגיש? זה מנוע מאושר." },
+          { "id": "c", "moods": ["easy"], "how": "a secret between the two of them",
+            "en": "She was a little sharp this morning. I talked to her. Now she is fine.",
+            "he": "היא קצת יצאה מהטון הבוקר. דיברתי איתה. עכשיו היא בסדר." },
+          { "id": "d", "moods": ["loud"], "how": "both hands full, not looking up",
+            "en": "Not now, Captain! She is giving me everything she has!",
+            "he": "לא עכשיו, קפטן! היא נותנת לי כל מה שיש לה!" },
+          { "id": "e", "moods": ["spent"], "how": "wiping his neck, fond of her",
+            "en": "She held. You asked too much of her, and she held.",
+            "he": "היא החזיקה. ביקשת ממנה יותר מדי, והיא החזיקה." }
+        ] },
+      { "id": "coils", "when": "At the core's controls, about the containment", "act": "engine", "often": true,
+        "cues": ["Containment is steady. I trim the coils by ear, the panel only agrees with me."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "matter of fact, and proud",
+            "en": "Containment is steady. I trim the coils by ear. The panel only agrees with me.",
+            "he": "הכליאה יציבה. אני מכוון את הסלילים לפי השמיעה. הלוח רק מסכים איתי." },
+          { "id": "b", "moods": ["easy"], "how": "mock serious",
+            "en": "The panel says ninety-nine percent. I say a hundred. The panel is shy.",
+            "he": "הלוח אומר תשעים ותשעה אחוז. אני אומר מאה. הלוח ביישן." },
+          { "id": "c", "moods": ["easy"], "how": "teaching him, dead calm",
+            "en": "You see that needle, Captain? If it ever moves, start running. Don't wait for me.",
+            "he": "אתה רואה את המחט הזאת, קפטן? אם היא זזה אי פעם, תתחיל לרוץ. אל תחכה לי." },
+          { "id": "d", "moods": ["loud"], "how": "over the noise of the core",
+            "en": "Containment is holding! Just keep them off my side of the ship!",
+            "he": "הכליאה מחזיקה! רק תרחיק אותם מהצד שלי של הספינה!" },
+          { "id": "e", "moods": ["spent"], "how": "tired and satisfied",
+            "en": "Every coil is still in its place. I counted them. Twice.",
+            "he": "כל סליל עדיין במקום. ספרתי אותם. פעמיים.",
+            "say": { "he": "כל סליל עדיין במקום. סָפַרְתִּי אותם. פעמיים." } }
+        ] },
+      { "id": "well", "when": "The Captain comes near the reactor well", "act": "well", "often": true,
+        "cues": ["Mind the well, Captain. That casing runs warm."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "a friendly warning",
+            "en": "Mind the well, Captain. That casing runs warm.",
+            "he": "זהירות ליד הפיר, קפטן. המעטפת הזאת חמה." },
+          { "id": "b", "moods": ["easy"], "how": "he has seen it happen",
+            "en": "Don't lean on that. The last man who leaned on that has no eyebrows.",
+            "he": "אל תישען על זה. האחרון שנשען על זה נשאר בלי גבות." },
+          { "id": "c", "moods": ["easy"], "how": "fatherly",
+            "en": "One step back, please. She is warm, and I like you with all your fingers.",
+            "he": "צעד אחד אחורה, בבקשה. היא חמה, ואני אוהב אותך עם כל האצבעות." },
+          { "id": "d", "moods": ["loud"], "how": "barking",
+            "en": "Away from the well! Away! She spits when she is angry!",
+            "he": "תתרחק מהפיר! תתרחק! היא יורקת כשהיא כועסת!" }
+        ] },
+      { "id": "pump", "when": "At the coolant pumps", "act": "pumps", "often": true,
+        "cues": ["Coolant pump two had a rattle. Had."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "the last word is the whole story",
+            "en": "Coolant pump two had a rattle. Had.",
+            "he": "למשאבה מספר שתיים היה רעש. היה.",
+            "say": { "he": "לַמַּשְׁאֵבָה מספר שתיים היה רעש. היה." } },
+          { "id": "b", "moods": ["easy"], "how": "dry",
+            "en": "Pump two was complaining again. We had a talk. The pump, the wrench and I.",
+            "he": "משאבה שתיים שוב התלוננה. דיברנו על זה. המשאבה, המפתח ואני.",
+            "say": { "he": "מַשְׁאֵבָה שתיים שוב התלוננה. דיברנו על זה. הַמַּשְׁאֵבָה, המפתח ואני." } },
+          { "id": "c", "moods": ["easy"], "how": "a finger raised, listening",
+            "en": "Listen. Nothing. That is the sound of a pump that has learned its lesson.",
+            "he": "תקשיב. כלום. ככה נשמעת משאבה שלמדה את הלקח.",
+            "say": { "he": "תקשיב. כלום. ככה נשמעת מַשְׁאֵבָה שלמדה את הלקח." } },
+          { "id": "d", "moods": ["loud"], "how": "from under the pump",
+            "en": "Pump two is running hot! Touch nothing, and pass me that wrench!",
+            "he": "משאבה שתיים מתחממת! אל תיגע בכלום, ותעביר לי את הכלים!" }
+        ] },
+      { "id": "boots", "when": "On the lower engine deck", "act": "pumps", "often": true,
+        "cues": ["Down here you can feel every throttle change in your boots."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "he loves this place",
+            "en": "Down here you feel every change of the throttle in your boots.",
+            "he": "כאן למטה מרגישים כל שינוי במצערת ישר בנעליים." },
+          { "id": "b", "moods": ["easy"], "how": "teasing him",
+            "en": "I always know who is flying, Captain. My boots tell me. You are the one with the heavy hand.",
+            "he": "אני תמיד יודע מי מטיס, קפטן. הנעליים מספרות לי. אתה זה עם היד הכבדה.",
+            "say": { "he": "אני תמיד יודע מי מטיס, קפטן. הנעליים מְסַפְּרוֹת לי. אתה זה עם היד הכבדה." } },
+          { "id": "c", "moods": ["easy"], "how": "half in a dream",
+            "en": "Close your eyes. Every ship walks differently. This one dances.",
+            "he": "תעצום עיניים. כל ספינה הולכת אחרת. זאת רוקדת." },
+          { "id": "d", "moods": ["loud"], "how": "holding on to a pipe",
+            "en": "Hold on to something, Captain! Not that! That is hot!",
+            "he": "תחזיק במשהו, קפטן! לא בזה! זה חם!" }
+        ] },
+      { "id": "weld", "when": "At the bench in his workshop", "act": "workshop", "often": true,
+        "cues": ["If it breaks, I can print it. If I can't print it, I can weld it."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "simply how it is",
+            "en": "If it breaks, I print it. If I cannot print it, I weld it.",
+            "he": "אם זה נשבר, אני מדפיס חדש. ואם אי אפשר להדפיס, אני מרתך." },
+          { "id": "b", "moods": ["easy"], "how": "a craftsman, pleased with himself",
+            "en": "New bracket. Stronger than the old one, and better looking. Like me.",
+            "he": "בורג חדש. חזק יותר מהישן, וגם יפה יותר. כמוני." },
+          { "id": "c", "moods": ["easy"], "how": "he means it",
+            "en": "If anything squeaks in your cabin, Captain, tell me. Don't put paper under it. Tell me.",
+            "he": "אם משהו חורק לך בתא, קפטן, תגיד לי. אל תדחף נייר מתחת. תגיד לי." },
+          { "id": "d", "moods": ["tight"], "how": "working fast",
+            "en": "I am making two of these. Believe me, we will need two.",
+            "he": "אני מכין שניים כאלה. תאמין לי, נצטרך שניים." }
+        ] },
+      { "id": "excuse", "when": "The Captain stands in his way", "act": "aisle", "often": true,
+        "cues": ["Excuse me, Captain."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "a big man before a small gap",
+            "en": "Excuse me, Captain. I am wider than I look.",
+            "he": "סליחה, קפטן. אני רחב יותר ממה שחושבים." },
+          { "id": "b", "moods": ["easy"], "how": "patient, amused",
+            "en": "If I may, Captain. She is calling me.",
+            "he": "ברשותך, קפטן. היא קוראת לי." },
+          { "id": "c", "moods": ["loud"], "how": "he has no time",
+            "en": "Let me through, Captain!",
+            "he": "תן לי לעבור, קפטן!" }
+        ] }
+    ] },
+    { "name": "Off his feet", "lines": [
+      { "id": "break", "when": "At the mess table", "act": "mess_table", "often": true,
+        "cues": ["Ten minutes off my feet, then back to the core."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "letting himself down on the bench",
+            "en": "Ten minutes off my feet, and then back to her.",
+            "he": "עשר דקות של ישיבה, ואז חזרה אליה." },
+          { "id": "b", "moods": ["easy"], "how": "with his mouth half full",
+            "en": "Marlow says sit, so I sit. Even the engine does what Marlow says.",
+            "he": "מארלו אומר לשבת, אז אני יושב. אפילו המנוע עושה מה שמארלו אומר." },
+          { "id": "c", "moods": ["easy"], "how": "content",
+            "en": "This stew is good. In my mother's kitchen it would be a beginning.",
+            "he": "התבשיל הזה טוב. במטבח של אמא שלי הוא היה רק התחלה." },
+          { "id": "d", "moods": ["spent"], "how": "at last",
+            "en": "Food. Then sleep. Then we talk about what you did to my engine.",
+            "he": "אוכל. אחר כך לישון. ואחר כך נדבר על מה שעשית למנוע שלי.",
+            "say": { "he": "אוכל. אחר כך לישון. ואחר כך נדבר על מה שעשית לַמָּנוֹעַ שלי." } }
+        ] }
+    ] },
+    { "name": "At the chess board", "lines": [
+      { "id": "chess_sit", "when": "He sits down to a game", "act": "chess",
+        "cues": ["The core can hum by itself for a while. Let's see what you've got."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "rubbing his hands",
+            "en": "The core can hum by itself for a while. Let's see what you have.",
+            "he": "הליבה יכולה לזמזם לבד קצת. בוא נראה מה יש לך." },
+          { "id": "b", "moods": ["easy"], "how": "looking forward to it",
+            "en": "Sit, sit. I have been building a position in my head all day.",
+            "he": "תשב, תשב. כל היום אני מתכנן לי מהלכים בראש." }
+        ] },
+      { "id": "chess_again", "when": "An old game goes on", "act": "chess",
+        "cues": ["Same tolerances as when we left it. Go on."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "he has checked",
+            "en": "Not a hair out of place since we left it. Go on.",
+            "he": "שום דבר לא זז מאז שעזבנו. תמשיך." }
+        ] },
+      { "id": "chess_take", "when": "He takes a piece", "act": "chess", "often": true,
+        "cues": ["Loose part. Removed.",
+          "That was carrying load, wasn't it?"],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "flat, like a report",
+            "en": "Loose part. Removed.",
+            "he": "חלק רופף. הוצאתי אותו." },
+          { "id": "b", "moods": ["easy"], "how": "all innocence",
+            "en": "That was carrying something, wasn't it?",
+            "he": "זה החזיק משהו, נכון?" },
+          { "id": "c", "moods": ["easy"], "how": "pleased",
+            "en": "This one goes to the spare parts.",
+            "he": "זה הולך לחלקי החילוף." }
+        ] },
+      { "id": "chess_loses", "when": "He loses a piece", "act": "chess", "often": true,
+        "cues": ["That bolt was holding something.",
+          "Structural loss. Noted."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "wry",
+            "en": "That bolt was holding something.",
+            "he": "הבורג הזה החזיק משהו." },
+          { "id": "b", "moods": ["easy"], "how": "with a slow nod",
+            "en": "Structural loss. Noted.",
+            "he": "אובדן במבנה. נרשם." },
+          { "id": "c", "moods": ["easy"], "how": "playing hurt",
+            "en": "My favourite one! You have no heart, Captain.",
+            "he": "האהוב עליי! אין לך לב, קפטן." }
+        ] },
+      { "id": "chess_check", "when": "He gives check", "act": "chess", "often": true,
+        "cues": ["Check. Pressure's on."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "quietly",
+            "en": "Check. The pressure is rising.",
+            "he": "שח. הלחץ עולה." },
+          { "id": "b", "moods": ["easy"], "how": "enjoying it",
+            "en": "Check. Warm in here, no?",
+            "he": "שח. חם כאן, לא?" }
+        ] },
+      { "id": "chess_checked", "when": "He is in check", "act": "chess", "often": true,
+        "cues": ["Easy now. I can vent that."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "calming himself",
+            "en": "Easy now. I can vent that.",
+            "he": "לאט לאט. את הלחץ הזה אפשר לשחרר." },
+          { "id": "b", "moods": ["easy"], "how": "thinking hard",
+            "en": "Hm. Give me a minute. Big machines turn slowly.",
+            "he": "הממ. תן לי דקה. מכונות גדולות מסתובבות לאט." }
+        ] },
+      { "id": "chess_win", "when": "He wins", "act": "chess",
+        "cues": ["Mate. Everything's a system, Captain."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "kindly",
+            "en": "Mate. Everything is a system, Captain.",
+            "he": "מט. הכול מערכת אחת, קפטן." },
+          { "id": "b", "moods": ["easy"], "how": "a big laugh",
+            "en": "Mate! Ha! Don't be sad. The engine still likes you.",
+            "he": "מט! הא! אל תהיה עצוב. המנוע עדיין אוהב אותך." }
+        ] },
+      { "id": "chess_lose", "when": "He loses", "act": "chess",
+        "cues": ["Total failure of the whole structure. Beautiful work."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "full of admiration",
+            "en": "Total failure of the whole structure. Beautiful work.",
+            "he": "קריסה מלאה של כל המבנה. עבודה יפהפייה." },
+          { "id": "b", "moods": ["easy"], "how": "a hand on his forehead",
+            "en": "I was watching the wrong bolt. The wrong bolt! Well played.",
+            "he": "הסתכלתי על הבורג הלא נכון. הלא נכון! שיחקת יפה." }
+        ] },
+      { "id": "chess_draw", "when": "A draw", "act": "chess",
+        "cues": ["Balanced to the last gram. I'll sign that."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "satisfied",
+            "en": "Balanced to the last gram. I will sign that.",
+            "he": "מאוזן עד הבורג האחרון. על זה אני חותם." }
+        ] },
+      { "id": "chess_on", "when": "He does not want a draw yet", "act": "chess",
+        "cues": ["Not yet, Captain. Let's play on."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "shaking his head, friendly",
+            "en": "Not yet. A machine that still runs, one does not switch off.",
+            "he": "עוד לא. מכונה שעדיין עובדת, לא מכבים." }
+        ] }
+    ] },
+    { "name": "In a vault of the Core", "lines": [
+      { "id": "vault_move", "when": "The rescue goes back to the boat", "act": "vault", "heard": "vault",
+        "cues": ["Okoro: They're falling back! Move!"],
+        "wordings": [
+          { "id": "a", "moods": ["loud"], "how": "roaring over the gunfire",
+            "en": "They are falling back! Move! Move!",
+            "he": "הם נסוגים! זוזו! זוזו!",
+            "say": { "he": "הם נְסוֹגִים! זוזו! זוזו!" } }
+        ] }
+    ] }
+  ]
+}

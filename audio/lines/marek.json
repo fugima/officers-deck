@@ -1,0 +1,43 @@
+{
+  "who": "marek",
+  "name": { "en": "Marek, docks", "he": "מארק, הרציפים" },
+  "about": "At the docks, from Gdynia in Poland, sixty-six, the oldest aboard. Grumbles about everything and does everybody's favours.",
+  "manner": "grumbling, gravelly, kind underneath",
+  "like": "aquila",
+  "man": true,
+  "only": [
+    "morning.b", "hello.b", "evening.b", "morning_to", "hello_to", "evening_to", "friend_morning", "friend_hello",
+    "friend_evening", "cold", "bye.b", "bye.c", "greets_him.b", "greets_him.e", "greets_him.h", "after_you.a",
+    "after_you.d", "yields_one.b", "yields_one.d", "yields_one.f", "yields_many.a", "yields_many.d", "thanks.a", "thanks.d",
+    "same_way.b", "same_way.c", "full.b", "full.c", "dock_boat.a", "dock_free.a", "for_once", "heard_pipes",
+    "still_raining", "take_coat", "long_enough", "always_soup", "three_lifts", "still_meet", "every_time", "the_light",
+    "is_it_tuesday", "down_here", "breathe_less", "ask_tomorrow", "new_boots", "old_boots", "chess_guess", "book_face",
+    "shark", "shark_do", "shark_back", "to_the_new", "then_it_hums", "what_colour", "paint_sleeve", "not_paint",
+    "not_ask", "real_ones", "lunch_queue", "cruiser_in", "hard_over", "my_coffee", "always_does", "a_fish",
+    "talks_pumps", "they_answer", "they_run", "jellyfish", "how_many", "film_friday", "shark_in_it", "always_shark",
+    "what_say", "i_know", "so_could_you", "my_cup", "no_name", "my_name", "not_humming", "it_was_five",
+    "last_coffee", "had_to", "crates", "calm_sea", "called_away", "forget_it", "noticed", "coffee_a",
+    "valve", "say_again", "no", "so", "yes", "long_way", "it_is", "hm"
+  ],
+  "instead": {
+    "dock_boat.a": {
+      "en": "Your boat's lying well, Captain. I've seen worse knots.",
+      "he": "הספינה שלך עומדת טוב, קפטן. ראיתי קשרים גרועים יותר." },
+    "dock_boat.b": {
+      "moods": ["easy"],
+      "how": "to the Captain, whom they like",
+      "en": "She's in dock two, Captain. In my day we'd have painted her by now.",
+      "he": "היא ברציף שתיים, קפטן. בזמני כבר היינו צובעים אותה." },
+    "dock_free.a": {
+      "en": "Dock two's free, Captain. For you it's always free. Don't tell the others.",
+      "he": "רציף שתיים פנוי, קפטן. בשבילך הוא תמיד פנוי. רק לא לספר לאחרים." },
+    "dock_free.b": {
+      "moods": ["easy"],
+      "how": "to the Captain, whom they like",
+      "en": "Bring her in whenever you want, Captain. I don't sleep anyway.",
+      "he": "תכניס אותה בכל שעה, קפטן. אני ממילא לא נרדם." },
+    "to_the_new.a": {
+      "say": { "he": "את זה מְסַפְּרִים לכל החדשים." } }
+  },
+  "without": ["@name/Marek"]
+}

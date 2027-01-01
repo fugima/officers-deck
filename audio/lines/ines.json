@@ -1,0 +1,47 @@
+{
+  "who": "ines",
+  "name": { "en": "Ines, docks", "he": "אינס, הרציפים" },
+  "about": "At the docks, from Cadiz in Spain, thirty, a fishwife's daughter with the quickest tongue in the harbour.",
+  "manner": "quick-tongued, teasing, fiery",
+  "like": "aquila",
+  "only": [
+    "morning.a", "hello.a", "evening.a", "morning_to", "hello_to", "evening_to", "friend_morning", "friend_hello",
+    "friend_evening", "cold", "bye.a", "bye.b", "greets_him.c", "greets_him.e", "greets_him.h", "after_you.a",
+    "after_you.d", "yields_one.a", "yields_one.c", "yields_one.e", "yields_many.a", "yields_many.d", "thanks.a", "thanks.d",
+    "same_way.a", "same_way.c", "full.a", "full.b", "dock_boat.a", "dock_free.a", "for_once", "terrace_blows",
+    "heard_pipes", "take_coat", "long_enough", "canteen_left", "always_soup", "still_meet", "every_time", "look_tired",
+    "the_light", "down_here", "breathe_less", "busy_day", "ask_tomorrow", "old_boots", "chess_guess", "asleep",
+    "book_face", "book_face_yes", "shark_do", "to_the_new", "then_it_hums", "painted_door", "what_colour", "nobody_dares",
+    "not_paint", "real_ones", "boat_two", "lunch_queue", "hard_over", "always_does", "light_keel", "a_fish",
+    "fish_blink", "they_answer", "jellyfish", "count_steps", "how_many", "start_again", "shark_in_it", "what_say",
+    "i_know", "at_meeting", "so_could_you", "no_name", "not_humming", "five_minutes", "it_was_five", "an_hour",
+    "had_to", "crates", "calm_sea", "called_away", "forget_it", "was_short", "noticed", "coffee_q",
+    "coffee_a", "say_again", "so", "yes", "long_way", "it_is", "hm"
+  ],
+  "instead": {
+    "dock_boat.a": {
+      "en": "Your boat's in dock two, Captain, and she needs a scrub.",
+      "he": "הספינה שלך ברציף שתיים, קפטן, והיא צריכה קרצוף." },
+    "dock_boat.b": {
+      "moods": ["easy"],
+      "how": "to the Captain, whom they like",
+      "en": "She's tied up tight, Captain. Not even a hurricane gets her off me.",
+      "he": "היא קשורה חזק, קפטן. גם הוריקן לא ייקח לי אותה." },
+    "dock_free.a": {
+      "en": "Dock two's yours, Captain. Day, night, and siesta.",
+      "he": "אתה יכול לעגון ברציף שתיים בכל שעה, קפטן. אפילו בסייסטה.",
+      "say": { "he": "אתה יכול לעגון ברציף שתיים בְּכָל שעה, קפטן. אפילו בסייסטה." } },
+    "dock_free.b": {
+      "moods": ["easy"],
+      "how": "to the Captain, whom they like",
+      "en": "Where's your boat, Captain? The dock looks sad without her.",
+      "he": "קפטן, איפה אתה מחביא את הספינה? הרציף עצוב בלעדיה." },
+    "i_know.a": {
+      "he": "אני יודעת." },
+    "not_humming.a": {
+      "he": "אני לא מזמזמת." },
+    "at_meeting.a": {
+      "say": { "he": "מילה אחת בַּיְּשִׁיבָה הייתה עוזרת." } }
+  },
+  "without": ["@name/Ines"]
+}

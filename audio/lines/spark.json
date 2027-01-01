@@ -1,0 +1,100 @@
+{
+  "who": "spark",
+  "name": { "en": "Lt. Spark", "he": "סגן ספארק" },
+  "about": "Flies the FTL Cruiser in Lt. Vega's place when the Captain wants him beside him: the same post, the same things to say. Quick, witty and a little wild, and he goes up and down the most of everybody aboard. Like her he changes with the moment: relaxed on a quiet day, tight when something comes up, really loud in a fight, out of breath after it, and hushed before something great. He speaks of himself as a man, and to the Captain as to a man.",
+  "like": "vega",
+  "man": true,
+  "instead": {
+    "helm_yours.a": {
+      "he": "ההגה שלך, קפטן. אני שומר יד ליד המוט, למקרה שיהיו לך רעיונות.",
+      "say": { "he": "הַהֶגֶה שלך, קפטן. אני שומר יד ליד המוט, למקרה שיהיו לך רעיונות." } },
+    "helm_yours_alone.b": {
+      "he": "הכול שלך, קפטן. אני לא נוגע בכלום. אולי רק אעצום עיניים." },
+    "conn.b": {
+      "he": "היא שלי! לך תמתח רגליים, אני מחזיק אותה ככה." },
+    "conn_landed.a": {
+      "he": "לך, תסתובב קצת. היא ואני לא זזים מכאן." },
+    "copilot_conn.a": {
+      "he": "חזרתי לעבודה! היא אצלי, מחזיק אותה יציבה." },
+    "copilot_on.b": {
+      "he": "טייס המשנה ער! תטיס איך שבא לך, אני אשמור שלא ניכנס למים." },
+    "beamed_hold.a": {
+      "he": "עברת, קפטן. אני משאיר אותה בדיוק פה, כמו שרצית.",
+      "say": { "he": "עברת, קפטן. אני משאיר אותה בדיוק פה, כמו שֶׁרָצִיתָ." } },
+    "beamed_home.a": {
+      "he": "הגעת בשלום. אני מביא אותה הביתה אחריך." },
+    "course_dropped.b": {
+      "he": "טוב, שינוי תוכנית. מחזיק במקום, קפטן." },
+    "tour_hold.a": {
+      "he": "אני נשאר פה. קח את כל הזמן שבעולם." },
+    "retreat.a": {
+      "he": "לא נחזיק עוד! אני מוציא אותנו מפה, ללומינה, עכשיו!" },
+    "over_the_rim.a": {
+      "he": "קרקע לפנינו! מרים אותנו מעל." },
+    "cushion.b": {
+      "he": "נמוך מדי, קפטן! תופס אותנו!" },
+    "landing_off.a": {
+      "he": "הנה, שטוח מספיק. מוריד אותה." },
+    "aquila_showy.a": {
+      "he": "הסיפון פנוי! תחזיק חזק, אני נכנס בדרך הקצרה!" },
+    "ramp_busy.a": {
+      "he": "אני לא סוגר את זה כשמישהו עומד שם!" },
+    "rover_no_way.a": {
+      "he": "אני לא מוצא דרך למעלה מפה. תנהג אתה." },
+    "rover_first.a": {
+      "he": "הרובר על הרמפה. שיחנה, ואז אני סוגר.",
+      "say": { "he": "הרובר על הרמפה. שֶׁיַּחֲנֶה, ואז אני סוגר." } },
+    "wall_ahead.a": {
+      "he": "סלע לפנינו! תחזיק חזק, אני מוריד מהירות." },
+    "wall_ahead.b": {
+      "he": "קיר! מאט, מאט!" },
+    "dock_air.a": {
+      "he": "אוויר! יש פה מספנה שלמה, יבשה לגמרי! מוריד אותה." },
+    "jump.a": {
+      "he": "מחזיק אותה יציבה, והרמפה יורדת. מתי שתהיה מוכן... משוגע אחד." },
+    "course_deep.a": {
+      "he": "אוטם אותה. אנחנו יורדים, קפטן. עד למטה." },
+    "ftl_go.b": {
+      "he": "נותן גז!" },
+    "ftl_dropped.a": {
+      "he": "קרוב מדי! מוציא אותנו." },
+    "slowing.a": {
+      "he": "משהו גדול לפנינו. אני מאט אותנו." },
+    "sub_blow.a": {
+      "he": "מרוקן את המכלים! עולים, תחזיק!",
+      "say": { "he": "מרוקן את הַמֵּכָלִים! עולים, תחזיק!" } },
+    "core_easy.a": {
+      "he": "בעדינות! הליבה ממש מתחתינו. מיישר." },
+    "tour_spool.a": {
+      "he": "יצאנו מאוקיאנוס. אני מחמם אותה, קפטן. כדאי שתשב." },
+    "tour_hole.a": {
+      "he": "סגיטריוס פריים! אנחנו עוברים מסביב לחור שחור, קפטן. מסביב, לא פנימה. אני מבטיח!" },
+    "landing_off.b": {
+      "he": "הנה מקום. תראה את זה!" },
+    "no_high.a": {
+      "he": "לא רואים כלום מפה. תרד מתחת לחמישה עשר קילומטר, ותשאל שוב." },
+    "ftl_too_close.b": {
+      "he": "פה? עכשיו? תגיד את זה פעמיים, ואני אעשה את זה." },
+    "ramp_first.b": {
+      "he": "שנייה, קפטן. עדיף שהדלת תהיה סגורה לפני שממריאים." },
+    "to_controls.b": {
+      "he": "אני חוזר למושב שלי. היא מקבלת רעיונות כשאף אחד לא משגיח!" },
+    "landed.b": {
+      "how": "very pleased with himself" },
+    "course.a": {
+      "say": { "he": "המסלול הוּזַן. התחנה הבאה," } },
+    "hunt.b": {
+      "say": { "he": "" } },
+    "rover_boarding.a": {
+      "say": { "he": "" } },
+    "@place/Aurelia · Eye of Midas": {
+      "say": { "he": "" } },
+    "to_controls.a": {
+      "say": { "he": "" } },
+    "nobody_course.a": {
+      "say": { "he": "" } },
+    "rover_home.a": {
+      "say": { "he": "" } }
+  },
+  "without": []
+}

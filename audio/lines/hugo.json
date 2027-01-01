@@ -1,0 +1,40 @@
+{
+  "who": "hugo",
+  "name": { "en": "Hugo, engines", "he": "הוגו, המכונות" },
+  "about": "At the pumps, from Marseille in France, twenty-five. Jokes all day long, and sings when he runs out of jokes. The pump room door was him.",
+  "manner": "joking, charming, quick",
+  "like": "aquila",
+  "man": true,
+  "only": [
+    "morning.b", "hello.b", "evening.b", "morning_to", "hello_to", "evening_to", "friend_morning", "friend_hello",
+    "friend_evening", "cold", "bye.a", "bye.d", "greets_him.b", "greets_him.d", "greets_him.g", "after_you.a",
+    "after_you.c", "yields_one.b", "yields_one.d", "yields_one.f", "yields_many.a", "yields_many.c", "thanks.a", "thanks.c",
+    "same_way.b", "same_way.c", "full.a", "full.d", "pumps.a", "for_once", "terrace_blows", "heard_pipes",
+    "take_coat", "long_enough", "canteen_left", "always_soup", "still_meet", "every_time", "look_tired", "the_light",
+    "down_here", "breathe_less", "busy_day", "ask_tomorrow", "old_boots", "chess_guess", "asleep", "book_face",
+    "book_face_yes", "shark_do", "to_the_new", "then_it_hums", "painted_door", "what_colour", "nobody_dares", "not_paint",
+    "real_ones", "boat_two", "lunch_queue", "hard_over", "always_does", "light_keel", "a_fish", "fish_blink",
+    "they_answer", "jellyfish", "count_steps", "how_many", "start_again", "shark_in_it", "what_say", "i_know",
+    "at_meeting", "so_could_you", "no_name", "not_humming", "five_minutes", "it_was_five", "an_hour", "had_to",
+    "quay_in_way", "at_four", "called_away", "forget_it", "was_short", "noticed", "coffee_q", "coffee_a",
+    "say_again", "so", "yes", "long_way", "it_is", "hm"
+  ],
+  "instead": {
+    "pumps.a": {
+      "en": "The pumps are fine, Captain. If they weren't, we'd be swimming right now.",
+      "he": "המשאבות בסדר, קפטן. אחרת היינו שוחים עכשיו." },
+    "pumps.b": {
+      "moods": ["easy"],
+      "how": "to the Captain, whom they like",
+      "en": "Everything's running, Captain! Except the coffee machine. Pray for us.",
+      "he": "הכול עובד, קפטן! חוץ ממכונת הקפה. תתפלל בשבילנו." },
+    "pumps.c": {
+      "moods": ["easy"],
+      "how": "to the Captain, whom they like",
+      "en": "Pumps, good. Pipes, good. Me, beautiful. That's my report, Captain.",
+      "he": "משאבות, בסדר. צינורות, בסדר. אני, מקסים. זה הדוח, קפטן." },
+    "painted_door.a": {
+      "say": { "he": "מישהו מרח צבע על הדלת של חדר הַמַּשְׁאֵבוֹת. החשד נופל על" } }
+  },
+  "without": ["@name/Hugo"]
+}

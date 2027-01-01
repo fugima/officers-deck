@@ -1,0 +1,41 @@
+{
+  "who": "idris",
+  "name": { "en": "Idris, watch", "he": "אידריס, משמרת" },
+  "about": "On the watch, from the east of London, twenty-six. The talker of the watch: quick banter, everything is a story and nothing is a problem.",
+  "manner": "bantering, quick, full of energy",
+  "like": "aquila",
+  "man": true,
+  "only": [
+    "morning.a", "hello.a", "evening.a", "morning_to", "hello_to", "evening_to", "friend_morning", "friend_hello",
+    "friend_evening", "cold", "bye.c", "bye.d", "greets_him.a", "greets_him.c", "greets_him.f", "after_you.a",
+    "after_you.c", "yields_one.a", "yields_one.c", "yields_one.e", "yields_many.a", "yields_many.c", "thanks.a", "thanks.c",
+    "same_way.b", "same_way.c", "full.c", "full.d", "watch_quiet.a", "watch_blows.a", "for_once", "heard_pipes",
+    "still_raining", "take_coat", "long_enough", "always_soup", "three_lifts", "still_meet", "every_time", "the_light",
+    "is_it_tuesday", "down_here", "breathe_less", "ask_tomorrow", "new_boots", "old_boots", "chess_guess", "book_face",
+    "shark", "shark_do", "shark_back", "to_the_new", "then_it_hums", "what_colour", "paint_sleeve", "not_paint",
+    "not_ask", "real_ones", "lunch_queue", "cruiser_in", "hard_over", "my_coffee", "always_does", "a_fish",
+    "talks_pumps", "they_answer", "they_run", "jellyfish", "how_many", "film_friday", "shark_in_it", "always_shark",
+    "what_say", "i_know", "so_could_you", "my_cup", "no_name", "my_name", "not_humming", "it_was_five",
+    "last_coffee", "had_to", "red_lamp", "called_away", "forget_it", "noticed", "coffee_a", "valve",
+    "say_again", "no", "so", "yes", "long_way", "it_is", "hm"
+  ],
+  "instead": {
+    "watch_quiet.a": {
+      "en": "Dead quiet up there, Captain. I've started talking to the radar.",
+      "he": "שקט מוחלט למעלה, קפטן. התחלתי לדבר עם המכ\"ם." },
+    "watch_quiet.b": {
+      "moods": ["easy"],
+      "how": "to the Captain, whom they like",
+      "en": "All quiet, Captain. Honestly, you could hear a fish sneeze.",
+      "he": "הכול רגוע, קפטן. תאמין לי, אפשר לשמוע דג מתעטש." },
+    "watch_blows.a": {
+      "en": "It's getting lively outside, Captain. We're on it, no stress.",
+      "he": "נהיה שמח בחוץ, קפטן. אנחנו על זה, בלי לחץ." },
+    "watch_blows.b": {
+      "moods": ["easy"],
+      "how": "to the Captain, whom they like",
+      "en": "Proper wind out there, Captain. My hat's halfway to Greenland.",
+      "he": "רוח רצינית בחוץ, קפטן. הכובע שלי כבר בדרך לגרינלנד." }
+  },
+  "without": ["@name/Idris"]
+}

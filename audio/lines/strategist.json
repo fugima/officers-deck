@@ -1,0 +1,81 @@
+{
+  "who": "strategist",
+  "name": { "en": "Strategic Officer", "he": "קצין האסטרטגיה" },
+  "about": "He comes by helicopter and brings the orders; fifty-nine. Used to being obeyed, sparing with words, warm underneath. He has read everything and forgotten nothing, least of all where the coffee is.",
+  "words": {
+  },
+  "groups": [
+    { "name": "He comes and goes", "lines": [
+      { "id": "lands", "when": "He gets out of the helicopter", "act": "pad_swift",
+        "cues": ["Good to be aboard — heading to the Bridge."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "over the rotors, brisk",
+            "en": "Good to be aboard. Where's the bridge? I know where the bridge is.",
+            "he": "טוב להיות על הסיפון. איפה הגשר? אני יודע איפה הגשר." },
+          { "id": "b", "moods": ["easy"], "how": "breathing the sea air",
+            "en": "Solid deck at last. Take me up.",
+            "he": "סיפון יציב, סוף סוף. קחו אותי למעלה." }
+        ] },
+      { "id": "chat", "when": "Somebody stops for a word with him", "act": "pad_swift",
+        "cues": ["Good to see you — I have fresh fleet orders for the Bridge."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "patting his breast pocket",
+            "en": "Good to see you. I've brought orders. You'll like half of them.",
+            "he": "טוב לראות את כולם. הבאתי פקודות. חצי מהן אפילו טובות." }
+        ] },
+      { "id": "nods", "when": "Somebody greets him in passing", "act": "pad_swift", "often": true,
+        "cues": ["Thank you — carry on."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "returning the salute",
+            "en": "Thank you. Carry on.",
+            "he": "תודה. להמשיך." },
+          { "id": "b", "moods": ["easy"], "how": "a rare smile",
+            "en": "At ease. You'll wear that arm out.",
+            "he": "לעמוד נוח. היד הזאת עוד תתעייף." }
+        ] },
+      { "id": "leaves", "when": "He takes his leave of the bridge", "act": "holotable",
+        "cues": ["Outstanding work, Bridge crew. Returning to SWIFT-01 — carry on!"],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "looking round at them",
+            "en": "Outstanding work, all of you. I'll say so in my report. Carry on.",
+            "he": "עבודה יוצאת מן הכלל, כולכם. אני אכתוב את זה בדוח. להמשיך." },
+          { "id": "b", "moods": ["easy"], "how": "putting on his cap",
+            "en": "I've seen enough, and I like what I've seen. Carry on.",
+            "he": "ראיתי מספיק, ומצא חן בעיניי מה שראיתי. להמשיך.",
+            "say": { "he": "ראיתי מספיק, וּמָצָא חן בעיניי מה שראיתי. להמשיך." } }
+        ] }
+    ] },
+    { "name": "At the holotable", "lines": [
+      { "id": "bridge", "when": "He comes onto the bridge", "act": "holotable",
+        "cues": ["Bridge crew — good to be aboard The UCCC4W!"],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "filling the room",
+            "en": "Good to be aboard. As you were, everybody. No, really, sit.",
+            "he": "טוב להיות כאן. להמשיך, כולם. לא, באמת, אפשר לשבת." },
+          { "id": "b", "moods": ["easy"], "how": "a look round",
+            "en": "So this is where it all happens. Smaller than in the reports.",
+            "he": "אז כאן הכול קורה. קטן יותר ממה שכתוב בדוחות." }
+        ] },
+      { "id": "briefing", "when": "He puts his plans on the table", "act": "holotable",
+        "cues": ["Uploading updated sector vectors onto your Tactical Holotable."],
+        "wordings": [
+          { "id": "a", "moods": ["tight"], "how": "leaning over the light",
+            "en": "Here's how things stand since last night. Look closely.",
+            "he": "כך נראים הדברים מאז אתמול בלילה. תסתכלו היטב." },
+          { "id": "b", "moods": ["easy"], "how": "pushing it across",
+            "en": "New routes, new sectors. The old ones, you may burn.",
+            "he": "נתיבים חדשים, אזורים חדשים. את המפות הישנות אפשר לשרוף." }
+        ] },
+      { "id": "orders", "when": "He gives his orders", "act": "holotable",
+        "cues": ["Keep watch rotation tight through the eastern corridor — Command is counting on you."],
+        "wordings": [
+          { "id": "a", "moods": ["tight"], "how": "every word weighs",
+            "en": "Keep a tight watch on the eastern corridor. We're counting on you. I'm counting on you.",
+            "he": "לשמור היטב על המסדרון המזרחי. אנחנו סומכים עליכם. אני סומך עליכם." },
+          { "id": "b", "moods": ["tight"], "how": "quietly",
+            "en": "Watch the east. If they come, they come from there.",
+            "he": "תשגיחו על המזרח. אם הם באים, הם באים משם." }
+        ] }
+    ] }
+  ]
+}

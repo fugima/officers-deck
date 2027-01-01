@@ -1,0 +1,84 @@
+{
+  "who": "field_scout",
+  "name": { "en": "Field Scout", "he": "הגששית" },
+  "about": "She flies over the outer reefs all day, twenty-nine, from Australia. Sunny, windblown, always just arrived; she tells everything as if it had happened a minute ago.",
+  "words": {
+  },
+  "groups": [
+    { "name": "She comes and goes", "lines": [
+      { "id": "lands", "when": "She gets out of the helicopter", "act": "pad_swift",
+        "cues": ["Touchdown! Bringing secure container up to the Bridge."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "jumping down, box in hand",
+            "en": "Touchdown! I've got the box. Nobody touch the box.",
+            "he": "נחתנו! הקופסה אצלי. שאף אחד לא ייגע בקופסה." },
+          { "id": "b", "moods": ["easy"], "how": "out of breath, happy",
+            "en": "What a ride! Right. Which way's the bridge?",
+            "he": "איזו טיסה! טוב. לאן לגשר?" }
+        ] },
+      { "id": "chat", "when": "Somebody stops to ask her how it was", "act": "pad_swift",
+        "cues": ["Smooth flight! Sealed every anomaly reading inside this container."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "bursting with it",
+            "en": "Smooth as glass! And everything odd I found is in this box.",
+            "he": "הטיסה הייתה חלקה כמו זכוכית! וכל דבר מוזר שמצאתי נמצא בקופסה הזאת.",
+            "say": { "he": "הטיסה הייתה חֲלָקָה כמו זכוכית! וכל דבר מוזר שמצאתי נמצא בקופסה הזאת." } },
+          { "id": "b", "moods": ["easy"], "how": "hands flying",
+            "en": "You wouldn't believe it. Whales! Two of them, right below me!",
+            "he": "לא תאמינו. לווייתנים! שניים, ממש מתחתיי!" }
+        ] },
+      { "id": "nods", "when": "Somebody greets her in passing", "act": "pad_swift", "often": true,
+        "cues": ["Thanks! Heading straight to the Bridge."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "not stopping",
+            "en": "Thanks! Can't stop, straight to the bridge!",
+            "he": "תודה! לא יכולה לעצור, ישר לגשר!" },
+          { "id": "b", "moods": ["easy"], "how": "a wave",
+            "en": "Hey! Good to be back!",
+            "he": "היי! טוב לחזור!" }
+        ] },
+      { "id": "leaves", "when": "She takes her leave of the bridge", "act": "holotable",
+        "cues": ["Got the return orders — see you on the next run, everyone!"],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "already half out of the door",
+            "en": "Got my orders. See you next run, everyone!",
+            "he": "קיבלתי את הפקודות. נתראה בסיבוב הבא, כולם!" },
+          { "id": "b", "moods": ["easy"], "how": "walking backwards",
+            "en": "Right, I'm off before the wind turns. Save me some cake!",
+            "he": "טוב, אני זזה לפני שהרוח מתחלפת. תשמרו לי עוגה!" }
+        ] }
+    ] },
+    { "name": "At the holotable", "lines": [
+      { "id": "bridge", "when": "She comes onto the bridge", "act": "holotable",
+        "cues": ["Bridge! Fresh perimeter data container right from the reef!"],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "holding it up",
+            "en": "Hello, bridge! Fresh from the reef, still dripping!",
+            "he": "שלום, גשר! ישר מהשונית, עדיין מטפטף!" },
+          { "id": "b", "moods": ["easy"], "how": "beaming",
+            "en": "Special delivery! One reef, slightly used!",
+            "he": "משלוח מיוחד! שונית אחת, משומשת קצת!" }
+        ] },
+      { "id": "docks", "when": "She sets the container on the table", "act": "holotable",
+        "cues": ["Docking the encrypted container — telemetry streaming to Bridge Computer now."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "concentrating, tongue between her teeth",
+            "en": "Easy does it. There! It's talking to your table.",
+            "he": "בעדינות. הנה! זה מדבר עם השולחן שלכם." },
+          { "id": "b", "moods": ["easy"], "how": "pleased",
+            "en": "Click. Hear that? That's three days of flying.",
+            "he": "קליק. שמעתם? אלה שלושה ימים של טיסה." }
+        ] },
+      { "id": "report", "when": "She says what she has seen", "act": "holotable",
+        "cues": ["Logged two radar buoys drifting south — need anything else on my return sweep?"],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "counting on her fingers",
+            "en": "Two of your buoys are drifting south. Shall I give them a talking to on my way back?",
+            "he": "שני מצופים שלכם נסחפים דרומה. שאדבר איתם בדרך חזרה?" },
+          { "id": "b", "moods": ["tight"], "how": "more serious",
+            "en": "There's something under the northern shelf that wasn't there last week. It moved.",
+            "he": "יש משהו מתחת למדף הצפוני שלא היה שם בשבוע שעבר. הוא זז." }
+        ] }
+    ] }
+  ]
+}

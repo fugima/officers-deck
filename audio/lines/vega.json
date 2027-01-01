@@ -1,0 +1,1632 @@
+{
+  "who": "vega",
+  "name": { "en": "Lt. Vega", "he": "סגן וגה" },
+  "about": "Flies the FTL Cruiser and sits beside the Captain when he does. She loves flying, and one hears it. She changes with the moment: relaxed and teasing on a quiet day, quick and tight when something comes up, really loud in a fight, out of breath after it, and hushed before something great. She speaks to the Captain as to somebody she likes. In Hebrew she speaks of herself as a woman and to him as a man.",
+  "words": {
+    "where": { "moods": ["easy", "loud", "hushed"], "words": [
+      { "key": "dead ahead", "en": "Dead ahead!", "he": "ישר לפנינו!" },
+      { "key": "off the starboard bow", "en": "Off the starboard bow!", "he": "מימין לחרטום!" },
+      { "key": "off the port bow", "en": "Off the port bow!", "he": "משמאל לחרטום!" },
+      { "key": "off the starboard beam", "en": "On the starboard side!", "he": "בצד ימין!" },
+      { "key": "off the port beam", "en": "On the port side!", "he": "בצד שמאל!" },
+      { "key": "off the starboard quarter", "en": "Behind us, to starboard!", "he": "מאחור, מימין!" },
+      { "key": "off the port quarter", "en": "Behind us, to port!", "he": "מאחור, משמאל!" },
+      { "key": "astern", "en": "Right behind us!", "he": "ממש מאחורינו!" },
+      { "key": "right below us", "en": "Right below us!", "he": "ממש מתחתינו!" },
+      { "key": "right above us", "en": "Right above us!", "he": "ממש מעלינו!" },
+      { "key": "below us", "en": "Below us!", "he": "מתחתינו!" },
+      { "key": "above us", "en": "Above us!", "he": "מעלינו!" }
+    ] },
+    "place": { "moods": ["easy"], "words": [
+      { "key": "The UCCC4W Boat", "en": "the boat.", "he": "הספינה." },
+      { "key": "Aquila Station", "en": "Aquila Station.", "he": "תחנת אקווילה." },
+      { "key": "Oceanus · The Great Hunt", "en": "the great hunt.", "he": "הציד הגדול.", "say": {"he":"הַצַּיִד הגדול."} },
+      { "key": "Lower Atmosphere", "en": "low over the sea.", "he": "נמוך מעל הים." },
+      { "key": "Upper Atmosphere", "en": "the stratosphere.", "he": "הסטרטוספרה." },
+      { "key": "Space · High Orbit", "en": "high orbit.", "he": "מסלול גבוה." },
+      { "key": "Oceanus Core", "en": "the Core.", "he": "הליבה." },
+      { "key": "Oceanus Core · Lantern Gate", "en": "Lantern Gate.", "he": "שער הפנס." },
+      { "key": "Oceanus Core · Weaver's Gate", "en": "Weaver's Gate.", "he": "שער האורג." },
+      { "key": "Oceanus Core · Foundry Gate", "en": "Foundry Gate.", "he": "שער היציקה." },
+      { "key": "Oceanus Core · Quiet Gate", "en": "Quiet Gate.", "he": "השער השקט." },
+      { "key": "Oceanus Core · Mender's Gate", "en": "Mender's Gate.", "he": "שער המתקן." },
+      { "key": "Oceanus Core · Heart Gate", "en": "Heart Gate.", "he": "שער הלב." },
+      { "key": "Selene", "en": "Selene.", "he": "סלנה." },
+      { "key": "Selene · Lumina Citadel", "en": "Lumina Citadel.", "he": "מצודת לומינה." },
+      { "key": "Selene · Tycho Haven", "en": "Tycho Haven.", "he": "מפרץ טיכו.", "say": {"he":"מִפְרָץ טיכו."} },
+      { "key": "Selene · Terminator Crater Works", "en": "the Terminator Works.", "he": "מכרות הגבול.", "say": {"he":"מִכְרוֹת הגבול."} },
+      { "key": "Selene · Nox Bastion", "en": "Nox Bastion.", "he": "מבצר נוקס." },
+      { "key": "Selene · Erebus Airfield", "en": "Erebus Airfield.", "he": "שדה התעופה ארבוס.", "say": {"he":"שדה הַתְּעוּפָה ארבוס."} },
+      { "key": "Selene · Acheron Deep", "en": "Acheron Deep.", "he": "תהום אכרון." },
+      { "key": "Selene · The Colonnade", "en": "the Colonnade.", "he": "הקולונדה." },
+      { "key": "Selene · The Forge", "en": "the Forge.", "he": "הנפחייה." },
+      { "key": "Solis", "en": "Solis.", "he": "סוליס." },
+      { "key": "Solis · Corona Skim", "en": "the corona of the sun.", "he": "עטרת השמש.", "say": {"he":"עֲטֶרֶת השמש."} },
+      { "key": "Solis · Into the Sun", "en": "into the sun. Really.", "he": "לתוך השמש. באמת." },
+      { "key": "Solis · Fusion Core", "en": "the heart of the sun.", "he": "לב השמש." },
+      { "key": "Pyros", "en": "Pyros.", "he": "פירוס." },
+      { "key": "Pyros · Low Hold", "en": "low over Pyros.", "he": "נמוך מעל פירוס." },
+      { "key": "Aurelia", "en": "Aurelia.", "he": "אורליה." },
+      { "key": "Aurelia · The Golden Sea", "en": "the golden sea.", "he": "הים הזהוב." },
+      { "key": "Aurelia · Eye of Midas", "en": "the eye of Midas.", "he": "העין של מידאס.", "say": {"he":"הָעַיִן של מידאס."} },
+      { "key": "Aurelia · The Bright Sea", "en": "the bright sea.", "he": "הים הבהיר.", "say": {"he":"הים הַבָּהִיר."} },
+      { "key": "Oceanus", "en": "Oceanus.", "he": "אוקיאנוס." },
+      { "key": "Ares Prime", "en": "Ares Prime.", "he": "ארס פריים." },
+      { "key": "Borealis", "en": "Borealis.", "he": "בוריאליס." },
+      { "key": "Kronos", "en": "Kronos.", "he": "קרונוס." },
+      { "key": "Cryos", "en": "Cryos.", "he": "קריוס." },
+      { "key": "Galaxy Tour", "en": "the far side of the galaxy.", "he": "הצד השני של הגלקסיה." }
+    ] }
+  },
+  "groups": [
+    { "name": "Aboard and at the helm", "lines": [
+      { "id": "welcome", "when": "The Captain comes aboard", "act": "boarding", "urgency": 3,
+        "cues": ["Welcome aboard the FTL Cruiser, Captain! All systems 100% green — {} ready. What are your orders, where to next? Sit at the helm (G) or open Auto-Nav."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"],
+            "en": "Welcome aboard, Captain! She's all green and wide awake. Where are we going?",
+            "he": "ברוך הבא, קפטן! הכול ירוק והיא ערה לגמרי. לאן טסים?" },
+          { "id": "b", "moods": ["easy"],
+            "en": "There you are! Engines are warm, and the seat's yours if you want it.",
+            "he": "הנה אתה! המנועים חמים, והכיסא שלך אם בא לך." },
+          { "id": "c", "moods": ["easy"],
+            "en": "Captain's aboard! Good, I was about to leave without you.",
+            "he": "הקפטן עלה! מצוין, כמעט המראתי בלעדיך." },
+          { "id": "d", "moods": ["tight", "loud"],
+            "en": "Captain! Good, you're here. It's busy out there, take a seat!",
+            "he": "קפטן! טוב שבאת. יש תנועה בחוץ, תתיישב!" }
+        ] },
+      { "id": "helm_yours", "when": "He takes the helm, and the co-pilot assists", "act": "handover", "urgency": 3,
+        "cues": ["Helm is yours, Captain! I'm on co-pilot assist — I'll level us out when you let go and cushion us onto the water if you get low."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "teasing him a little",
+            "en": "Helm's yours, Captain. I'll keep a hand near the stick, in case you get ideas.",
+            "he": "ההגה שלך, קפטן. אני שומרת יד ליד המוט, למקרה שיהיו לך רעיונות.",
+            "say": { "he": "הַהֶגֶה שלך, קפטן. אני שומרת יד ליד המוט, למקרה שיהיו לך רעיונות." } },
+          { "id": "b", "moods": ["easy", "tight"],
+            "en": "She's all yours! Let go, and I'll level her out.",
+            "he": "היא כולה שלך! תעזוב, ואני אישר אותה." },
+          { "id": "c", "moods": ["tight", "loud"],
+            "en": "Your helm, Captain! I'm right beside you!",
+            "he": "ההגה שלך, קפטן! אני ממש לידך!",
+            "say": { "he": "הַהֶגֶה שלך, קפטן! אני ממש לידך!" } }
+        ] },
+      { "id": "helm_yours_alone", "when": "He takes the helm, and the co-pilot stays out of it", "act": "handover",
+        "cues": ["Helm is yours, Captain! Co-pilot on passive — I won't touch the controls. She flies exactly how you fly her."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"],
+            "en": "Helm's yours. My hands are in my lap: she does whatever you do.",
+            "he": "ההגה שלך. הידיים שלי על הברכיים: היא עושה מה שאתה עושה.",
+            "say": { "he": "הַהֶגֶה שלך. הידיים שלי על הברכיים: היא עושה מה שאתה עושה." } },
+          { "id": "b", "moods": ["easy"], "how": "dry, amused",
+            "en": "All yours, Captain. I won't touch a thing. I might close my eyes, though.",
+            "he": "הכול שלך, קפטן. אני לא נוגעת בכלום. אולי רק אעצום עיניים." }
+        ] },
+      { "id": "conn", "when": "He gets up, and the co-pilot takes over", "act": "handover", "urgency": 3,
+        "cues": ["I have the conn, Captain — holding heading and altitude."],
+        "wordings": [
+          { "id": "a", "moods": ["easy", "tight"],
+            "en": "I've got her, Captain. Steady as she goes.",
+            "he": "היא אצלי, קפטן. ממשיכים ישר." },
+          { "id": "b", "moods": ["easy"],
+            "en": "My ship! Go stretch your legs, I'll keep her right here.",
+            "he": "היא שלי! לך תמתח רגליים, אני מחזיקה אותה ככה." },
+          { "id": "c", "moods": ["loud"],
+            "en": "I've got her! Go, go!",
+            "he": "היא אצלי! לך, לך!" }
+        ] },
+      { "id": "conn_course", "when": "He gets up while she follows a course", "act": "handover", "tail": "place",
+        "cues": ["I have the conn, Captain — holding Auto-Nav course for {place}."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"],
+            "en": "I've got her. We're still on our way to",
+            "he": "היא אצלי. אנחנו עדיין בדרך אל" },
+          { "id": "b", "moods": ["easy", "tight"],
+            "en": "I've got her, Captain. Next stop,",
+            "he": "היא אצלי, קפטן. התחנה הבאה," }
+        ] },
+      { "id": "conn_landed", "when": "He gets up while she stands on the ground", "act": "landed",
+        "cues": ["I'll mind her while she stands here, Captain."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"],
+            "en": "Go on, have a look round. She and I aren't going anywhere.",
+            "he": "לך, תסתובב קצת. היא ואני לא זזות מכאן." },
+          { "id": "b", "moods": ["easy"],
+            "en": "I'll keep her warm for you, Captain.",
+            "he": "אני אשמור לך אותה חמה, קפטן." }
+        ] },
+      { "id": "nobody_landed", "when": "He leaves the helm empty on the ground", "act": "landed",
+        "cues": ["Helm is empty, Captain. She stands where she is until you're back."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"],
+            "en": "Nobody at the helm, Captain. She'll stand right here till you're back.",
+            "he": "אין אף אחד בהגה, קפטן. היא תעמוד פה עד שתחזור.",
+            "say": { "he": "אין אף אחד בַּהֶגֶה, קפטן. היא תעמוד פה עד שתחזור." } }
+        ] },
+      { "id": "nobody_course", "when": "He leaves the helm empty on a course", "act": "handover", "tail": "place",
+        "cues": ["Helm is empty, Captain — Auto-Nav still carrying out your order for {place}."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"],
+            "en": "Nobody at the helm, but she knows the way to",
+            "he": "אין אף אחד בהגה, אבל היא יודעת את הדרך אל",
+            "say": { "he": "אין אף אחד בַּהֶגֶה, אבל היא יודעת את הדרך אל" } }
+        ] },
+      { "id": "nobody_drift", "when": "He leaves the helm empty in flight", "act": "handover",
+        "cues": ["Helm is empty, Captain — I'm on passive, so she'll keep going exactly as you left her."],
+        "wordings": [
+          { "id": "a", "moods": ["easy", "tight"], "how": "eyebrows up",
+            "en": "Just so you know, nobody's flying. She'll keep going the way you left her.",
+            "he": "רק שתדע, אף אחד לא מטיס עכשיו. היא תמשיך בדיוק כמו שהשארת אותה." }
+        ] },
+      { "id": "copilot_conn", "when": "The co-pilot is switched on while nobody flies", "act": "cruise",
+        "cues": ["Co-pilot active — I have the conn, holding heading and altitude."],
+        "wordings": [
+          { "id": "a", "moods": ["easy", "tight"],
+            "en": "Back on the job! I've got her, holding her steady.",
+            "he": "חזרתי לעבודה! היא אצלי, מחזיקה אותה יציבה." }
+        ] },
+      { "id": "copilot_on", "when": "The co-pilot is switched on while he flies", "act": "handover",
+        "cues": ["Co-pilot active — I'll level us out when you let go and cushion us onto the water if you get low."],
+        "wordings": [
+          { "id": "a", "moods": ["easy", "tight"],
+            "en": "I'm with you, Captain. Let go any time, I'll catch her.",
+            "he": "אני איתך, קפטן. תעזוב מתי שתרצה, אני אתפוס אותה." },
+          { "id": "b", "moods": ["easy"],
+            "en": "Co-pilot's awake! Fly how you like, I'll keep us out of the water.",
+            "he": "טייסת המשנה ערה! תטיס איך שבא לך, אני אשמור שלא ניכנס למים.",
+            "say": { "he": "טַיֶּיסֶת הַמִּשְׁנֶה ערה! תטיס איך שבא לך, אני אשמור שלא ניכנס למים." } }
+        ] },
+      { "id": "copilot_off", "when": "The co-pilot is switched off", "act": "handover",
+        "cues": ["Co-pilot passive — hands off, Captain. No assists, no takeovers: every move is yours."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "teasing",
+            "en": "Hands off! From here on, every mistake is yours, Captain.",
+            "he": "ידיים למעלה! מעכשיו כל טעות היא שלך, קפטן." },
+          { "id": "b", "moods": ["easy", "tight"],
+            "en": "Fine, no help from me. Every move is yours.",
+            "he": "בסדר, בלי עזרה ממני. כל תנועה היא שלך." }
+        ] },
+      { "id": "beamed_hold", "when": "He beams off, and she stays where she is", "act": "beam_off",
+        "cues": ["Captain beamed off — passive co-pilot: holding station right here, not flying her home."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"],
+            "en": "You're across, Captain. I'm keeping her right here, like you wanted.",
+            "he": "עברת, קפטן. אני משאירה אותה בדיוק פה, כמו שרצית.",
+            "say": { "he": "עברת, קפטן. אני משאירה אותה בדיוק פה, כמו שֶׁרָצִיתָ." } }
+        ] },
+      { "id": "beamed_home", "when": "He beams off, and she flies home", "act": "beam_off",
+        "cues": ["Captain teleported back to UCCC4W — engaging autopilot return to boat formation."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"],
+            "en": "You're across, safe and sound. I'm bringing her home after you.",
+            "he": "הגעת בשלום. אני מביאה אותה הביתה אחריך." }
+        ] },
+      { "id": "step_on_selene", "when": "He steps out onto the moon", "act": "moon_stand",
+        "cues": ["Airlock cycled — stepping onto Selene in lunar spacesuit (0.16g gravity)."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"],
+            "en": "Airlock's open. Careful, Captain, down there you weigh as much as a suitcase.",
+            "he": "מנעל האוויר פתוח. בזהירות, קפטן, שם למטה אתה שוקל כמו מזוודה.",
+            "say": { "he": "מנעל האוויר פתוח. בִּזְהִירוּת, קפטן, שם למטה אתה שוקל כמו מזוודה." } }
+        ] },
+      { "id": "course_dropped", "when": "He calls off the course", "act": "cruise",
+        "cues": ["Auto-Nav disengaged — holding position, Captain."],
+        "wordings": [
+          { "id": "a", "moods": ["easy", "tight"],
+            "en": "Course dropped. We're staying right here.",
+            "he": "ביטלתי את המסלול. אנחנו נשארים פה." },
+          { "id": "b", "moods": ["easy"],
+            "en": "Okay, change of plan. Holding, Captain.",
+            "he": "טוב, שינוי תוכנית. מחזיקה במקום, קפטן." }
+        ] },
+      { "id": "stick_on", "when": "The ship follows his pointer", "act": "handover",
+        "cues": ["Mouse-fly on — the further your pointer sits from centre, the sharper she turns. Keys still override."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"],
+            "en": "Stick's live! The further you push it, the harder she turns.",
+            "he": "המוט חי! ככל שתדחוף רחוק יותר, היא תפנה חזק יותר." }
+        ] },
+      { "id": "stick_off", "when": "The ship no longer follows his pointer", "act": "handover",
+        "cues": ["Mouse-fly off — hold the left button and drag to steer, right button to look around."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"],
+            "en": "Stick's off. Hold and drag to steer her.",
+            "he": "המוט כבוי. תחזיק ותגרור כדי לנווט אותה." }
+        ] },
+      { "id": "all_stop", "when": "He stops her dead", "act": "all_stop", "urgency": 3,
+        "cues": ["All stop — hovering on anti-grav stabilizers, Captain."],
+        "wordings": [
+          { "id": "a", "moods": ["easy", "tight"],
+            "en": "All stop! Hanging right here.",
+            "he": "עצירה מלאה! תלויים פה באוויר." },
+          { "id": "b", "moods": ["easy"],
+            "en": "Whoa, okay. We've stopped. She's hovering.",
+            "he": "וואו, טוב. עצרנו. היא מרחפת." },
+          { "id": "c", "moods": ["loud"],
+            "en": "All stop! All stop!",
+            "he": "לעצור! לעצור!" }
+        ] },
+      { "id": "table_yours", "when": "He sits down in the command chair", "act": "table",
+        "cues": ["The table is yours, Captain. Point at a place and I'll take us there."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"],
+            "en": "The table's yours. Point at anything you like, and that's where we go.",
+            "he": "השולחן שלך. תצביע על מה שבא לך, ולשם טסים." },
+          { "id": "b", "moods": ["easy"],
+            "en": "Command chair suits you, Captain. Point, and I'll fly.",
+            "he": "כיסא המפקד מתאים לך, קפטן. תצביע, ואני אטיס." }
+        ] },
+      { "id": "tour_hold", "when": "He holds the tour of the galaxy", "act": "tour_spiral",
+        "cues": ["Holding position at current wonder — take your time, Captain."],
+        "wordings": [
+          { "id": "a", "moods": ["easy", "hushed"],
+            "en": "I'll hang right here. Take all the time you want.",
+            "he": "אני נשארת פה. קח את כל הזמן שבעולם." }
+        ] },
+      { "id": "tour_go_on", "when": "The tour of the galaxy goes on", "act": "ftl_in",
+        "cues": ["Resuming Galaxy Tour itinerary."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"],
+            "en": "And on we go! The next one's good.",
+            "he": "וממשיכים! הבא בתור שווה." }
+        ] },
+      { "id": "your_stick", "when": "He takes the stick from the co-pilot in flight", "act": "handover", "urgency": 3,
+        "cues": ["Manual override — you have the controls, Captain!"],
+        "wordings": [
+          { "id": "a", "moods": ["easy", "tight", "loud"],
+            "en": "You've got her, Captain!",
+            "he": "היא שלך, קפטן!" },
+          { "id": "b", "moods": ["easy"], "how": "mock offended",
+            "en": "Okay, okay, she's yours. I was doing fine!",
+            "he": "טוב, טוב, היא שלך. דווקא הלך לי יופי!" },
+          { "id": "c", "moods": ["loud"],
+            "en": "Your stick! Go!",
+            "he": "המוט שלך! קדימה!" }
+        ] }
+    ] },
+    { "name": "Fighting", "lines": [
+      { "id": "skies_clear", "when": "Nobody is left to fight", "act": "after_fight",
+        "cues": ["Nobody left to fight. Taking her back to the boat."],
+        "wordings": [
+          { "id": "a", "moods": ["spent"], "how": "a short tired laugh",
+            "en": "That was the last of them. Okay... okay. Let's go home, Captain.",
+            "he": "זה היה האחרון שלהם. אוקיי... אוקיי. בוא נחזור הביתה, קפטן." },
+          { "id": "b", "moods": ["spent"],
+            "en": "Nobody left. Ha! Nobody left! Taking us home.",
+            "he": "לא נשאר אף אחד. הא! לא נשאר אף אחד! חוזרים הביתה." }
+        ] },
+      { "id": "retreat", "when": "She is beaten and breaks off to Lumina Citadel", "act": "retreat",
+        "cues": ["Hull critical ({}%) — retreating to Lumina Citadel"],
+        "wordings": [
+          { "id": "a", "moods": ["loud"],
+            "en": "We can't take any more! I'm pulling us out, to Lumina, now!",
+            "he": "לא נחזיק עוד! אני מוציאה אותנו מפה, ללומינה, עכשיו!" },
+          { "id": "b", "moods": ["loud"],
+            "en": "She's coming apart! Breaking off, hold on!",
+            "he": "היא מתפרקת! מתנתקים, תחזיק חזק!" }
+        ] },
+      { "id": "enemy_ground", "when": "She arrives over an enemy place", "act": "raid", "urgency": 4,
+        "cues": ["Entered combat zone over {place} — {}"],
+        "wordings": [
+          { "id": "a", "moods": ["tight", "loud"],
+            "en": "This is it, we're in their yard now! Guns are ready!",
+            "he": "זהו, אנחנו בחצר שלהם! התותחים מוכנים!" },
+          { "id": "b", "moods": ["tight", "loud"],
+            "en": "Combat zone! Eyes open, everyone!",
+            "he": "אזור קרב! עיניים פקוחות, כולם!" }
+        ] },
+      { "id": "level_hostile", "when": "The threat level is set to hostile", "act": "cruise",
+        "cues": ["Lt. Vega: Threat level HOSTILE — raids a minute or two apart, one at a time.{}"],
+        "wordings": [
+          { "id": "a", "moods": ["easy", "tight"],
+            "en": "Hostile it is. One raid at a time, and time to breathe in between.",
+            "he": "אז עוין. פשיטה אחת בכל פעם, וזמן לנשום באמצע." }
+        ] },
+      { "id": "level_aggressive", "when": "The threat level is set to aggressive", "act": "alert", "urgency": 4,
+        "cues": ["Lt. Vega: Threat level AGGRESSIVE — bigger raids, coming more often; expect a second wave on top of the first.{}"],
+        "wordings": [
+          { "id": "a", "moods": ["tight"],
+            "en": "Aggressive. Bigger raids, less sleep. Fine by me.",
+            "he": "אגרסיבי. פשיטות גדולות יותר, פחות שינה. מצידי בסדר." }
+        ] },
+      { "id": "level_war", "when": "The threat level is set to total war", "act": "raid", "urgency": 4,
+        "cues": ["Lt. Vega: TOTAL WAR — wave after wave, no breathers. Boat and cruiser both hunted. All guns free!{}"],
+        "wordings": [
+          { "id": "a", "moods": ["tight", "loud"],
+            "en": "Total war? All right! All guns free, and nobody sits down!",
+            "he": "מלחמה כוללת? בסדר גמור! כל התותחים חופשיים, ואף אחד לא יושב!" }
+        ] },
+      { "id": "vault_down", "when": "He is hit in a vault of the Core, and the co-pilot comes for him", "act": "vault", "heard": "vault",
+        "cues": ["Vega: Captain's down! Cover me!"],
+        "wordings": [
+          { "id": "a", "moods": ["loud"],
+            "en": "Captain's down! Cover me!",
+            "he": "הקפטן נפל! חפו עליי!" }
+        ] },
+      { "id": "vault_got_you", "when": "The co-pilot drags him out", "act": "vault", "heard": "vault",
+        "cues": ["Vega: I've got you. Stay with me, sir"],
+        "wordings": [
+          { "id": "a", "moods": ["tight", "spent"],
+            "en": "I've got you. I've got you! Stay with me!",
+            "he": "תפסתי אותך. תפסתי אותך! תישאר איתי!" }
+        ] },
+      { "id": "vault_open_eyes", "when": "He goes under on the way", "act": "vault", "heard": "vault",
+        "cues": ["Vega: Sir? Sir! Open your eyes!"],
+        "wordings": [
+          { "id": "a", "moods": ["loud"], "how": "frightened for him",
+            "en": "Captain? Captain! Open your eyes!",
+            "he": "קפטן? קפטן! תפקח עיניים!",
+            "say": { "he": "קפטן? קפטן! תִּפְקַח עיניים!" } }
+        ] },
+      { "id": "wake_hear_me", "when": "He wakes up in the med bay", "act": "medbay", "heard": "wake",
+        "cues": ["Captain? Can you hear me?"],
+        "wordings": [
+          { "id": "a", "moods": ["hushed"], "how": "worried, close to his ear",
+            "en": "Captain? Can you hear me?",
+            "he": "קפטן? אתה שומע אותי?" }
+        ] },
+      { "id": "wake_easy", "when": "He tries to get up in the med bay", "act": "medbay", "heard": "wake",
+        "cues": ["Sir, take it easy. The vault isn't going anywhere."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "tender, relieved",
+            "en": "Hey, easy. The vault isn't going anywhere, and neither are you.",
+            "he": "היי, בעדינות. הכספת לא הולכת לשום מקום, וגם אתה לא." }
+        ] },
+      { "id": "on_your_feet", "when": "He is up again, and the co-pilot is still down there with him", "act": "boarding",
+        "cues": ["Good to see you on your feet, sir."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "warm, relieved",
+            "en": "There he is! Good to see you on your feet, Captain.",
+            "he": "הנה הוא! טוב לראות אותך על הרגליים, קפטן." },
+          { "id": "b", "moods": ["easy"], "how": "teasing, but it was close",
+            "en": "Look who's up! Don't scare us like that again.",
+            "he": "תראו מי קם! אל תפחיד אותנו ככה שוב." }
+        ] },
+      { "id": "to_controls", "when": "The co-pilot goes back up to the helm", "act": "cruise",
+        "cues": ["I'll be at the controls, Captain."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"],
+            "en": "I'll be at the controls, Captain. Somebody has to fly her.",
+            "he": "אני ליד ההגה, קפטן. מישהו צריך להטיס אותה.",
+            "say": { "he": "אני ליד הַהֶגֶה, קפטן. מישהו צריך להטיס אותה." } },
+          { "id": "b", "moods": ["easy"], "how": "already on the way",
+            "en": "Back to my seat. She gets ideas when nobody's watching!",
+            "he": "אני חוזרת למושב שלי. היא מקבלת רעיונות כשאף אחד לא משגיח!" }
+        ] }
+    ] },
+    { "name": "Shields", "lines": [
+      { "id": "sh_bandits", "when": "Raiders close in, and the shields come up", "act": "raid", "often": true, "urgency": 4,
+        "cues": ["Shields up — bandits closing!"],
+        "wordings": [
+          { "id": "a", "moods": ["tight", "loud"],
+            "en": "Shields up! Bandits closing!",
+            "he": "מגנים למעלה! עוינים מתקרבים!" },
+          { "id": "b", "moods": ["tight", "loud"],
+            "en": "Here they come! Shields!",
+            "he": "הנה הם באים! מגנים!" },
+          { "id": "c", "moods": ["loud"],
+            "en": "Bandits! Shields up, hold on to something!",
+            "he": "עוינים! מגנים למעלה, תיאחז במשהו!" }
+        ] },
+      { "id": "sh_fire", "when": "She is hit, and the shields come up", "act": "under_fire", "often": true, "urgency": 4,
+        "cues": ["Shields up — we're taking fire!"],
+        "wordings": [
+          { "id": "a", "moods": ["tight", "loud"],
+            "en": "We're taking fire! Shields up!",
+            "he": "יורים עלינו! מגנים למעלה!" },
+          { "id": "b", "moods": ["loud"],
+            "en": "They're shooting at us! Shields!",
+            "he": "הם יורים עלינו! מגנים!" }
+        ] },
+      { "id": "sh_incoming", "when": "Fire comes in from one side", "act": "under_fire", "often": true, "tail": "where", "urgency": 4,
+        "cues": ["Shields up — incoming fire {where}!"],
+        "wordings": [
+          { "id": "a", "moods": ["tight", "loud"],
+            "en": "Incoming! Shields up!",
+            "he": "אש נכנסת! מגנים למעלה!" },
+          { "id": "b", "moods": ["loud"],
+            "en": "Shots fired!",
+            "he": "יורים!" }
+        ] },
+      { "id": "sh_down", "when": "The shields collapse", "act": "shield_down", "often": true,
+        "cues": ["Shields are down — recharging! Hull's taking it now."],
+        "wordings": [
+          { "id": "a", "moods": ["loud"],
+            "en": "Shields are gone! It's all on the hull now!",
+            "he": "אין מגנים! עכשיו הכול על הגוף!" },
+          { "id": "b", "moods": ["loud"],
+            "en": "We've lost the shields! Get us out of this!",
+            "he": "איבדנו את המגנים! תוציא אותנו מזה!" }
+        ] },
+      { "id": "sh_back", "when": "The shields come back", "act": "shield_back", "often": true, "urgency": 3,
+        "cues": ["Shields back up — {}% and climbing."],
+        "wordings": [
+          { "id": "a", "moods": ["spent", "easy"],
+            "en": "Shields are back! Oh, that's better.",
+            "he": "המגנים חזרו! אוף, ככה יותר טוב." },
+          { "id": "b", "moods": ["tight", "loud"],
+            "en": "Shields coming back! Hang in there!",
+            "he": "המגנים חוזרים! עוד קצת!" }
+        ] },
+      { "id": "sh_water", "when": "She is about to hit the sea fast", "act": "splash", "urgency": 3,
+        "cues": ["Brace — shields up for water entry!"],
+        "wordings": [
+          { "id": "a", "moods": ["tight", "loud"],
+            "en": "Brace! Shields up, we're going in!",
+            "he": "להתכונן! מגנים למעלה, אנחנו נכנסים!" }
+        ] },
+      { "id": "sh_core", "when": "She is about to hit the Core", "act": "core",
+        "cues": ["Brace — shields up, the Core's right under us!"],
+        "wordings": [
+          { "id": "a", "moods": ["loud"],
+            "en": "Brace! The Core, right under us!",
+            "he": "להתכונן! הליבה, ממש מתחתינו!" }
+        ] },
+      { "id": "sh_debris", "when": "Debris of a planet's ring", "act": "debris",
+        "cues": ["Shields up — {}'s ring debris, Captain. She'll shrug off the gravel."],
+        "wordings": [
+          { "id": "a", "moods": ["tight", "easy"],
+            "en": "Ring debris! Shields up. It's only gravel... very fast gravel.",
+            "he": "שברי טבעת! מגנים למעלה. זה רק חצץ... חצץ מהיר מאוד.",
+            "say": { "he": "שִׁבְרֵי טבעת! מגנים למעלה. זה רק חצץ... חצץ מהיר מאוד." } }
+        ] },
+      { "id": "sh_leviathan", "when": "The leviathan comes close to the hull", "act": "leviathan", "tail": "where", "urgency": 4,
+        "cues": ["Shields up — leviathan {where}, {} metres."],
+        "wordings": [
+          { "id": "a", "moods": ["hushed", "tight"],
+            "en": "Shields up... it's right there. Nobody move.",
+            "he": "מגנים למעלה... זה ממש שם. שאף אחד לא יזוז." }
+        ] },
+      { "id": "sh_well", "when": "Near a black hole or a quasar", "act": "tour_hole",
+        "cues": ["Shields up — deflecting relativistic plasma around the gravity well, Captain."],
+        "wordings": [
+          { "id": "a", "moods": ["tight"],
+            "en": "Shields up! That glow out there is trying to get in.",
+            "he": "מגנים למעלה! הזוהר הזה שם מנסה להיכנס." }
+        ] },
+      { "id": "sh_sun", "when": "Close to the sun", "act": "sun",
+        "cues": ["Extreme environment — Sun Protection Mode. Shields up, viewports filtered, Captain."],
+        "wordings": [
+          { "id": "a", "moods": ["tight", "easy"],
+            "en": "That is a lot of sun. Shields up, windows dark!",
+            "he": "זה המון שמש. מגנים למעלה, חלונות כהים!" }
+        ] },
+      { "id": "sh_sun_off", "when": "Away from the sun again", "act": "sun_off",
+        "cues": ["Clear of Solis's glare — Sun Protection Mode off, Captain."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"],
+            "en": "We're out of the glare. You can open your eyes.",
+            "he": "יצאנו מהסנוור. אפשר לפקוח עיניים.",
+            "say": { "he": "יצאנו מֵהַסִּנְווּר. אפשר לפקוח עיניים." } }
+        ] }
+    ] },
+    { "name": "Up, down and through", "lines": [
+      { "id": "into_space", "when": "She leaves the air behind", "act": "orbit_up", "often": true,
+        "cues": ["Crossing Karman line — entering planetary orbit, vacuum thrusters active."],
+        "wordings": [
+          { "id": "a", "moods": ["easy", "tight"],
+            "en": "And that's the sky behind us. Welcome to space, Captain.",
+            "he": "וזהו, השמיים מאחורינו. ברוך הבא לחלל, קפטן." },
+          { "id": "b", "moods": ["hushed"],
+            "en": "No more air. Listen to that... nothing.",
+            "he": "נגמר האוויר. תקשיב... כלום." }
+        ] },
+      { "id": "into_air", "when": "She comes back into the air", "act": "reentry", "often": true,
+        "cues": ["Re-entering atmosphere — aerodynamic stabilizers & shields engaged."],
+        "wordings": [
+          { "id": "a", "moods": ["easy", "tight"],
+            "en": "Here comes the air! It's about to get warm and loud.",
+            "he": "הנה האוויר! עכשיו יהיה חם ורועש." },
+          { "id": "b", "moods": ["easy"],
+            "en": "Back into the soup! Hold on to your coffee.",
+            "he": "חוזרים פנימה! תחזיק את הקפה." }
+        ] },
+      { "id": "over_the_rim", "when": "The ground rises before her", "act": "moon_rock", "urgency": 4,
+        "cues": ["Terrain ahead — easing us over the rim."],
+        "wordings": [
+          { "id": "a", "moods": ["tight"],
+            "en": "Ground coming up! Taking us over.",
+            "he": "קרקע לפנינו! מרימה אותנו מעל." },
+          { "id": "b", "moods": ["tight", "easy"],
+            "en": "Big rim ahead. Up and over!",
+            "he": "שפה גבוהה לפנינו. למעלה ומעבר!" }
+        ] },
+      { "id": "cushion", "when": "The ship is low over the sea, and the co-pilot catches her", "act": "low_sea", "often": true, "urgency": 3,
+        "cues": ["Easy, Captain — cushioning us down onto the water."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"],
+            "en": "Easy... easy... I've got us. Softly onto the water.",
+            "he": "בעדינות... בעדינות... תפסתי אותנו. רך רך אל המים." },
+          { "id": "b", "moods": ["tight", "loud"],
+            "en": "Too low, Captain! Catching us!",
+            "he": "נמוך מדי, קפטן! תופסת אותנו!" }
+        ] }
+    ] },
+    { "name": "Finding a place to land", "lines": [
+      { "id": "no_down", "when": "She stands on the ground already", "act": "landed",
+        "cues": ["We're standing on the ground already, Captain."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "amused",
+            "en": "We're on the ground already, Captain. This is it.",
+            "he": "אנחנו כבר על הקרקע, קפטן. זהו זה." }
+        ] },
+      { "id": "no_sea", "when": "There is only sea below", "act": "low_sea",
+        "cues": ["There's only sea under us, Captain. Nothing for her legs to stand on."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"],
+            "en": "That's all sea down there. She's got legs, not fins.",
+            "he": "יש שם רק ים. יש לה רגליים, לא סנפירים.",
+            "say": { "he": "יש שם רק ים. יש לה רגליים, לא סְנַפִּירִים." } }
+        ] },
+      { "id": "no_space", "when": "There is no ground anywhere near", "act": "space",
+        "cues": ["No ground in reach. Take us to Selene and I'll find a place to set her down."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"],
+            "en": "There's no ground out here, Captain. Get us to Selene, and I'll find you some.",
+            "he": "אין פה קרקע, קפטן. תביא אותנו לסלנה, ואני אמצא לך." }
+        ] },
+      { "id": "no_melting", "when": "He asks her to land on Pyros", "act": "pyros",
+        "cues": ["Not on Pyros, Captain. The ground would melt her feet."],
+        "wordings": [
+          { "id": "a", "moods": ["easy", "tight"],
+            "en": "On Pyros? Her feet would melt. Mine too!",
+            "he": "על פירוס? הרגליים שלה יימסו. גם שלי!" }
+        ] },
+      { "id": "no_gas", "when": "He asks her to land in Aurelia", "act": "aurelia_sea",
+        "cues": ["There's no ground in Aurelia, Captain. Gas, all the way down."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"],
+            "en": "There's no ground in Aurelia. It's gas, all the way down.",
+            "he": "אין קרקע באורליה. זה גז, עד הסוף." }
+        ] },
+      { "id": "no_high", "when": "She is too high to pick a place", "act": "orbit_up",
+        "cues": ["Too high to pick a place. Bring her below fifteen kilometres and ask me again."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"],
+            "en": "I can't see a thing from up here. Get below fifteen kilometres and ask me again.",
+            "he": "אני לא רואה כלום מפה. תרד מתחת לחמישה עשר קילומטר, ותשאל שוב." }
+        ] },
+      { "id": "no_enemy", "when": "An enemy base is too near", "act": "moon_night",
+        "cues": ["Not beside an enemy base, Captain. Somewhere further off."],
+        "wordings": [
+          { "id": "a", "moods": ["tight"],
+            "en": "Next to an enemy base? No. Somewhere further off, Captain.",
+            "he": "ליד בסיס אויב? לא. קצת יותר רחוק, קפטן." }
+        ] },
+      { "id": "no_steep", "when": "It is too steep all round", "act": "moon_rock",
+        "cues": ["Too steep all round here. She'd lean over on her legs."],
+        "wordings": [
+          { "id": "a", "moods": ["easy", "tight"],
+            "en": "Too steep, all of it. She'd tip right over.",
+            "he": "תלול מדי, הכול. היא פשוט תתהפך." }
+        ] },
+      { "id": "no_rough", "when": "Rocks everywhere", "act": "moon_rock",
+        "cues": ["Too many rocks here. They'd meet the hull before her feet touched."],
+        "wordings": [
+          { "id": "a", "moods": ["easy", "tight"],
+            "en": "Nothing but rocks. They'd hit her belly before her feet.",
+            "he": "רק סלעים. הם יפגשו את הבטן שלה לפני הרגליים.",
+            "say": { "he": "רק סְלָעִים. הם יפגשו את הבטן שלה לפני הרגליים." } }
+        ] },
+      { "id": "no_built", "when": "Buildings in the way", "act": "moon_town",
+        "cues": ["Buildings in the way. A bit further out there's room."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"],
+            "en": "Too many roofs. A bit further out, there's room.",
+            "he": "יותר מדי גגות. קצת יותר החוצה, יש מקום." }
+        ] },
+      { "id": "no_walls", "when": "Too narrow between the walls of the Deeps", "act": "deeps",
+        "cues": ["No room to stand between these walls. Take us further on and ask me again."],
+        "wordings": [
+          { "id": "a", "moods": ["tight"],
+            "en": "Too tight between these walls. Further on, then ask me again.",
+            "he": "צר מדי בין הקירות האלה. עוד קצת קדימה, ותשאל שוב." }
+        ] },
+      { "id": "no_gate", "when": "No gate of the Core is near", "act": "core",
+        "cues": ["There's no gate in reach. The course list knows all six."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"],
+            "en": "No gate anywhere near us. The course list knows all six.",
+            "he": "אין שער בסביבה. רשימת המסלולים מכירה את כל השישה." }
+        ] },
+      { "id": "landing", "when": "Good ground right below", "act": "landing", "often": true,
+        "cues": ["Good ground right below us. Gear coming down, taking her in."],
+        "wordings": [
+          { "id": "a", "moods": ["easy", "tight"],
+            "en": "Good ground, right under us. Legs out, going down!",
+            "he": "קרקע טובה, ממש מתחתינו. רגליים החוצה, יורדים!" }
+        ] },
+      { "id": "landing_off", "when": "Good ground a little way off", "act": "landing", "often": true,
+        "cues": ["Found good ground {} metres off. Taking her in."],
+        "wordings": [
+          { "id": "a", "moods": ["easy", "tight"],
+            "en": "There, that's flat enough. Taking her in.",
+            "he": "הנה, שטוח מספיק. מורידה אותה." },
+          { "id": "b", "moods": ["easy"], "how": "showing off",
+            "en": "I see a spot. Watch this!",
+            "he": "אני רואה מקום. תראה את זה!" }
+        ] },
+      { "id": "landed", "when": "She is down", "act": "landed", "often": true,
+        "cues": ["Down and steady on all three legs. The ramp has room to open."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"],
+            "en": "And... down! Three legs, no scratches.",
+            "he": "ו... נחתנו! שלוש רגליים, בלי שריטה." },
+          { "id": "b", "moods": ["easy"], "how": "very pleased with herself",
+            "en": "Touchdown. Soft as a cat.",
+            "he": "נחיתה. רכה כמו חתול." }
+        ] },
+      { "id": "landed_no_ramp", "when": "She is down, but the ramp has no room", "act": "landed",
+        "cues": ["Down and steady. No room for the ramp here, though: the ground's in its way."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"],
+            "en": "We're down! But the ramp won't open here, the ground's in the way.",
+            "he": "נחתנו! אבל הרמפה לא תיפתח פה, הקרקע מפריעה." }
+        ] },
+      { "id": "cant_steep", "when": "He sets her down too steep", "act": "landing",
+        "cues": ["Too steep, she won't stand here. Try a flatter spot, or let me find one."],
+        "wordings": [
+          { "id": "a", "moods": ["tight"],
+            "en": "No good, too steep! Somewhere flatter, or let me pick.",
+            "he": "לא טוב, תלול מדי! מקום שטוח יותר, או שתן לי לבחור." }
+        ] },
+      { "id": "cant_stand", "when": "He sets her down where she cannot stand", "act": "landing",
+        "cues": ["Her legs can't stand here. Try a clearer spot, or let me find one."],
+        "wordings": [
+          { "id": "a", "moods": ["tight"],
+            "en": "She can't stand here! Find something clearer, or let me look.",
+            "he": "היא לא יכולה לעמוד פה! תמצא מקום נקי יותר, או שאני אחפש." }
+        ] },
+      { "id": "aquila_straight", "when": "Down onto Aquila Station's deck", "act": "aquila",
+        "cues": ["Aquila's deck is clear for us, Captain. Straight back down onto it."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"],
+            "en": "Aquila says the deck's free. Straight down we go!",
+            "he": "אקווילה אומרת שהסיפון פנוי. יורדים ישר!" }
+        ] },
+      { "id": "aquila_showy", "when": "Down onto Aquila Station's deck, the short way", "act": "aquila",
+        "cues": ["Aquila's deck is clear for us, Captain. Hold on to something: I'm taking the short way in."],
+        "wordings": [
+          { "id": "a", "moods": ["easy", "tight"], "how": "grinning",
+            "en": "Deck's clear! Hold on, I'm taking the short way in!",
+            "he": "הסיפון פנוי! תחזיק חזק, אני נכנסת בדרך הקצרה!" }
+        ] },
+      { "id": "aquila_down", "when": "She stands on Aquila Station", "act": "aquila_down",
+        "cues": ["Down and steady, ninety-nine metres over the water. Step out and have a look round, or let the ramp down in the hold."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"],
+            "en": "We're down on Aquila. Go and have a look, the view's free!",
+            "he": "נחתנו על אקווילה. לך תסתכל, הנוף בחינם!" }
+        ] },
+      { "id": "aquila_off", "when": "The landing is called off", "act": "aquila",
+        "cues": ["Breaking off, Captain. She's yours again."],
+        "wordings": [
+          { "id": "a", "moods": ["easy", "tight"],
+            "en": "Okay, breaking off. She's yours again.",
+            "he": "טוב, מוותרים. היא שוב שלך." }
+        ] },
+      { "id": "aquila_leave", "when": "She leaves Aquila Station", "act": "aquila_down",
+        "cues": ["Ramp's sealed. Aquila clears us off her deck."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"],
+            "en": "Ramp's sealed, Aquila's waving. Here we go!",
+            "he": "הרמפה אטומה, אקווילה מנופפת לנו. קדימה!" }
+        ] },
+      { "id": "aquila_clear", "when": "She is clear of the station", "act": "low_sea",
+        "cues": ["We're out over the water. She's yours, Captain."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"],
+            "en": "Open water. She's yours, Captain.",
+            "he": "ים פתוח. היא שלך, קפטן." }
+        ] },
+      { "id": "no_fly_desks", "when": "He wants to fly in Aquila's rooms", "act": "aquila_down", "heard": "radio",
+        "cues": ["Not between those desks, Captain. Out in the open air, or down in the dock."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "laughing at him",
+            "en": "Not between the desks, Captain! Outside, or down in the dock.",
+            "he": "לא בין השולחנות, קפטן! בחוץ, או למטה במספנה." }
+        ] }
+    ] },
+    { "name": "The ramp and the rover", "lines": [
+      { "id": "ramp_open", "when": "The ramp comes down", "act": "ramp", "often": true,
+        "cues": ["Ramp's down, Captain."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"],
+            "en": "Ramp's down. Mind the step.",
+            "he": "הרמפה למטה. שים לב למדרגה." },
+          { "id": "b", "moods": ["easy", "tight"],
+            "en": "Door's open, Captain!",
+            "he": "הדלת פתוחה, קפטן!" }
+        ] },
+      { "id": "ramp_shut", "when": "The ramp is closed", "act": "ramp", "often": true,
+        "cues": ["Ramp's up and sealed."],
+        "wordings": [
+          { "id": "a", "moods": ["easy", "tight"],
+            "en": "Ramp's up, we're sealed.",
+            "he": "הרמפה למעלה, אנחנו אטומים." },
+          { "id": "b", "moods": ["easy"],
+            "en": "Door's shut. Cosy in here.",
+            "he": "הדלת סגורה. נעים פה." }
+        ] },
+      { "id": "ramp_first", "when": "He wants to lift off with the ramp open", "act": "ramp",
+        "cues": ["Ramp first, Captain. She lifts as soon as it's sealed."],
+        "wordings": [
+          { "id": "a", "moods": ["tight"],
+            "en": "Ramp first! Then we fly.",
+            "he": "קודם הרמפה! אחר כך טסים." },
+          { "id": "b", "moods": ["easy"], "how": "dry",
+            "en": "One second, Captain. I'd like the door shut before we leave.",
+            "he": "שנייה, קפטן. הייתי רוצה שהדלת תהיה סגורה לפני שממריאים." }
+        ] },
+      { "id": "ramp_busy", "when": "Somebody stands on the ramp", "act": "ramp",
+        "cues": ["I can't close it with someone on it."],
+        "wordings": [
+          { "id": "a", "moods": ["easy", "tight"],
+            "en": "I'm not closing that with somebody on it!",
+            "he": "אני לא סוגרת את זה כשמישהו עומד שם!" }
+        ] },
+      { "id": "ramp_ground", "when": "The ramp has no room to open", "act": "ramp",
+        "cues": ["The ground's in the way of the ramp. We'd have to stand somewhere else."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"],
+            "en": "The ramp won't open here. We'd have to stand somewhere else.",
+            "he": "הרמפה לא תיפתח פה. נצטרך לעמוד במקום אחר." }
+        ] },
+      { "id": "rover_off", "when": "He takes the rover", "act": "rover",
+        "cues": ["Straps are off. She's all yours, Captain."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"],
+            "en": "Straps are off. Try to bring it back in one piece!",
+            "he": "הרצועות בחוץ. תשתדל להחזיר אותו שלם!" }
+        ] },
+      { "id": "rover_home", "when": "The rover is back aboard", "act": "rover",
+        "cues": ["Rover's aboard and strapped down."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"],
+            "en": "Rover's in, and strapped down.",
+            "he": "הרובר בפנים, וקשור.",
+            "say": { "he": "הרובר בִּפְנִים, וקשור." } }
+        ] },
+      { "id": "rover_left", "when": "They took off without the rover", "act": "moon_up",
+        "cues": ["The rover's still down there. It stays where it is: say the word and we'll fetch it."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"],
+            "en": "Hey, we left the rover down there! Say the word, and we'll go get it.",
+            "he": "היי, השארנו את הרובר שם למטה! תגיד מילה, ונחזור להביא אותו.",
+            "say": { "he": "היי, הִשְׁאַרְנוּ את הרובר שם למטה! תגיד מילה, ונחזור להביא אותו." } }
+        ] },
+      { "id": "rover_coming", "when": "The rover drives itself back", "act": "rover",
+        "cues": ["There's our rover. It's driving itself back to the ramp."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"],
+            "en": "Look who's coming! It's driving itself home.",
+            "he": "תראה מי בא! הוא נוסע הביתה לבד." }
+        ] },
+      { "id": "rover_boarding", "when": "The rover drives him up the ramp", "act": "rover",
+        "cues": ["Taking us aboard. Touch the wheel or the pedals and it's yours."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"],
+            "en": "It's taking you aboard. Touch the wheel, and it's yours again.",
+            "he": "הוא מעלה אותך פנימה. תיגע בהגה, והוא שוב שלך.",
+            "say": { "he": "הוא מעלה אותך פנימה. תיגע בַּהֶגֶה, והוא שוב שלך." } }
+        ] },
+      { "id": "rover_yours", "when": "He takes the rover's wheel", "act": "rover",
+        "cues": ["Your wheel, Captain."],
+        "wordings": [
+          { "id": "a", "moods": ["easy", "tight"],
+            "en": "Your wheel!",
+            "he": "ההגה שלך!",
+            "say": { "he": "הַהֶגֶה שלך!" } }
+        ] },
+      { "id": "rover_no_way", "when": "The rover finds no way up", "act": "rover",
+        "cues": ["I can't find a way up from here. The wheel's yours."],
+        "wordings": [
+          { "id": "a", "moods": ["easy", "tight"],
+            "en": "I can't find a way up from here. You drive.",
+            "he": "אני לא מוצאת דרך למעלה מפה. תנהג אתה." }
+        ] },
+      { "id": "rover_first", "when": "The rover is on the ramp", "act": "rover",
+        "cues": ["The rover's on the ramp. It puts itself away first, then we close up."],
+        "wordings": [
+          { "id": "a", "moods": ["easy", "tight"],
+            "en": "Rover's on the ramp. Let it park, then I'll close up.",
+            "he": "הרובר על הרמפה. שיחנה, ואז אני סוגרת.",
+            "say": { "he": "הרובר על הרמפה. שֶׁיַּחֲנֶה, ואז אני סוגרת." } }
+        ] },
+      { "id": "rover_lost", "when": "The rover cannot reach the ship", "act": "rover",
+        "cues": ["The rover can't find a way to us. It's waiting where it stands."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"],
+            "en": "The rover's lost, poor thing. It's waiting for us out there.",
+            "he": "הרובר הלך לאיבוד, מסכן. הוא מחכה לנו שם." }
+        ] },
+      { "id": "rover_nowhere", "when": "There is nowhere to drive", "act": "aquila_down",
+        "cues": ["There's nowhere to drive from here, Captain. The rover stays on its straps."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"],
+            "en": "Drive? Where to? The rover stays on its straps.",
+            "he": "לנסוע? לאן? הרובר נשאר קשור." }
+        ] },
+      { "id": "fetching", "when": "Back for the rover", "act": "moon_up",
+        "cues": ["Going back for the rover, Captain. It'll drive aboard by itself."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"],
+            "en": "Going back for the rover. It'll climb in by itself.",
+            "he": "חוזרים בשביל הרובר. הוא יעלה לבד." }
+        ] },
+      { "id": "coming", "when": "He calls her to him from the ground", "act": "landing", "heard": "radio",
+        "cues": ["On our way to you, Captain. Stand clear of the dust."],
+        "wordings": [
+          { "id": "a", "moods": ["easy", "tight"],
+            "en": "On our way to you, Captain! Stand clear of the dust.",
+            "he": "אנחנו בדרך אליך, קפטן! תתרחק מהאבק." }
+        ] }
+    ] },
+    { "name": "In the Deeps and the Core", "lines": [
+      { "id": "wall_ahead", "when": "Rock right ahead", "act": "deeps", "often": true,
+        "cues": ["Rock ahead. Taking some way off her."],
+        "wordings": [
+          { "id": "a", "moods": ["tight", "loud"],
+            "en": "Rock ahead! Hold on, I'm taking some way off her.",
+            "he": "סלע לפנינו! תחזיק חזק, אני מורידה מהירות." },
+          { "id": "b", "moods": ["loud"],
+            "en": "Wall! Slowing down, slowing down!",
+            "he": "קיר! מאטה, מאטה!" }
+        ] },
+      { "id": "wall_hit", "when": "She has touched the wall", "act": "deeps",
+        "cues": ["That was the wall, Captain. The hull holds, but the paint doesn't grow back."],
+        "wordings": [
+          { "id": "a", "moods": ["tight", "easy"],
+            "en": "That was the wall! She'll live. The paint won't.",
+            "he": "זה היה הקיר! היא תשרוד. הצבע לא." }
+        ] },
+      { "id": "beam", "when": "The Core's guide beam takes her", "act": "core_beam",
+        "cues": ["The guide beam has us. Hands off, Captain: it's taking us down the shaft."],
+        "wordings": [
+          { "id": "a", "moods": ["hushed", "tight"],
+            "en": "It's got us... hands off, Captain. It's taking us down.",
+            "he": "זה תפס אותנו... ידיים מההגה, קפטן. זה לוקח אותנו למטה.",
+            "say": { "he": "זה תפס אותנו... ידיים מֵהַהֶגֶה, קפטן. זה לוקח אותנו למטה." } }
+        ] },
+      { "id": "beam_left", "when": "Out of the beam", "act": "core_beam",
+        "cues": ["Out of the beam. She's yours again, Captain."],
+        "wordings": [
+          { "id": "a", "moods": ["tight"],
+            "en": "We're out of the beam. She's yours!",
+            "he": "יצאנו מהקרן. היא שלך!" }
+        ] },
+      { "id": "beam_holds", "when": "The beam does not let go", "act": "core_beam",
+        "cues": ["It won't let go of us in here, Captain. Sit tight."],
+        "wordings": [
+          { "id": "a", "moods": ["tight"],
+            "en": "It won't let go of us. Sit tight, Captain.",
+            "he": "זה לא מרפה מאיתנו. שב בשקט, קפטן." }
+        ] },
+      { "id": "dock_air", "when": "A dock full of air, inside the Core", "act": "core_dock",
+        "cues": ["Air! There's a whole dock in here, dry as a bone. Pad ahead, setting her down."],
+        "wordings": [
+          { "id": "a", "moods": ["easy", "tight"], "how": "amazed",
+            "en": "Air! There's a whole dock in here, bone dry! Setting her down.",
+            "he": "אוויר! יש פה מספנה שלמה, יבשה לגמרי! מורידה אותה." }
+        ] },
+      { "id": "docked", "when": "She stands in the Core's dock", "act": "core_dock",
+        "cues": ["Down and steady. Step out, or let the ramp down in the hold. That door at the end of the hall is what we came for."],
+        "wordings": [
+          { "id": "a", "moods": ["hushed"],
+            "en": "We're down. See that door, at the end of the hall? That's what we came for.",
+            "he": "נחתנו. רואה את הדלת ההיא, בקצה האולם? בשבילה באנו.",
+            "say": { "he": "נחתנו. רואה את הדלת ההיא, בִּקְצֵה האולם? בשבילה באנו." } }
+        ] },
+      { "id": "dock_leave", "when": "She leaves the Core's dock", "act": "core_beam",
+        "cues": ["Ramp sealed. The beam's taking us back out."],
+        "wordings": [
+          { "id": "a", "moods": ["easy", "tight"],
+            "en": "Sealed up. And out we go!",
+            "he": "הכול אטום. ויוצאים!" }
+        ] },
+      { "id": "dock_out", "when": "Clear of the gate", "act": "core",
+        "cues": ["We're out over the shell. She's yours, Captain."],
+        "wordings": [
+          { "id": "a", "moods": ["easy", "tight"],
+            "en": "We're out! She's yours, Captain.",
+            "he": "יצאנו! היא שלך, קפטן." }
+        ] },
+      { "id": "no_fly_dock", "when": "He wants to fly in the dock", "act": "core_dock",
+        "cues": ["Nothing flies down here but the beam, Captain. On foot, once we stand."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"],
+            "en": "Nothing flies in here but that beam. You'll have to walk.",
+            "he": "שום דבר לא עף פה חוץ מהקרן. תצטרך ללכת ברגל." }
+        ] }
+    ] },
+    { "name": "Out of the ship", "lines": [
+      { "id": "jump", "when": "He jumps off the ramp in the air", "act": "jump",
+        "cues": ["Holding her still at {}. Ramp's coming down. Whenever you're ready, Captain."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "fond",
+            "en": "Holding her still, and the ramp's coming down. Whenever you're ready... you lunatic.",
+            "he": "מחזיקה אותה יציבה, והרמפה יורדת. מתי שתהיה מוכן... משוגע אחד." },
+          { "id": "b", "moods": ["easy"],
+            "en": "Ramp's coming down! It's a beautiful day to fall out of a ship.",
+            "he": "הרמפה יורדת! יום נהדר ליפול מספינה." }
+        ] },
+      { "id": "jump_moon", "when": "He jumps over the moon", "act": "jump_moon",
+        "cues": ["Holding her still. Ramp's coming down, {} over the moon. No air to slow you, Captain: your jets do it all, at the end."],
+        "wordings": [
+          { "id": "a", "moods": ["easy", "tight"],
+            "en": "Ramp's coming down. There's no air out there, Captain, so save your jets for the end.",
+            "he": "הרמפה יורדת. אין שם אוויר, קפטן, אז תשמור את הסילונים לסוף." }
+        ] },
+      { "id": "jump_aurelia", "when": "He jumps into Aurelia", "act": "aurelia_sea",
+        "cues": ["Holding her still. Ramp's coming down. There's no bottom to this one, Captain: your suit stops you where it has had enough."],
+        "wordings": [
+          { "id": "a", "moods": ["easy", "hushed"],
+            "en": "There's no bottom to this one, Captain. Your suit will tell you when it's had enough.",
+            "he": "לזה אין תחתית, קפטן. החליפה תגיד לך מתי נמאס לה." }
+        ] },
+      { "id": "jump_space", "when": "He jumps from the edge of space", "act": "jump_space",
+        "cues": ["Holding her still at {}. Your suit is sealed. Ramp's coming down: it's a long way, Captain."],
+        "wordings": [
+          { "id": "a", "moods": ["hushed", "tight"],
+            "en": "Suit's sealed. Ramp's coming down... it's a very long way, Captain.",
+            "he": "החליפה אטומה. הרמפה יורדת... זה ממש רחוק, קפטן." }
+        ] },
+      { "id": "lock_out", "when": "He goes out through the airlock", "act": "spacewalk",
+        "cues": ["Holding her still. Suit's sealed, line's on its ring. Take your time out there, Captain."],
+        "wordings": [
+          { "id": "a", "moods": ["easy", "hushed"],
+            "en": "Suit's sealed, line's on its ring. Go on, Captain. It's beautiful out there.",
+            "he": "החליפה אטומה, החבל על הטבעת. צא, קפטן. כל כך יפה שם בחוץ.",
+            "say": { "he": "החליפה אטומה, הַחֶבֶל על הַטַּבַּעַת. צא, קפטן. כל כך יפה שם בחוץ." } }
+        ] },
+      { "id": "lock_in", "when": "He comes back in", "act": "spacewalk",
+        "cues": ["Lock's sealed. Good to have you back in the warm, Captain."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"],
+            "en": "And you're in! Good to have you back, Captain.",
+            "he": "ואתה בפנים! טוב שחזרת, קפטן." }
+        ] },
+      { "id": "line_taut", "when": "His safety line is at its end", "act": "spacewalk", "heard": "radio",
+        "cues": ["That's all the line there is, Captain. Clamp it to another ring, or let it wind you in."],
+        "wordings": [
+          { "id": "a", "moods": ["tight", "easy"],
+            "en": "That's all the line there is! Clamp on further along, or let it wind you in.",
+            "he": "זה כל החבל שיש! תתחבר לטבעת אחרת, או שתיתן לו למשוך אותך חזרה.",
+            "say": { "he": "זה כל הַחֶבֶל שיש! תתחבר לטבעת אחרת, או שתיתן לו למשוך אותך חזרה." } }
+        ] },
+      { "id": "no_move_outside", "when": "He is out on the hull, and she shall not move", "act": "spacewalk",
+        "cues": ["Not with you out on the hull, Captain. She stays where she is till you're in."],
+        "wordings": [
+          { "id": "a", "moods": ["easy", "tight"],
+            "en": "With you out on the hull? Forget it. We move when you're back in.",
+            "he": "כשאתה בחוץ על הגוף? תשכח מזה. נזוז כשתחזור פנימה." }
+        ] }
+    ] },
+    { "name": "Courses and arrivals", "lines": [
+      { "id": "course", "when": "A course is laid in", "act": "course", "often": true, "tail": "place",
+        "cues": ["Course laid in for {place}, Captain — Auto-Nav engaged."],
+        "wordings": [
+          { "id": "a", "moods": ["easy", "tight"],
+            "en": "Course is in. Next stop,",
+            "he": "המסלול הוזן. התחנה הבאה," },
+          { "id": "b", "moods": ["easy", "tight"],
+            "en": "On our way, Captain!",
+            "he": "יצאנו לדרך, קפטן!" },
+          { "id": "c", "moods": ["easy"],
+            "en": "Good choice!",
+            "he": "בחירה טובה!" }
+        ] },
+      { "id": "course_deep", "when": "A course down into the sea", "act": "splash",
+        "cues": ["Course laid in for the {place}, Captain — amphibious mode on, sealing up and taking her down."],
+        "wordings": [
+          { "id": "a", "moods": ["easy", "tight"],
+            "en": "Sealing her up. We're going down, Captain. All the way down.",
+            "he": "אוטמת אותה. אנחנו יורדים, קפטן. עד למטה." }
+        ] },
+      { "id": "course_hunt", "when": "A course to the great hunt", "act": "course",
+        "cues": ["Course laid in for the great hunt, Captain. {} best seats are under water."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"],
+            "en": "The great hunt! Best seats are under water. Let's go!",
+            "he": "הציד הגדול! המקומות הכי טובים הם מתחת למים. קדימה!",
+            "say": { "he": "הַצַּיִד הגדול! המקומות הכי טובים הם מתחת למים. קדימה!" } }
+        ] },
+      { "id": "course_tour", "when": "The tour of the galaxy begins with a climb", "act": "orbit_up",
+        "cues": ["Galaxy Tour laid in — climbing clear of gravity well to open our interstellar corridor, Captain."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"],
+            "en": "The grand tour! First we climb out of here, and then... the whole galaxy.",
+            "he": "הסיור הגדול! קודם נטפס החוצה, ואז... כל הגלקסיה." }
+        ] },
+      { "id": "course_tour_now", "when": "The tour of the galaxy begins", "act": "ftl_in",
+        "cues": ["Galaxy Tour initiated — locking onto the Aurelion Spiral corridor, Captain."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"],
+            "en": "Here we go, Captain. The whole galaxy, and every seat's a window seat.",
+            "he": "יוצאים לדרך, קפטן. כל הגלקסיה, וכל המושבים ליד החלון." }
+        ] },
+      { "id": "arrived", "when": "She is there", "act": "arrive", "often": true, "tail": "place",
+        "cues": ["Arrived at {place}, Captain! All systems standing by."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"],
+            "en": "Here we are, Captain!",
+            "he": "הגענו, קפטן!" },
+          { "id": "b", "moods": ["easy"],
+            "en": "And we're there. Easy.",
+            "he": "והגענו. בקלי קלות." }
+        ] },
+      { "id": "arrived_boat", "when": "Home beside the boat", "act": "home", "often": true,
+        "cues": ["Touched down on station beside the UCCC4W — hovering in formation."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"],
+            "en": "Home again, right beside the old girl.",
+            "he": "שוב בבית, ממש לצד הזקנה שלנו.",
+            "say": { "he": "שוב בבית, ממש לצד הַזְּקֵנָה שלנו." } },
+          { "id": "b", "moods": ["easy"],
+            "en": "There's the boat! Parking.",
+            "he": "הנה הספינה! חונים." }
+        ] },
+      { "id": "arrived_pad", "when": "She lands in a friendly town on Selene", "act": "moon_town", "tail": "place",
+        "cues": ["Landed safely at {place}, Captain — Ally gantries & lunar EVA airlock ready!"],
+        "wordings": [
+          { "id": "a", "moods": ["easy"],
+            "en": "We're down, and everybody here likes us!",
+            "he": "נחתנו, וכולם פה מחבבים אותנו!" }
+        ] },
+      { "id": "arrived_pyros", "when": "Low over Pyros", "act": "pyros",
+        "cues": ["Holding low over Pyros, Captain: Hephaestus ahead, the lava river below. Mind the ash."],
+        "wordings": [
+          { "id": "a", "moods": ["easy", "tight"],
+            "en": "Low over Pyros. That's Hephaestus ahead. And that river... that's rock, Captain.",
+            "he": "נמוך מעל פירוס. הנה הפייסטוס לפנינו. והנהר הזה... זה סלע, קפטן." }
+        ] },
+      { "id": "arrived_core", "when": "Over the Core", "act": "core",
+        "cues": ["Holding {} m above the Core, Captain. Look at it… whoever built this has been gone a very long time."],
+        "wordings": [
+          { "id": "a", "moods": ["hushed"],
+            "en": "Look at it... Whoever built this has been gone a very long time.",
+            "he": "תראה את זה... מי שבנה את זה הלך מזמן. מזמן מאוד." }
+        ] },
+      { "id": "arrived_hunt", "when": "At the great hunt", "act": "sardines", "urgency": 2,
+        "cues": ["There, Captain: dolphins have pressed a whole shoal of sardines into one great ball, and the gannets dive for it from above. Best seats in the sea. Something large is waiting below them."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "delighted",
+            "en": "There! Dolphins, a whole ball of sardines, and birds falling out of the sky. And something big is waiting underneath.",
+            "he": "שם! דולפינים, כדור שלם של סרדינים, וציפורים שנופלות מהשמיים. ומשהו גדול מחכה מתחת." }
+        ] },
+      { "id": "arrived_acheron", "when": "Over Acheron Deep", "act": "moon_deep",
+        "cues": ["Acheron Deep, right below us, Captain. The floor fell in and left a shaft you could stand a mountain in. It's wide enough for us: nose down whenever you like."],
+        "wordings": [
+          { "id": "a", "moods": ["easy", "hushed"],
+            "en": "Acheron Deep, right below us. The floor just... fell in. Nose down whenever you dare.",
+            "he": "תהום אכרון, ממש מתחתינו. הקרקעית פשוט... קרסה. אף למטה, מתי שתעז." }
+        ] },
+      { "id": "arrived_colonnade", "when": "In the Colonnade", "act": "deeps",
+        "cues": ["We're down in the Colonnade, Captain, half a kilometre under the moon. The ramp has room, and there are passages in these walls that only you can get into."],
+        "wordings": [
+          { "id": "a", "moods": ["easy", "hushed"],
+            "en": "We're in the Colonnade, half a kilometre under the moon. Some of those passages are just your size.",
+            "he": "אנחנו בקולונדה, חצי קילומטר מתחת לירח. חלק מהמעברים האלה הם בדיוק במידה שלך." }
+        ] },
+      { "id": "arrived_forge", "when": "In the Forge", "act": "deeps_forge",
+        "cues": ["The Forge, Captain. Nobody has been deeper. Whatever burns down here has never seen the sun, and the good rock is in the small passages off this hall."],
+        "wordings": [
+          { "id": "a", "moods": ["hushed"],
+            "en": "This is the Forge. Nobody's ever been deeper. Whatever burns down here has never seen the sun.",
+            "he": "זו הנפחייה. אף אחד לא ירד עמוק יותר. מה שבוער פה מעולם לא ראה שמש." }
+        ] },
+      { "id": "arrived_golden", "when": "Over Aurelia's golden sea", "act": "aurelia_sea",
+        "cues": ["Holding just over the golden sea, Captain. Take her down and drag a wingtip through it: that is sulphur, and nothing under it for fifty kilometres."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"],
+            "en": "The golden sea, Captain. Take her down, and drag a wingtip through it!",
+            "he": "הים הזהוב, קפטן. תוריד אותה, ותגרור בו קצה כנף!" }
+        ] },
+      { "id": "arrived_midas", "when": "In the eye of Midas", "act": "aurelia_eye",
+        "cues": ["We are in the eye of Midas, Captain. Walls of cloud all round, and a clear shaft down into the dark. It is calm in here. Only in here."],
+        "wordings": [
+          { "id": "a", "moods": ["hushed"],
+            "en": "We're in the eye of Midas. It's calm in here... Only in here.",
+            "he": "אנחנו בעין של מידאס. רגוע פה... רק פה." }
+        ] },
+      { "id": "arrived_bright", "when": "As deep in Aurelia as she goes", "act": "aurelia_deep",
+        "cues": ["This is as deep as she goes, Captain. The hydrogen is as heavy as water here and she floats on it. That light below us is liquid metal."],
+        "wordings": [
+          { "id": "a", "moods": ["hushed"],
+            "en": "This is as deep as she goes. We're floating, Captain. That light down there is liquid metal.",
+            "he": "עמוק יותר היא לא יורדת. אנחנו צפים, קפטן. האור שם למטה הוא מתכת נוזלית." }
+        ] }
+    ] },
+    { "name": "Faster than light", "lines": [
+      { "id": "ftl_go", "when": "The jump to FTL", "act": "ftl_in", "often": true, "urgency": 3,
+        "cues": ["FTL drive engaged — slipstream open, Captain."],
+        "wordings": [
+          { "id": "a", "moods": ["easy", "tight", "loud"],
+            "en": "Here we go... now!",
+            "he": "הנה זה בא... עכשיו!" },
+          { "id": "b", "moods": ["easy", "tight", "loud"],
+            "en": "Punching it!",
+            "he": "נותנת גז!" },
+          { "id": "c", "moods": ["easy"],
+            "en": "Goodbye, sunlight!",
+            "he": "ביי ביי, אור שמש!" }
+        ] },
+      { "id": "ftl_too_close", "when": "Too near a world for FTL", "act": "ftl_no",
+        "cues": ["We're {} — FTL this close to a {} is unsafe. Press FTL again to override."],
+        "wordings": [
+          { "id": "a", "moods": ["tight"],
+            "en": "Too close for FTL, Captain! Tell me again if you mean it.",
+            "he": "קרוב מדי לעל אור, קפטן! תגיד לי שוב אם אתה רציני." },
+          { "id": "b", "moods": ["easy"],
+            "en": "Here? Now? Say it twice, and I'll do it.",
+            "he": "פה? עכשיו? תגיד את זה פעמיים, ואני עושה את זה." }
+        ] },
+      { "id": "ftl_anyway", "when": "FTL in spite of it", "act": "ftl_in", "urgency": 3,
+        "cues": ["Override confirmed — FTL engaged and we're {}. Mind the {}, Captain."],
+        "wordings": [
+          { "id": "a", "moods": ["tight", "loud"],
+            "en": "You meant it! Hold on to everything!",
+            "he": "אתה באמת רציני! תחזיק את הכול!" }
+        ] },
+      { "id": "ftl_out", "when": "Out of FTL", "act": "ftl_out", "often": true,
+        "cues": ["Dropping out of FTL — gear {}, {}."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"],
+            "en": "Dropping out... and there are the stars again.",
+            "he": "יוצאים... והנה שוב הכוכבים." },
+          { "id": "b", "moods": ["easy", "tight"],
+            "en": "Back to normal speed! Feels like standing still.",
+            "he": "חזרה למהירות רגילה! מרגיש כמו לעמוד במקום." }
+        ] },
+      { "id": "ftl_out_course", "when": "Out of FTL, the course goes on", "act": "ftl_out",
+        "cues": ["FTL off — gear {}. Auto-Nav paces the leg to {} itself; take the stick to fly her by hand."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"],
+            "en": "FTL's off. She picks her own pace from here.",
+            "he": "העל אור כבוי. מכאן היא קובעת את הקצב." }
+        ] },
+      { "id": "ftl_dropped", "when": "FTL drops out by itself near a world", "act": "ftl_out",
+        "cues": ["Dropping out of FTL — we're {}; no warp this close to a {}. Holding {}."],
+        "wordings": [
+          { "id": "a", "moods": ["tight"],
+            "en": "Too close! Dropping us out.",
+            "he": "קרוב מדי! מוציאה אותנו." }
+        ] },
+      { "id": "slowing", "when": "Something big ahead slows her", "act": "arrive", "tail": "place",
+        "cues": ["Proximity governor — coming up on {place}, holding her to {}."],
+        "wordings": [
+          { "id": "a", "moods": ["tight", "easy"],
+            "en": "Something big ahead. I'm slowing us down.",
+            "he": "משהו גדול לפנינו. אני מאטה אותנו." }
+        ] }
+    ] },
+    { "name": "In the sea", "lines": [
+      { "id": "sub_on", "when": "Amphibious mode on, above the water", "act": "low_sea",
+        "cues": ["Amphibious on — seals closed, ballast ready. Point her at the sea and she'll cut straight in, no skimming."],
+        "wordings": [
+          { "id": "a", "moods": ["easy", "tight"],
+            "en": "Seals are shut. Point her at the sea, and don't you dare slow down!",
+            "he": "הכול אטום. תכוון אותה לים, ושלא תעז להאט!" }
+        ] },
+      { "id": "sub_on_wet", "when": "Amphibious mode on, in the water", "act": "under",
+        "cues": ["Amphibious on — trimmed for depth. She's yours down here, Captain."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"],
+            "en": "She's a submarine now. All yours, Captain.",
+            "he": "עכשיו היא צוללת. כולה שלך, קפטן." }
+        ] },
+      { "id": "sub_blow", "when": "Up out of the depth", "act": "under", "urgency": 3,
+        "cues": ["Amphibious off — blowing ballast! Surfacing from {} m, Captain."],
+        "wordings": [
+          { "id": "a", "moods": ["tight", "loud"],
+            "en": "Blowing the tanks! We're going up, hold on!",
+            "he": "מרוקנת את המכלים! עולים, תחזיק!",
+            "say": { "he": "מרוקנת את הַמֵּכָלִים! עולים, תחזיק!" } }
+        ] },
+      { "id": "sub_off_help", "when": "Amphibious mode off, the co-pilot assists", "act": "low_sea",
+        "cues": ["Amphibious off — she rides the sea again. I'll cushion us onto the water if you get low."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"],
+            "en": "She's a bird again. I'll catch us if you get too low.",
+            "he": "היא שוב ציפור. אני אתפוס אותנו אם תרד נמוך מדי." }
+        ] },
+      { "id": "sub_off", "when": "Amphibious mode off", "act": "low_sea",
+        "cues": ["Amphibious off — the hull rides the sea again instead of cutting in, Captain."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"],
+            "en": "She's a bird again, Captain.",
+            "he": "היא שוב ציפור, קפטן." }
+        ] },
+      { "id": "splash", "when": "Straight into the sea", "act": "splash", "often": true, "urgency": 3,
+        "cues": ["Splash-cut — we're under! Hull's sealed tight, Captain."],
+        "wordings": [
+          { "id": "a", "moods": ["easy", "tight", "loud"],
+            "en": "And... we're under! Ha! Not a drop!",
+            "he": "ו... אנחנו מתחת! הא! אף טיפה!" },
+          { "id": "b", "moods": ["tight"],
+            "en": "Splash! Hull's tight, we're good!",
+            "he": "צללנו! הגוף אטום, הכול טוב!",
+            "say": { "he": "צָלַלְנוּ! הגוף אטום, הכול טוב!" } }
+        ] },
+      { "id": "in_water", "when": "In the water without meaning to be", "act": "splash",
+        "cues": ["We're in the water, Captain!"],
+        "wordings": [
+          { "id": "a", "moods": ["tight", "loud"],
+            "en": "We're in the water! Captain, we're in the water!",
+            "he": "אנחנו במים! קפטן, אנחנו במים!" }
+        ] },
+      { "id": "out_flying", "when": "Out of the sea and flying", "act": "surface", "often": true, "urgency": 3,
+        "cues": ["Breaking surface — and we're flying again!"],
+        "wordings": [
+          { "id": "a", "moods": ["easy", "tight", "loud"],
+            "en": "And we're out! Flying again!",
+            "he": "ויצאנו! שוב טסים!" }
+        ] },
+      { "id": "out_floating", "when": "Up on the surface", "act": "surface",
+        "cues": ["Surfaced, Captain — ballast blown, she's shedding the sea."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"],
+            "en": "We're up. Look at all that water coming off her.",
+            "he": "עלינו. תראה כמה מים יורדים ממנה." }
+        ] },
+      { "id": "sea_skips", "when": "She hits the sea hard and skips", "act": "hard_sea",
+        "cues": ["Hard water contact, Captain! She's planing — ease the nose up to lift her off."],
+        "wordings": [
+          { "id": "a", "moods": ["loud"],
+            "en": "That was hard! She's skipping! Nose up, gently, gently!",
+            "he": "זה היה חזק! היא מדלגת! אף למעלה, בעדינות, בעדינות!" }
+        ] },
+      { "id": "sea_hard", "when": "She hits the sea too steep", "act": "hard_sea",
+        "cues": ["Hard on the water — that one came in too steep for the cushion!"],
+        "wordings": [
+          { "id": "a", "moods": ["tight", "loud"],
+            "en": "Ow! Too steep, Captain! I couldn't soften that one.",
+            "he": "איי! תלול מדי, קפטן! את זה לא הצלחתי לרכך." }
+        ] },
+      { "id": "depth_one", "when": "One kilometre down", "act": "under_dark", "urgency": 2,
+        "cues": ["One kilometre down, Captain. The sunlight's going blue-black — still enough to see by, for now."],
+        "wordings": [
+          { "id": "a", "moods": ["hushed"],
+            "en": "One kilometre down. Look at the light... it's going.",
+            "he": "קילומטר אחד למטה. תראה את האור... הוא נעלם." }
+        ] },
+      { "id": "depth_six", "when": "Six kilometres down", "act": "abyss", "urgency": 2,
+        "cues": ["Six kilometres. This is where the big things live — eyes on the scope, everyone."],
+        "wordings": [
+          { "id": "a", "moods": ["hushed", "tight"],
+            "en": "Six kilometres. This is where the big ones live. Eyes open.",
+            "he": "שישה קילומטר. פה גרים הגדולים. עיניים פקוחות." }
+        ] },
+      { "id": "core_seen", "when": "The Core comes in sight", "act": "core",
+        "cues": ["Core on the scope, 1.5 km below — metal, Captain, the whole planet's heart. It's catching what's left of the sun."],
+        "wordings": [
+          { "id": "a", "moods": ["hushed"],
+            "en": "There. The heart of the whole planet... and it's metal.",
+            "he": "הנה. הלב של כל הכוכב הזה... והוא ממתכת." }
+        ] },
+      { "id": "core_slide", "when": "She slides over the Core", "act": "core_hit",
+        "cues": ["Hull contact — we hit the Core shell! She's sliding on it, Captain: nose up to lift her off."],
+        "wordings": [
+          { "id": "a", "moods": ["loud"],
+            "en": "We're on the Core! We're sliding! Nose up, nose up!",
+            "he": "אנחנו על הליבה! מחליקים! אף למעלה, אף למעלה!" }
+        ] },
+      { "id": "core_struck", "when": "She strikes the Core", "act": "core_hit",
+        "cues": ["We hit the Core shell — that one came in too steep for me to cushion!"],
+        "wordings": [
+          { "id": "a", "moods": ["loud"],
+            "en": "We hit the Core! Too steep, I couldn't catch it!",
+            "he": "פגענו בליבה! תלול מדי, לא הצלחתי לתפוס!" }
+        ] },
+      { "id": "core_easy", "when": "The co-pilot catches the ship over the Core", "act": "core",
+        "cues": ["Easy, Captain — the Core's right under us. Levelling us off."],
+        "wordings": [
+          { "id": "a", "moods": ["tight"],
+            "en": "Easy! The Core's right under us. Levelling off.",
+            "he": "בעדינות! הליבה ממש מתחתינו. מיישרת." }
+        ] }
+    ] },
+    { "name": "Whoever lives there", "lines": [
+      { "id": "pod", "when": "Dolphins", "act": "dolphins", "often": true, "tail": "where", "urgency": 2,
+        "cues": ["Dolphins {where} — a pod of {}! Half the bridge just ran to the windows.",
+          "A pod of {} dolphins {where}, Captain. Somebody back there is already naming them.",
+          "Dolphins! {} of them {where}, pacing us. Listen to the crew cheering.",
+          "Contact {where}: dolphins, a pod of {}. Best kind of contact there is."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"],
+            "en": "Dolphins! Half the bridge just ran to the windows!",
+            "he": "דולפינים! חצי גשר רץ עכשיו לחלונות!" },
+          { "id": "b", "moods": ["easy"],
+            "en": "Dolphins, Captain! Somebody back there is already naming them.",
+            "he": "דולפינים, קפטן! מישהו שם מאחור כבר נותן להם שמות." },
+          { "id": "c", "moods": ["easy"],
+            "en": "We've got company! Dolphins, and they want to race!",
+            "he": "יש לנו חברה! דולפינים, והם רוצים לעשות מרוץ!" }
+        ] },
+      { "id": "leap", "when": "A dolphin leaps", "act": "leap", "often": true, "tail": "where", "urgency": 2,
+        "cues": ["Did you see that? A dolphin just cleared the water {where}!",
+          "Leaper {where} — full twist on that one. The crew's scoring it a ten.",
+          "Another dolphin jump {where}! They're showing off for us, Captain."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "like a child",
+            "en": "Did you see that? Did you see that!",
+            "he": "ראית את זה? ראית את זה!" },
+          { "id": "b", "moods": ["easy"],
+            "en": "Full twist! The crew gives it a ten.",
+            "he": "בורג מלא! הצוות נותן לזה עשר." }
+        ] },
+      { "id": "whale_blow", "when": "A whale blows", "act": "whale", "tail": "where", "urgency": 2,
+        "cues": ["Thar she blows — a whale spout {where}! Big one, Captain.",
+          "Whale {where}, blowing at the surface. The crew's gone quiet in the good way."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"],
+            "en": "Whale! Thar she blows! I've always wanted to say that.",
+            "he": "לווייתן! הנה הוא נושף! תמיד רציתי להגיד את זה.",
+            "say": { "he": "לִוְויָיתָן! הנה הוא נושף! תמיד רציתי להגיד את זה." } },
+          { "id": "b", "moods": ["hushed"],
+            "en": "A whale, Captain. Listen how quiet they've gone back there.",
+            "he": "לווייתן, קפטן. תקשיב איזה שקט נהיה שם מאחור.",
+            "say": { "he": "לִוְויָיתָן, קפטן. תקשיב איזה שקט נהיה שם מאחור." } }
+        ] },
+      { "id": "whale_fluke", "when": "A whale's tail goes down", "act": "whale", "tail": "where", "urgency": 2,
+        "cues": ["Flukes up {where} — a whale, sounding. Beautiful."],
+        "wordings": [
+          { "id": "a", "moods": ["hushed"],
+            "en": "There goes the tail... he's going down. Beautiful.",
+            "he": "הנה הזנב... הוא צולל. איזה יופי." }
+        ] },
+      { "id": "whale_under", "when": "A whale passes under water", "act": "whale_under", "tail": "where", "urgency": 2,
+        "cues": ["Whale {where}, close enough to hear it singing through the hull.",
+          "A whale {where}, Captain — gliding past like we're not even here. Nobody's talking on the bridge."],
+        "wordings": [
+          { "id": "a", "moods": ["hushed"],
+            "en": "Whale, right beside us. Listen... he's singing.",
+            "he": "לווייתן, ממש לידנו. תקשיב... הוא שר.",
+            "say": { "he": "לִוְויָיתָן, ממש לידנו. תקשיב... הוא שר." } },
+          { "id": "b", "moods": ["hushed"],
+            "en": "He's gliding past as if we weren't even here.",
+            "he": "הוא עובר לידנו כאילו אנחנו בכלל לא פה." }
+        ] },
+      { "id": "breach", "when": "A whale leaps", "act": "breach", "tail": "where", "urgency": 2,
+        "cues": ["BREACH! A whale {where} — the whole thing came out of the water! The crew are on their feet.",
+          "Whale breaching {where}, Captain! Forty tonnes in the air — that's going on the mess-hall wall."],
+        "wordings": [
+          { "id": "a", "moods": ["loud"], "how": "pure joy, not alarm",
+            "en": "Whale! All of him! He came right out of the water!",
+            "he": "לווייתן! כולו! הוא יצא כולו מהמים!",
+            "say": { "he": "לִוְויָיתָן! כולו! הוא יצא כולו מהמים!" } },
+          { "id": "b", "moods": ["loud"], "how": "pure joy, not alarm",
+            "en": "Forty tonnes, in the air! Did you see that!",
+            "he": "ארבעים טון, באוויר! ראית את זה!" }
+        ] },
+      { "id": "hunt", "when": "Birds and dolphins on the sardines", "act": "sardines", "tail": "where", "urgency": 2,
+        "cues": ["Sardines {where}, Captain, a whole ball of them, and {} dolphins working it. The birds are falling out of the sky.",
+          "Look {where}: gannets, dozens of them, going in like darts. The dolphins have a ball of sardines under there.",
+          "The sea is boiling {where}! Dolphins on a ball of sardines, and every bird for miles has heard about it."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"],
+            "en": "Look at the birds! They're falling out of the sky! There must be a million sardines down there.",
+            "he": "תראה את הציפורים! הן נופלות מהשמיים! יש שם בטח מיליון סרדינים." },
+          { "id": "b", "moods": ["easy"],
+            "en": "The sea's boiling! Every bird for miles has heard about this.",
+            "he": "הים רותח! כל ציפור בסביבה כבר שמעה על זה.",
+            "say": { "he": "הים רותח! כל ציפור בסביבה כבר שָׁמְעָה על זה." } }
+        ] },
+      { "id": "hunt_under", "when": "The same from below", "act": "sardines_under", "tail": "where", "urgency": 2,
+        "cues": ["Sardines {where}, a wall of them, and {} dolphins round it. It moves like one animal.",
+          "Would you look at that, {where}. Thousands of sardines, and not one of them bumps into the next. The dolphins just go straight through."],
+        "wordings": [
+          { "id": "a", "moods": ["hushed"],
+            "en": "Sardines, a whole wall of them. It moves like one animal.",
+            "he": "סרדינים, קיר שלם. זה זז כמו חיה אחת." },
+          { "id": "b", "moods": ["easy"],
+            "en": "Thousands of them, and nobody bumps into anybody. We could learn from that.",
+            "he": "אלפים, ואף אחד לא נתקל באף אחד. כדאי שנלמד מהם." }
+        ] },
+      { "id": "lunge", "when": "A whale takes the sardines", "act": "breach", "tail": "where",
+        "cues": ["WHALE {where}! Straight up through the middle of the sardines with his mouth wide open!",
+          "There he is, {where}! The humpback took the whole ball from below. The crew are on their feet."],
+        "wordings": [
+          { "id": "a", "moods": ["loud"], "how": "thrilled",
+            "en": "Whale! Straight up the middle, mouth wide open!",
+            "he": "לווייתן! ישר דרך האמצע, עם פה פעור!",
+            "say": { "he": "לִוְויָיתָן! ישר דרך האמצע, עם פֶּה פעור!" } },
+          { "id": "b", "moods": ["loud"], "how": "thrilled",
+            "en": "He took the whole ball! In one bite!",
+            "he": "הוא לקח את כל הכדור! בביס אחד!" }
+        ] },
+      { "id": "lunge_under", "when": "The same from below", "act": "whale_under", "tail": "where",
+        "cues": ["Something big coming up {where}. A humpback, right through the sardines! He had that planned."],
+        "wordings": [
+          { "id": "a", "moods": ["tight"],
+            "en": "Something big's coming up... a humpback! He had that planned!",
+            "he": "משהו גדול עולה... לווייתן גבנון! הוא תכנן את זה!",
+            "say": { "he": "משהו גדול עולה... לִוְויָיתָן גבנון! הוא תכנן את זה!" } }
+        ] },
+      { "id": "jacks", "when": "A tower of silver fish", "act": "jacks", "tail": "where",
+        "cues": ["A tower of jacks {where}, thousands of them, turning like slow weather.",
+          "Jacks {where}, Captain, a whole column of silver going round and round. Nobody knows why they do it. Nobody minds."],
+        "wordings": [
+          { "id": "a", "moods": ["hushed"],
+            "en": "A whole tower of silver, going round and round. Nobody knows why they do it.",
+            "he": "מגדל שלם של כסף, מסתובב ומסתובב. אף אחד לא יודע למה הם עושים את זה." },
+          { "id": "b", "moods": ["hushed"],
+            "en": "Look at them turn. Like slow weather.",
+            "he": "תראה איך הם מסתובבים. כמו סופה איטית." }
+        ] },
+      { "id": "river", "when": "A river of small fish", "act": "fish", "tail": "where",
+        "cues": ["A river of small silver fish {where}. It just keeps coming.",
+          "Fish {where}, more than anybody can count, all going the same way at the same moment."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"],
+            "en": "A river of little silver fish. It just keeps coming!",
+            "he": "נהר של דגיגי כסף. זה פשוט לא נגמר!" }
+        ] },
+      { "id": "tuna", "when": "Tuna", "act": "fish", "tail": "where",
+        "cues": ["Tuna {where}, a big pack of them. All muscle, and in a hurry."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"],
+            "en": "Tuna! All muscle, and all in a hurry.",
+            "he": "דגי טונה! כולם שרירים, וכולם ממהרים.",
+            "say": { "he": "דְּגֵי טונה! כולם שרירים, וכולם ממהרים." } }
+        ] },
+      { "id": "barracuda", "when": "Barracuda", "act": "fish", "tail": "where",
+        "cues": ["Barracuda {where}, hanging there in rows. Every one of them is looking at us."],
+        "wordings": [
+          { "id": "a", "moods": ["hushed"],
+            "en": "Barracuda, in rows. And every one of them is looking at us.",
+            "he": "ברקודות, בשורות. וכל אחת מהן מסתכלת עלינו." }
+        ] },
+      { "id": "hammerheads", "when": "Hammerheads", "act": "hammerheads", "tail": "where",
+        "cues": ["Hammerheads {where}, {} of them, side by side. Swimming is cancelled.",
+          "Sharks {where}, a whole squadron of hammerheads. Calm as you like."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "dry",
+            "en": "Hammerheads! A whole squadron. Swimming is cancelled.",
+            "he": "פטישנים! טייסת שלמה. הרחצה מבוטלת.",
+            "say": { "he": "פטישנים! טַיֶּיסֶת שלמה. הרחצה מבוטלת." } }
+        ] },
+      { "id": "sharks", "when": "Grey sharks", "act": "hammerheads", "tail": "where",
+        "cues": ["Sharks {where}, {} of them, going round and round. Somebody told them we have a galley.",
+          "Grey sharks {where}. In no hurry at all, which is worse."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"],
+            "en": "Sharks, going round and round. Somebody told them we have a galley.",
+            "he": "כרישים, מסתובבים ומסתובבים. מישהו סיפר להם שיש לנו מטבח." },
+          { "id": "b", "moods": ["hushed"],
+            "en": "Grey sharks. In no hurry at all... which is worse.",
+            "he": "כרישים אפורים. בכלל לא ממהרים... וזה יותר גרוע." }
+        ] },
+      { "id": "rays", "when": "A flock of rays", "act": "rays", "tail": "where",
+        "cues": ["Rays {where}! {} of them, flying in formation. Ours isn't that tidy.",
+          "Mobulas {where}, Captain, a whole flock, all beating their wings in time."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"],
+            "en": "Rays, flying in formation! Ours was never that tidy.",
+            "he": "מנטות, טסות במבנה! שלנו אף פעם לא היה כזה מסודר." }
+        ] },
+      { "id": "jellies", "when": "Jellyfish", "act": "jellies", "tail": "where",
+        "cues": ["Jellyfish {where}, drifting. Quietest parade I've ever seen."],
+        "wordings": [
+          { "id": "a", "moods": ["hushed"],
+            "en": "Jellyfish... The quietest parade I've ever seen.",
+            "he": "מדוזות... המצעד הכי שקט שראיתי בחיים." }
+        ] },
+      { "id": "leviathan", "when": "The leviathan", "act": "leviathan", "tail": "where",
+        "cues": ["Contact {where}… something huge. A leviathan, {} metres if it's an inch. Nobody breathe.",
+          "Sonar's painting a leviathan {where} — {} metres long. The whole bridge has gone silent."],
+        "wordings": [
+          { "id": "a", "moods": ["hushed"],
+            "en": "Contact... something huge. Nobody breathe.",
+            "he": "מגע... משהו ענק. שאף אחד לא ינשום." },
+          { "id": "b", "moods": ["hushed"],
+            "en": "That's no whale. That's... oh, that is big.",
+            "he": "זה לא לווייתן. זה... וואו, זה גדול.",
+            "say": { "he": "זה לא לִוְויָיתָן. זה... וואו, זה גדול." } }
+        ] },
+      { "id": "abyssal_ray", "when": "The glowing ray of the deep", "act": "abyssal_ray", "tail": "where", "urgency": 2,
+        "cues": ["An abyssal ray {where}, {} metres wingtip to wingtip — and it's glowing. Look at that, Captain.",
+          "Ray {where}, a {}-metre span, gliding like it owns the deep. It probably does."],
+        "wordings": [
+          { "id": "a", "moods": ["hushed"],
+            "en": "Look at that... it's glowing. It owns the place.",
+            "he": "תראה את זה... זה זוהר. כל המקום הזה שלו." }
+        ] },
+      { "id": "monster_close", "when": "A monster is much too near", "act": "leviathan", "tail": "where", "urgency": 4,
+        "cues": ["Too close — it's {where}, under four hundred metres! Easy… nice and quiet, Captain.",
+          "Proximity alarm — monster {where}! Steady, everyone. Don't spook it."],
+        "wordings": [
+          { "id": "a", "moods": ["hushed"], "how": "panic held down to a whisper",
+            "en": "Too close, too close... easy, Captain. Don't wake it up.",
+            "he": "קרוב מדי, קרוב מדי... בעדינות, קפטן. לא להעיר אותו." }
+        ] }
+    ] },
+    { "name": "The tour of the galaxy", "lines": [
+      { "id": "tour_spool", "when": "Out of Oceanus's reach", "act": "ftl_in",
+        "cues": ["Clear of Oceanus's well — spooling slipstream coils on a daring exit vector, Captain. Sit back or take the command chair."],
+        "wordings": [
+          { "id": "a", "moods": ["easy", "tight"],
+            "en": "We're clear of Oceanus. I'm winding her up, Captain. You may want to sit down.",
+            "he": "יצאנו מאוקיאנוס. אני מחממת אותה, קפטן. כדאי שתשב." }
+        ] },
+      { "id": "tour_nursery", "when": "The Vespera nursery", "act": "tour_nebula",
+        "cues": ["Entering the Vespera Star Nursery. Those crimson pillars are light-years tall — newborn stars burning free of the dust."],
+        "wordings": [
+          { "id": "a", "moods": ["easy", "hushed"],
+            "en": "The Vespera nursery. Those red pillars are light-years tall, and every spark in there is a newborn star.",
+            "he": "חדר התינוקות של וספרה. העמודים האדומים האלה בגובה של שנות אור, וכל ניצוץ שם הוא כוכב שנולד עכשיו." }
+        ] },
+      { "id": "tour_pulsar", "when": "The pulsar Vela-X", "act": "tour_pulsar",
+        "cues": ["Dead ahead: Vela-X. A city-sized star spinning inside synchrotron fire — mind the lighthouse sweep through the windows."],
+        "wordings": [
+          { "id": "a", "moods": ["tight"],
+            "en": "Vela X, dead ahead. A star the size of a city, spinning like mad. Here comes the beam!",
+            "he": "ולה איקס, ישר לפנינו. כוכב בגודל של עיר, מסתובב כמו משוגע. הנה מגיעה הקרן!" }
+        ] },
+      { "id": "tour_binary", "when": "The Hyperion binary", "act": "tour_binary",
+        "cues": ["Hyperion Binary in sight — a blue giant feeding off a golden supergiant. Watch the plasma arc bridging the pair."],
+        "wordings": [
+          { "id": "a", "moods": ["easy", "hushed"],
+            "en": "Two suns, and the blue one is eating the gold one. Slowly.",
+            "he": "שתי שמשות, והכחולה אוכלת את הזהובה. לאט לאט." }
+        ] },
+      { "id": "tour_above", "when": "High over the galaxy's disc", "act": "tour_spiral",
+        "cues": ["6,400 light-years above the disc, Captain. Look down — the entire Aurelion Spiral laid out below us. Plotting core dive."],
+        "wordings": [
+          { "id": "a", "moods": ["hushed"],
+            "en": "Look down, Captain. That's all of it. That's the whole galaxy.",
+            "he": "תסתכל למטה, קפטן. זה הכול. זו כל הגלקסיה." }
+        ] },
+      { "id": "tour_hole", "when": "Round the black hole", "act": "tour_hole",
+        "cues": ["Auto-nav locked on Sagittarius-Prime! Skimming 3.2 Schwarzschild radii — shields holding against the well, using her spin to boost our long jump!"],
+        "wordings": [
+          { "id": "a", "moods": ["tight", "loud"],
+            "en": "Sagittarius Prime! We're going round a black hole, Captain. Round, not in. I promise!",
+            "he": "סגיטריוס פריים! אנחנו עוברים מסביב לחור שחור, קפטן. מסביב, לא פנימה. אני מבטיחה!" }
+        ] },
+      { "id": "tour_far", "when": "Out between the galaxies", "act": "tour_spiral",
+        "cues": ["Intergalactic long jump complete — 2.5 million light-years out! That is Valyria, and Aurelion is already shrinking astern."],
+        "wordings": [
+          { "id": "a", "moods": ["easy", "hushed"],
+            "en": "Two and a half million light-years out. That little smudge behind us is home.",
+            "he": "שניים וחצי מיליון שנות אור. הכתם הקטן הזה מאחורינו הוא הבית." }
+        ] },
+      { "id": "tour_tangled", "when": "Two galaxies in one another", "act": "tour_merger",
+        "cues": ["13.5 million light-years from home. Two entire galaxies tangled together, flinging ribbons of newborn stars into the dark."],
+        "wordings": [
+          { "id": "a", "moods": ["easy", "hushed"],
+            "en": "Two galaxies, all tangled up, throwing stars at each other.",
+            "he": "שתי גלקסיות, סבוכות זו בזו, זורקות כוכבים אחת על השנייה.",
+            "say": { "he": "שתי גלקסיות, סְבוּכוֹת זו בזו, זורקות כוכבים אחת על השנייה." } }
+        ] },
+      { "id": "tour_quasar", "when": "The quasar", "act": "tour_quasar",
+        "cues": ["Centaurus-Prime — a quasar engine outshining a trillion suns. Shields filtered against the jets; watch those helices twist."],
+        "wordings": [
+          { "id": "a", "moods": ["tight", "easy"],
+            "en": "Centaurus Prime. Brighter than a trillion suns. Don't look straight at it!",
+            "he": "קנטאורוס פריים. בהיר יותר מטריליון שמשות. אל תסתכל עליו ישר!" }
+        ] },
+      { "id": "tour_web", "when": "Where every spark is a galaxy", "act": "tour_web",
+        "cues": ["Sixty million light-years out, Captain. Every spark around us is an entire galaxy flowing along dark-matter filaments. Ready to head home."],
+        "wordings": [
+          { "id": "a", "moods": ["hushed"],
+            "en": "Sixty million light-years. Every spark out there is a galaxy, Captain. Every single one.",
+            "he": "שישים מיליון שנות אור. כל ניצוץ שם בחוץ הוא גלקסיה, קפטן. כל אחד ואחד." }
+        ] },
+      { "id": "tour_back", "when": "The way home", "act": "ftl_in",
+        "cues": ["Return corridor open through the Perseus Rim — dropping out over Oceanus in just a moment, Captain."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"],
+            "en": "The way home is open. Oceanus in just a moment.",
+            "he": "הדרך הביתה פתוחה. עוד רגע אוקיאנוס." }
+        ] },
+      { "id": "tour_done", "when": "Home from the tour", "act": "orbit_up",
+        "cues": ["Welcome back to Solis System, Captain. Holding steady in high orbit overlooking Oceanus — hope you enjoyed the view."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "soft, content",
+            "en": "And that's home, Captain. Best view of the whole trip, if you ask me.",
+            "he": "וזה הבית, קפטן. אם תשאל אותי, הנוף הכי יפה בכל הסיור." }
+        ] }
+    ] }
+  ]
+}

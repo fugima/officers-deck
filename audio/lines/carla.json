@@ -1,0 +1,46 @@
+{
+  "who": "carla",
+  "name": { "en": "Carla, off duty", "he": "קרלה, לא במשמרת" },
+  "about": "Works in the stores and is off duty when he sees her, from New Orleans, thirty-one. Warm and musical; takes her breaks seriously.",
+  "manner": "warm, musical, teasing",
+  "like": "aquila",
+  "only": [
+    "morning.b", "hello.b", "evening.b", "morning_to", "hello_to", "evening_to", "friend_morning", "friend_hello",
+    "friend_evening", "cold", "bye.a", "bye.d", "greets_him.b", "greets_him.d", "greets_him.g", "after_you.b",
+    "after_you.d", "yields_one.b", "yields_one.d", "yields_one.f", "yields_many.b", "yields_many.d", "thanks.b", "thanks.d",
+    "same_way.a", "same_way.c", "full.a", "full.d", "off_duty.a", "on_my_way.a", "for_once", "terrace_blows",
+    "heard_pipes", "take_coat", "long_enough", "canteen_left", "always_soup", "still_meet", "every_time", "look_tired",
+    "the_light", "down_here", "breathe_less", "busy_day", "ask_tomorrow", "old_boots", "chess_guess", "asleep",
+    "book_face", "book_face_yes", "shark_do", "to_the_new", "then_it_hums", "painted_door", "what_colour", "nobody_dares",
+    "not_paint", "real_ones", "boat_two", "lunch_queue", "hard_over", "always_does", "light_keel", "a_fish",
+    "fish_blink", "they_answer", "jellyfish", "count_steps", "how_many", "start_again", "shark_in_it", "what_say",
+    "i_know", "at_meeting", "so_could_you", "no_name", "not_humming", "five_minutes", "it_was_five", "an_hour",
+    "had_to", "called_away", "forget_it", "was_short", "noticed", "coffee_q", "coffee_a", "say_again",
+    "so", "yes", "long_way", "it_is", "hm"
+  ],
+  "instead": {
+    "off_duty.a": {
+      "en": "Off duty, Captain. And staying that way.",
+      "he": "לא במשמרת, קפטן. וככה זה יישאר." },
+    "off_duty.b": {
+      "moods": ["easy"],
+      "how": "to the Captain, whom they like",
+      "en": "I'm off, Captain. If anybody asks, you never saw me.",
+      "he": "אני בחופש, קפטן. אם שואלים, לא ראית אותי." },
+    "on_my_way.a": {
+      "en": "I was just on my way, Captain. Slowly.",
+      "he": "בדיוק הייתי בדרך, קפטן. לאט לאט." },
+    "on_my_way.b": {
+      "moods": ["easy"],
+      "how": "to the Captain, whom they like",
+      "en": "On my way, Captain. I took the scenic route.",
+      "he": "בדרך, קפטן. לקחתי את הדרך היפה." },
+    "i_know.a": {
+      "he": "אני יודעת." },
+    "not_humming.a": {
+      "he": "אני לא מזמזמת." },
+    "to_the_new.a": {
+      "say": { "he": "את זה מְסַפְּרִים לכל החדשים." } }
+  },
+  "without": ["@name/Carla"]
+}

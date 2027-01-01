@@ -1,0 +1,43 @@
+{
+  "who": "rosa",
+  "name": { "en": "Rosa, galley", "he": "רוזה, המטבח" },
+  "about": "The cook, from Naples in Italy, twenty-five. Bossy with a ladle; nobody leaves her mess hungry, and nobody asks what is in the soup.",
+  "manner": "bossy, warm, quick",
+  "like": "aquila",
+  "only": [
+    "morning.b", "hello.b", "evening.b", "morning_to", "hello_to", "evening_to", "friend_morning", "friend_hello",
+    "friend_evening", "cold", "bye.a", "bye.d", "greets_him.b", "greets_him.d", "greets_him.g", "after_you.b",
+    "after_you.e", "yields_one.b", "yields_one.d", "yields_one.f", "yields_many.b", "yields_many.e", "thanks.b", "thanks.e",
+    "same_way.a", "same_way.b", "full.a", "full.d", "soup.a", "for_once", "terrace_blows", "heard_pipes",
+    "take_coat", "long_enough", "canteen_left", "always_soup", "still_meet", "every_time", "look_tired", "the_light",
+    "down_here", "breathe_less", "busy_day", "ask_tomorrow", "old_boots", "chess_guess", "asleep", "book_face",
+    "book_face_yes", "shark_do", "to_the_new", "then_it_hums", "painted_door", "what_colour", "nobody_dares", "not_paint",
+    "real_ones", "boat_two", "lunch_queue", "hard_over", "always_does", "light_keel", "a_fish", "fish_blink",
+    "they_answer", "jellyfish", "count_steps", "how_many", "start_again", "shark_in_it", "what_say", "i_know",
+    "at_meeting", "so_could_you", "no_name", "not_humming", "five_minutes", "it_was_five", "an_hour", "had_to",
+    "tray", "called_away", "always_called", "forget_it", "was_short", "noticed", "coffee_q", "coffee_a",
+    "say_again", "so", "yes", "long_way", "it_is", "hm"
+  ],
+  "instead": {
+    "after_you.e": {
+      "he": "תיכנס, קפטן, אני לא ממהרת." },
+    "soup.a": {
+      "en": "There's soup, Captain. There's always soup. Sit down.",
+      "he": "יש מרק, קפטן. תמיד יש מרק. תשב." },
+    "soup.b": {
+      "moods": ["easy"],
+      "how": "to the Captain, whom they like",
+      "en": "You look thin, Captain. There's soup.",
+      "he": "אתה רזה מדי, קפטן. יש מרק." },
+    "soup.c": {
+      "moods": ["easy"],
+      "how": "to the Captain, whom they like",
+      "en": "Soup today, Captain. And tomorrow. Don't ask about Friday.",
+      "he": "היום מרק, קפטן. וגם מחר. על שישי לא שואלים." },
+    "i_know.a": {
+      "he": "אני יודעת." },
+    "not_humming.a": {
+      "he": "אני לא מזמזמת." }
+  },
+  "without": ["@name/Rosa"]
+}

@@ -1,0 +1,46 @@
+{
+  "who": "ada",
+  "name": { "en": "Ada, watch", "he": "עדה, משמרת" },
+  "about": "On the watch, from Izmir in Turkey, fifty-eight and at sea for thirty years. Motherly and strict: she looks after everybody and lets nobody off.",
+  "manner": "motherly, strict, brisk",
+  "like": "aquila",
+  "only": [
+    "morning.b", "hello.b", "evening.b", "morning_to", "hello_to", "evening_to", "friend_morning", "friend_hello",
+    "friend_evening", "cold", "bye.b", "bye.c", "greets_him.a", "greets_him.d", "greets_him.f", "after_you.a",
+    "after_you.c", "yields_one.b", "yields_one.d", "yields_one.f", "yields_many.a", "yields_many.c", "thanks.a", "thanks.c",
+    "same_way.a", "same_way.c", "full.b", "full.c", "watch_quiet.a", "watch_blows.a", "for_once", "terrace_blows",
+    "heard_pipes", "take_coat", "long_enough", "canteen_left", "always_soup", "still_meet", "every_time", "look_tired",
+    "the_light", "down_here", "breathe_less", "busy_day", "ask_tomorrow", "old_boots", "chess_guess", "asleep",
+    "book_face", "book_face_yes", "shark_do", "to_the_new", "then_it_hums", "painted_door", "what_colour", "nobody_dares",
+    "not_paint", "real_ones", "boat_two", "lunch_queue", "hard_over", "always_does", "light_keel", "a_fish",
+    "fish_blink", "they_answer", "jellyfish", "count_steps", "how_many", "start_again", "shark_in_it", "what_say",
+    "i_know", "at_meeting", "so_could_you", "no_name", "not_humming", "five_minutes", "it_was_five", "an_hour",
+    "had_to", "red_lamp", "called_away", "forget_it", "was_short", "noticed", "coffee_q", "coffee_a",
+    "say_again", "so", "yes", "long_way", "it_is", "hm"
+  ],
+  "instead": {
+    "watch_quiet.a": {
+      "en": "All quiet, Captain. And you, have you eaten?",
+      "he": "הכול רגוע, קפטן. ואתה, אכלת משהו?" },
+    "watch_quiet.b": {
+      "moods": ["easy"],
+      "how": "to the Captain, whom they like",
+      "en": "Nothing on the radar, Captain. Just how I like it.",
+      "he": "שום דבר במכ\"ם, קפטן. בדיוק כמו שאני אוהבת." },
+    "watch_blows.a": {
+      "en": "It's blowing up, Captain. Take a coat, I mean it.",
+      "he": "הרוח מתחזקת, קפטן. קח מעיל, אני רצינית." },
+    "watch_blows.b": {
+      "moods": ["easy"],
+      "how": "to the Captain, whom they like",
+      "en": "There's some wind, Captain. I've seen worse, but not today.",
+      "he": "יש רוח, קפטן. ראיתי גרוע מזה, אבל לא היום." },
+    "i_know.a": {
+      "he": "אני יודעת." },
+    "not_humming.a": {
+      "he": "אני לא מזמזמת." },
+    "painted_door.a": {
+      "say": { "he": "מישהו מרח צבע על הדלת של חדר הַמַּשְׁאֵבוֹת. החשד נופל על" } }
+  },
+  "without": ["@name/Ada"]
+}

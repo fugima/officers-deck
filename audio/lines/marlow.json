@@ -1,0 +1,220 @@
+{
+  "who": "marlow",
+  "name": { "en": "Marlow", "he": "מארלו" },
+  "about": "Steward, from Devon, sixty-two. He feeds everybody, hears everything and beats everybody at chess. Fatherly, unhurried, and a little sly.",
+  "words": {
+  },
+  "groups": [
+    { "name": "In his galley and his stores", "lines": [
+      { "id": "coffee", "when": "The Captain comes into the galley", "act": "galley", "often": true,
+        "cues": ["Coffee's fresh, Captain. It's always fresh."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "already pouring",
+            "en": "Coffee's fresh, Captain. It's always fresh.",
+            "he": "הקפה טרי, קפטן. הוא תמיד טרי." },
+          { "id": "b", "moods": ["easy"], "how": "looking him over",
+            "en": "You've got the look of a man who's had two cups and needs a third.",
+            "he": "אני מכיר את הפרצוף הזה. שתי כוסות כבר היו, וצריך שלישית." },
+          { "id": "c", "moods": ["easy"], "how": "over his shoulder, warm",
+            "en": "There you are. I've put a biscuit by. Don't let Reyes see it.",
+            "he": "הנה אתה. שמרתי לך עוגייה. רק שרייס לא ישים לב." },
+          { "id": "d", "moods": ["loud"], "how": "saving the cups",
+            "en": "Cups! Mind the cups! Those are older than you are!",
+            "he": "הכוסות! זהירות על הכוסות! הן בנות מאה!" },
+          { "id": "e", "moods": ["spent"], "how": "setting the kettle on again",
+            "en": "Kettle's on. Nobody's ever been any worse for a cup of tea.",
+            "he": "הקומקום על האש. כוס תה עוד לא הזיקה לאף אחד.",
+            "say": { "he": "הקומקום על האש. כוס תֵּה עוד לא הזיקה לאף אחד." } }
+        ] },
+      { "id": "soup", "when": "At the stove", "act": "galley", "often": true,
+        "cues": ["Soup today. Real vegetables, two decks down."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "lifting the lid",
+            "en": "Soup today. Real vegetables, grown two decks down.",
+            "he": "היום יש מרק. ירקות אמיתיים, שגדלו שתי קומות למטה." },
+          { "id": "b", "moods": ["easy"], "how": "holding out the spoon",
+            "en": "Here, taste that. More salt? No. There's never more salt.",
+            "he": "הנה, תטעם. עוד מלח? לא. אצלי לא מוסיפים מלח.",
+            "say": { "he": "הנה, תטעם. עוד מֶלַח? לא. אצלי לא מוסיפים מֶלַח." } },
+          { "id": "c", "moods": ["easy"], "how": "a trade secret",
+            "en": "The trick with a stew is to leave it alone. Same as with people, mostly.",
+            "he": "הסוד בתבשיל הוא לעזוב אותו בשקט. כמו עם אנשים, בדרך כלל." },
+          { "id": "d", "moods": ["loud"], "how": "both arms round the pot",
+            "en": "Hold her steady up there! I've soup for eight on the go!",
+            "he": "תחזיקו אותה ישר שם למעלה! יש לי מרק לשמונה על האש!" },
+          { "id": "e", "moods": ["spent"], "how": "ladling it out",
+            "en": "Soup. Sit. We'll count the dents tomorrow.",
+            "he": "מרק. לשבת. את המכות נספור מחר." }
+        ] },
+      { "id": "tomatoes", "when": "Among the plants", "act": "garden_tomatoes", "often": true,
+        "cues": ["Tomatoes first, then the basil. There's an order to it."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "with the watering can",
+            "en": "Tomatoes first, then the basil. There's an order to it.",
+            "he": "קודם העגבניות, אחר כך הבזיליקום. יש לזה סדר." },
+          { "id": "b", "moods": ["easy"], "how": "to the plants",
+            "en": "Don't mind him, my lovelies. He's only the Captain.",
+            "he": "אל תשימו לב אליו, יפות שלי. זה רק הקפטן." },
+          { "id": "c", "moods": ["easy"], "how": "holding one up",
+            "en": "Look at that beauty. Grown in space, and she tastes of my gran's garden.",
+            "he": "תראה איזו יפהפייה. גדלה בחלל, ויש לה טעם של הגינה של סבתא." }
+        ] },
+      { "id": "flour", "when": "Counting in the hold", "act": "hold", "often": true,
+        "cues": ["Counting flour. We're good to Kronos and back."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "pencil in hand",
+            "en": "Counting flour. We're good to Kronos and back.",
+            "he": "אני סופר את הקמח. יש לנו מספיק לקרונוס ובחזרה.",
+            "say": { "he": "אני סופר את הקמח. יש לנו מספיק לקרונוס וּבַחֲזָרָה." } },
+          { "id": "b", "moods": ["easy"], "how": "suspicious",
+            "en": "Eleven sacks. There were twelve. I'm not saying anything. I'm only looking.",
+            "he": "אחד עשר שקים. היו שנים עשר. אני לא אומר כלום. אני רק מסתכל.",
+            "say": { "he": "אחד עשר שַׂקִּים. היו שנים עשר. אני לא אומר כלום. אני רק מסתכל." } },
+          { "id": "c", "moods": ["easy"], "how": "a philosopher",
+            "en": "An army marches on its stomach, Captain. A starship floats on hers.",
+            "he": "צבא צועד על הקיבה, קפטן. ספינת חלל מרחפת עליה." }
+        ] },
+      { "id": "sheets", "when": "In the crew's quarters", "act": "bunks", "often": true,
+        "cues": ["Clean sheets on Thursdays, planet or no planet."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "tucking in a corner",
+            "en": "Clean sheets on Thursdays, planet or no planet.",
+            "he": "סדינים נקיים ביום חמישי, עם כוכב לכת או בלי." },
+          { "id": "b", "moods": ["easy"], "how": "shaking his head, fondly",
+            "en": "You can tell a lot about a person from their pillow. I never would, mind.",
+            "he": "אפשר ללמוד הרבה על אדם מהכרית שלו. לא שאני אספר משהו." },
+          { "id": "c", "moods": ["easy"], "how": "low, somebody is asleep",
+            "en": "Quiet now. Tanaka's only just gone down.",
+            "he": "בשקט. טנאקה רק עכשיו נרדמה." }
+        ] },
+      { "id": "excuse", "when": "The Captain stands in his way", "act": "aisle", "often": true,
+        "cues": ["Excuse me, Captain."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "with a full tray",
+            "en": "Excuse me, Captain. Hot soup coming through.",
+            "he": "סליחה, קפטן. מרק חם עובר." },
+          { "id": "b", "moods": ["easy"], "how": "in no hurry",
+            "en": "After you. Or after me. One of us, anyhow.",
+            "he": "אחריך. או אחריי. אחד מאיתנו, בכל אופן." },
+          { "id": "c", "moods": ["loud"], "how": "for him this is running",
+            "en": "Coming through! Coming through!",
+            "he": "פנו דרך! פנו דרך!" }
+        ] }
+    ] },
+    { "name": "At the chess board", "lines": [
+      { "id": "challenge", "when": "Beside the chess table in the mess", "act": "chess", "often": true,
+        "cues": ["Nobody has beaten me at this table since Pyros."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "polishing a knight on his apron",
+            "en": "Nobody's beaten me at this table since Pyros.",
+            "he": "אף אחד לא ניצח אותי בשולחן הזה מאז פירוס." },
+          { "id": "b", "moods": ["easy"], "how": "an invitation",
+            "en": "Board's set, Captain. I'm only mentioning it.",
+            "he": "הלוח מסודר, קפטן. אני רק מזכיר." },
+          { "id": "c", "moods": ["easy"], "how": "sly",
+            "en": "Okoro says he let me win. They all say that.",
+            "he": "אוקורו אומר שהוא נתן לי לנצח. כולם אומרים את זה." }
+        ] },
+      { "id": "chess_sit", "when": "He sits down to a game", "act": "chess",
+        "cues": ["Nobody has beaten me at this table since Pyros. Your move, or mine?",
+          "Soup can simmer. Let's play."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "settling down in comfort",
+            "en": "Not beaten once since Pyros. Your move, or mine?",
+            "he": "לא הפסדתי אפילו פעם אחת מאז פירוס. אתה מתחיל, או אני?" },
+          { "id": "b", "moods": ["easy"], "how": "wiping his hands",
+            "en": "The soup can simmer. Let's play.",
+            "he": "המרק יכול להתבשל לבד. בוא נשחק." }
+        ] },
+      { "id": "chess_again", "when": "An old game goes on", "act": "chess",
+        "cues": ["I left the pieces just as they were, Captain."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "he has dusted round them",
+            "en": "I've left the pieces just as they were, Captain.",
+            "he": "השארתי את הכלים בדיוק כמו שהם היו, קפטן." }
+        ] },
+      { "id": "chess_take", "when": "He takes a piece", "act": "chess", "often": true,
+        "cues": ["I'll clear that away for you.",
+          "One less to polish."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "like a dirty plate",
+            "en": "I'll clear that away for you.",
+            "he": "אני כבר מפנה לך את זה." },
+          { "id": "b", "moods": ["easy"], "how": "cheerful",
+            "en": "One less to polish.",
+            "he": "אחד פחות לצחצח." },
+          { "id": "c", "moods": ["easy"], "how": "kindly",
+            "en": "You weren't using that, were you?",
+            "he": "לא היית צריך את זה, נכון?" }
+        ] },
+      { "id": "chess_loses", "when": "He loses a piece", "act": "chess", "often": true,
+        "cues": ["Hm. I was fond of that one.",
+          "You've been practising."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "a small sigh",
+            "en": "Hm. I was fond of that one.",
+            "he": "הממ. אותו דווקא חיבבתי." },
+          { "id": "b", "moods": ["easy"], "how": "looking at him over his glasses",
+            "en": "You've been practising.",
+            "he": "אתה התאמנת." },
+          { "id": "c", "moods": ["easy"], "how": "sly",
+            "en": "Go on, take it. I would.",
+            "he": "קדימה, קח. גם אני הייתי לוקח." }
+        ] },
+      { "id": "chess_check", "when": "He gives check", "act": "chess", "often": true,
+        "cues": ["Check. Mind your king, Captain."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "gently",
+            "en": "Check. Mind your king, Captain.",
+            "he": "שח. תשמור על המלך שלך, קפטן." },
+          { "id": "b", "moods": ["easy"], "how": "as if offering tea",
+            "en": "And that would be check.",
+            "he": "וזה יהיה שח." }
+        ] },
+      { "id": "chess_checked", "when": "He is in check", "act": "chess", "often": true,
+        "cues": ["I saw it. I saw it a second too late."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "annoyed with himself",
+            "en": "I saw it. I saw it a second too late.",
+            "he": "ראיתי את זה. ראיתי שנייה אחת מאוחר מדי." },
+          { "id": "b", "moods": ["easy"], "how": "scratching his beard",
+            "en": "Well now. That's not polite.",
+            "he": "נו באמת. זה לא מנומס." }
+        ] },
+      { "id": "chess_win", "when": "He wins", "act": "chess",
+        "cues": ["Checkmate. Coffee's on the house, though."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "getting up for the pot",
+            "en": "Checkmate. The coffee's on the house, though.",
+            "he": "שחמט. אבל הקפה על חשבון הבית." },
+          { "id": "b", "moods": ["easy"], "how": "patting his arm",
+            "en": "Checkmate. Never mind. You've got a ship to be good at.",
+            "he": "מט. לא נורא. אבל להטיס ספינה אתה יודע." }
+        ] },
+      { "id": "chess_lose", "when": "He loses", "act": "chess",
+        "cues": ["Well. So much for since Pyros. Well played, Captain."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "he cannot believe it, and is glad",
+            "en": "Well. So much for since Pyros. Well played, Captain.",
+            "he": "טוב. אז נגמר הסיפור עם פירוס. שיחקת יפה, קפטן." },
+          { "id": "b", "moods": ["easy"], "how": "holding out his hand",
+            "en": "Beaten in my own galley. Don't tell the others. No, go on, tell them.",
+            "he": "הפסדתי במטבח שלי. אל תגיד לאחרים. טוב, תגיד להם." }
+        ] },
+      { "id": "chess_draw", "when": "A draw", "act": "chess",
+        "cues": ["Honours even. I can live with that."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "content",
+            "en": "Honours even. I can live with that.",
+            "he": "יצאנו שווים. עם זה אני יכול לחיות." }
+        ] },
+      { "id": "chess_on", "when": "He does not want a draw yet", "act": "chess",
+        "cues": ["Not yet, Captain. Let's play on."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "unhurried",
+            "en": "Not just yet, Captain. The kettle hasn't even boiled.",
+            "he": "עוד לא, קפטן. הקומקום אפילו לא רתח." }
+        ] }
+    ] }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "who": "arjun",
+  "name": { "en": "Arjun, laboratory", "he": "ארג'ון, המעבדה" },
+  "about": "A marine biologist from Pune in India, sixty. Soft-spoken and absent-minded: he is always in the middle of another thought.",
+  "manner": "absent-minded, gentle, wondering",
+  "like": "aquila",
+  "man": true,
+  "only": [
+    "morning.a", "hello.a", "evening.a", "morning_to", "hello_to", "evening_to", "friend_morning", "friend_hello",
+    "friend_evening", "cold", "bye.a", "bye.b", "greets_him.c", "greets_him.e", "greets_him.h", "after_you.b",
+    "after_you.e", "yields_one.a", "yields_one.c", "yields_one.e", "yields_many.b", "yields_many.e", "thanks.b", "thanks.e",
+    "same_way.a", "same_way.b", "full.a", "full.b", "lab_glows.a", "for_once", "terrace_blows", "heard_pipes",
+    "take_coat", "long_enough", "canteen_left", "always_soup", "still_meet", "every_time", "look_tired", "the_light",
+    "down_here", "breathe_less", "busy_day", "ask_tomorrow", "old_boots", "chess_guess", "asleep", "book_face",
+    "book_face_yes", "shark_do", "to_the_new", "then_it_hums", "painted_door", "what_colour", "nobody_dares", "not_paint",
+    "real_ones", "boat_two", "lunch_queue", "hard_over", "always_does", "light_keel", "a_fish", "fish_blink",
+    "they_answer", "jellyfish", "count_steps", "how_many", "start_again", "shark_in_it", "what_say", "i_know",
+    "at_meeting", "so_could_you", "no_name", "not_humming", "five_minutes", "it_was_five", "an_hour", "had_to",
+    "three_samples", "called_away", "forget_it", "was_short", "noticed", "coffee_q", "coffee_a", "say_again",
+    "so", "yes", "long_way", "it_is", "hm"
+  ],
+  "instead": {
+    "lab_glows.a": {
+      "en": "Come by the laboratory, Captain. We have something that glows. I think it likes me.",
+      "he": "תקפוץ למעבדה, קפטן. יש לנו משהו שזוהר. נדמה לי שאני מוצא חן בעיניו." },
+    "lab_glows.b": {
+      "moods": ["easy"],
+      "how": "to the Captain, whom they like",
+      "en": "Captain, do you have a minute? Or a jar?",
+      "he": "קפטן, יש לך דקה? או צנצנת?",
+      "say": { "he": "קפטן, יש לך דקה? או צִנְצֶנֶת?" } },
+    "lab_glows.c": {
+      "moods": ["easy"],
+      "how": "to the Captain, whom they like",
+      "en": "It glows now, Captain. Yesterday it didn't.",
+      "he": "זה זוהר עכשיו, קפטן. אתמול עוד לא." },
+    "to_the_new.a": {
+      "say": { "he": "את זה מְסַפְּרִים לכל החדשים." } }
+  },
+  "without": ["@name/Arjun"]
+}

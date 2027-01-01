@@ -1,0 +1,42 @@
+{
+  "who": "luis",
+  "name": { "en": "Luis, watch", "he": "לואיס, משמרת" },
+  "about": "On the watch, from the Azores, twenty-eight, a fisherman's son. Watches more than he talks; the sea is home to him.",
+  "manner": "quiet, warm, observant",
+  "like": "aquila",
+  "man": true,
+  "only": [
+    "morning.b", "hello.b", "evening.b", "morning_to", "hello_to", "evening_to", "friend_morning", "friend_hello",
+    "friend_evening", "cold", "bye.a", "bye.d", "greets_him.c", "greets_him.f", "greets_him.h", "after_you.b",
+    "after_you.d", "yields_one.b", "yields_one.d", "yields_one.f", "yields_many.b", "yields_many.d", "thanks.b", "thanks.d",
+    "same_way.b", "same_way.c", "full.a", "full.d", "watch_quiet.a", "watch_blows.a", "quiet_sea", "for_once",
+    "heard_pipes", "take_coat", "long_watch", "long_enough", "always_soup", "still_meet", "stair_quicker", "every_time",
+    "the_light", "down_here", "warm_in_here", "breathe_less", "ask_tomorrow", "old_boots", "chess_who", "chess_guess",
+    "chess_again", "book_face", "shark_do", "core_hums", "to_the_new", "four_years", "then_it_hums", "what_colour",
+    "not_paint", "tomatoes", "real_ones", "counts_them", "lunch_queue", "hard_over", "galley_light", "always_does",
+    "was_me", "a_fish", "they_answer", "my_cake", "jellyfish", "now_worried", "how_many", "shark_in_it",
+    "front_door", "what_say", "hold_breath", "report", "i_know", "since_when", "so_could_you", "no_name",
+    "humming", "not_humming", "the_lift", "it_was_five", "had_to", "red_lamp", "called_away", "yesterday",
+    "forget_it", "all_right", "noticed", "coffee_a", "say_again", "so", "yes", "long_way",
+    "it_is", "hm"
+  ],
+  "instead": {
+    "watch_quiet.a": {
+      "en": "A good sea, Captain. At home we'd be out fishing.",
+      "he": "ים טוב, קפטן. אצלנו בבית כבר היינו יוצאים לדוג." },
+    "watch_quiet.b": {
+      "moods": ["easy"],
+      "how": "to the Captain, whom they like",
+      "en": "All quiet, Captain. I can even see the horizon.",
+      "he": "הכול רגוע, קפטן. אפילו רואים את האופק." },
+    "watch_blows.a": {
+      "en": "The sea's waking up, Captain. We're watching.",
+      "he": "הים מתעורר, קפטן. אנחנו עוקבים." },
+    "watch_blows.b": {
+      "moods": ["easy"],
+      "how": "to the Captain, whom they like",
+      "en": "A proper wind, Captain. It smells like home.",
+      "he": "רוח אמיתית, קפטן. יש לה ריח של בית." }
+  },
+  "without": ["@name/Luis"]
+}

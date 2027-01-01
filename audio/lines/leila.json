@@ -1,0 +1,46 @@
+{
+  "who": "leila",
+  "name": { "en": "Leila, deck crew", "he": "ליילה, סיפון הטיסה" },
+  "about": "Marshals the flight deck, from Beirut, sixty-two. She has waved in ships for forty years, and has a word for every one of them.",
+  "manner": "sarcastic, warm, smoky",
+  "like": "aquila",
+  "only": [
+    "morning.b", "hello.b", "evening.b", "morning_to", "hello_to", "evening_to", "friend_morning", "friend_hello",
+    "friend_evening", "cold", "bye.b", "bye.c", "greets_him.b", "greets_him.e", "greets_him.h", "after_you.c",
+    "after_you.e", "yields_one.b", "yields_one.d", "yields_one.f", "yields_many.c", "yields_many.e", "thanks.c", "thanks.e",
+    "same_way.a", "same_way.b", "full.b", "full.c", "deck_cruiser.a", "deck_clear.a", "for_once", "heard_pipes",
+    "still_raining", "take_coat", "long_enough", "always_soup", "three_lifts", "still_meet", "every_time", "the_light",
+    "is_it_tuesday", "down_here", "breathe_less", "ask_tomorrow", "new_boots", "old_boots", "chess_guess", "book_face",
+    "shark", "shark_do", "shark_back", "to_the_new", "then_it_hums", "what_colour", "paint_sleeve", "not_paint",
+    "not_ask", "real_ones", "lunch_queue", "cruiser_in", "hard_over", "my_coffee", "always_does", "a_fish",
+    "talks_pumps", "they_answer", "they_run", "jellyfish", "how_many", "film_friday", "shark_in_it", "always_shark",
+    "what_say", "i_know", "so_could_you", "my_cup", "no_name", "my_name", "not_humming", "it_was_five",
+    "last_coffee", "had_to", "quay_in_way", "called_away", "forget_it", "noticed", "coffee_a", "valve",
+    "say_again", "no", "so", "yes", "long_way", "it_is", "hm"
+  ],
+  "instead": {
+    "after_you.e": {
+      "he": "תיכנס, קפטן, אני לא ממהרת." },
+    "deck_cruiser.a": {
+      "en": "Your cruiser is on my deck, Captain. I'd park her straighter, but fine.",
+      "he": "קפטן, הסיירת כבר על הסיפון שלי. אני הייתי חונה ישר יותר, אבל ניחא." },
+    "deck_cruiser.b": {
+      "moods": ["easy"],
+      "how": "to the Captain, whom they like",
+      "en": "She stands well, Captain. Somebody taught you something.",
+      "he": "היא עומדת טוב, קפטן. מישהו לימד אותך משהו." },
+    "deck_clear.a": {
+      "en": "The deck is clear, Captain. Try not to wake everybody.",
+      "he": "הסיפון פנוי, קפטן. רק אל תעיר את כולם." },
+    "deck_clear.b": {
+      "moods": ["easy"],
+      "how": "to the Captain, whom they like",
+      "en": "Forty years I've waved ships in, Captain. I'll wave yours in too.",
+      "he": "ארבעים שנה אני מכוונת ספינות, קפטן. אכוון גם את שלך." },
+    "i_know.a": {
+      "he": "אני יודעת." },
+    "not_humming.a": {
+      "he": "אני לא מזמזמת." }
+  },
+  "without": ["@name/Leila"]
+}

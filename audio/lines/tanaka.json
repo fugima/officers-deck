@@ -1,0 +1,225 @@
+{
+  "who": "tanaka",
+  "name": { "en": "Lt. Tanaka", "he": "סגן טנאקה" },
+  "about": "Science officer, from Japan, twenty-nine. Curious before anything else: she thinks aloud, forgets to eat, and is polite even to a jellyfish.",
+  "words": {
+  },
+  "groups": [
+    { "name": "In her laboratory", "lines": [
+      { "id": "filters", "when": "The Captain comes into the laboratory", "act": "lab", "often": true,
+        "cues": ["Every world we pass leaves something in the filters. I read the filters."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "holding one up against the light",
+            "en": "Every world we pass leaves something in the filters. I read the filters.",
+            "he": "כל עולם שאנחנו עוברים משאיר משהו במסננים. אני קוראת את המסננים." },
+          { "id": "b", "moods": ["easy"], "how": "delighted",
+            "en": "Look, this grey one is Selene. And this yellow one? I have no idea! Isn't that wonderful?",
+            "he": "תראה, האפור הזה הוא מסלין. והצהוב הזה? אין לי מושג! נכון שזה נפלא?" },
+          { "id": "c", "moods": ["easy"], "how": "surprised that somebody is there",
+            "en": "Oh! Captain. Is it still today?",
+            "he": "אה! קפטן. עדיין היום?" },
+          { "id": "d", "moods": ["loud"], "how": "holding on to her glasses",
+            "en": "Please fly more smoothly! I have forty open dishes in here!",
+            "he": "תטיסו יותר בעדינות, בבקשה! יש לי כאן ארבעים צלוחיות פתוחות!" },
+          { "id": "e", "moods": ["spent"], "how": "among the pieces, already curious again",
+            "en": "Eleven dishes broken. But two of them have mixed, and look what they are doing.",
+            "he": "אחת עשרה צלוחיות נשברו. אבל שתיים התערבבו, ותראה מה הן עושות." }
+        ] },
+      { "id": "light", "when": "The Captain stands before her instrument", "act": "lab", "often": true,
+        "cues": ["Hold still a second, Captain, your light is in my spectrum."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "very polite, very busy",
+            "en": "Hold still for a second, Captain. Your light is in my spectrum.",
+            "he": "אל תזוז רגע, קפטן. אתה מכניס לי אור לספקטרום." },
+          { "id": "b", "moods": ["easy"], "how": "writing it down",
+            "en": "According to this you are made of blue, and a little neon. Thank you, that's all.",
+            "he": "לפי זה אתה עשוי מאור כחול, ועוד קצת ניאון. תודה, זה הכול." },
+          { "id": "c", "moods": ["easy"], "how": "stepping round him",
+            "en": "Could you glow a little less? Only for a minute.",
+            "he": "אתה יכול לזהור קצת פחות? רק לדקה." },
+          { "id": "d", "moods": ["tight"], "how": "eyes on the screen",
+            "en": "Captain, whatever just hit us was not from here. I would like a piece of it.",
+            "he": "קפטן, מה שפגע בנו עכשיו הוא לא מכאן. אני רוצה חתיכה ממנו." }
+        ] },
+      { "id": "specimen", "when": "At the glass with the specimen", "act": "lab_slate", "often": true,
+        "cues": ["The specimen glows when we go to FTL. I have three theories."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "three fingers up",
+            "en": "It glows when we go to faster than light. I have three theories.",
+            "he": "זה זוהר כשאנחנו עוברים את מהירות האור. יש לי שלוש תאוריות." },
+          { "id": "b", "moods": ["easy"], "how": "introducing him",
+            "en": "Captain, this is the specimen. Specimen, the Captain. I think it likes you.",
+            "he": "קפטן, זה הדגם. דגם, זה הקפטן. נדמה לי שהוא מרוצה." },
+          { "id": "c", "moods": ["easy"], "how": "lost in it",
+            "en": "Yesterday it had six arms. I counted. Today I don't want to count.",
+            "he": "אתמול היו לו שש זרועות. ספרתי. היום אני לא רוצה לספור.",
+            "say": { "he": "אתמול היו לו שש זרועות. סָפַרְתִּי. היום אני לא רוצה לספור." } },
+          { "id": "d", "moods": ["tight"], "how": "worried for it",
+            "en": "It has gone quite dark. It never does that when we are alone out here.",
+            "he": "זה החשיך לגמרי. זה אף פעם לא קורה כשאנחנו לבד כאן." }
+        ] },
+      { "id": "excuse", "when": "The Captain stands in her way", "act": "aisle", "often": true,
+        "cues": ["Excuse me, Captain."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "a small bow, a full tray",
+            "en": "Excuse me, Captain. This is alive.",
+            "he": "סליחה, קפטן. זה חי." },
+          { "id": "b", "moods": ["easy"], "how": "in a hurry, polite",
+            "en": "Sorry! Sorry. It changes every minute.",
+            "he": "סליחה! סליחה. זה משתנה כל דקה." },
+          { "id": "c", "moods": ["loud"], "how": "running with a glass in her hands",
+            "en": "Please, please, please, let me through!",
+            "he": "בבקשה, בבקשה, בבקשה, תנו לעבור!" }
+        ] }
+    ] },
+    { "name": "Elsewhere aboard", "lines": [
+      { "id": "sensors", "when": "At the bridge's side console", "act": "sensors", "often": true,
+        "cues": ["Long-range sensors are clean, Captain."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "a neat report",
+            "en": "Long-range sensors are clean, Captain.",
+            "he": "החיישנים לטווח ארוך נקיים, קפטן." },
+          { "id": "b", "moods": ["easy"], "how": "a little sorry about it",
+            "en": "Nothing on the long range. Not even something strange. I keep hoping.",
+            "he": "אין כלום בטווח הארוך. אפילו לא משהו מוזר. אני עדיין מקווה." },
+          { "id": "c", "moods": ["easy"], "how": "low, she has found something small",
+            "en": "There is an echo that shouldn't be there. It's probably dust. It is probably very interesting dust.",
+            "he": "יש כאן נקודה שלא אמורה להיות. זה כנראה אבק. כנראה אבק מעניין מאוד." },
+          { "id": "d", "moods": ["loud"], "how": "over the alarms",
+            "en": "I have more of them on the long range! Many more!",
+            "he": "יש לי עוד מהם בטווח הארוך! הרבה יותר!" },
+          { "id": "e", "moods": ["spent"], "how": "breathing out",
+            "en": "The scope is empty. Really empty. I checked it three times.",
+            "he": "המסך ריק. באמת ריק. בדקתי שלוש פעמים." }
+        ] },
+      { "id": "window", "when": "At the observation window", "act": "window", "often": true,
+        "cues": ["Best instrument on the ship: a window."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "happy",
+            "en": "The best instrument on the ship: a window.",
+            "he": "המכשיר הכי טוב בספינה: חלון." },
+          { "id": "b", "moods": ["easy"], "how": "pointing",
+            "en": "That one there is already dead. It only hasn't told us yet.",
+            "he": "הכוכב ההוא כבר מת. הוא רק עוד לא סיפר לנו." },
+          { "id": "c", "moods": ["easy", "hushed"], "how": "almost a whisper",
+            "en": "Sometimes I turn the instruments off and only look. Don't put that in the log.",
+            "he": "לפעמים אני מכבה את המכשירים ורק מסתכלת. אל תרשום את זה ביומן." }
+        ] },
+      { "id": "board", "when": "At the status board in the hall", "act": "board", "often": true,
+        "cues": ["The status board runs two seconds behind the bridge. I'm on it."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "it bothers her",
+            "en": "This board runs two seconds behind the bridge. I'm on it.",
+            "he": "הלוח הזה שתי שניות אחרי הגשר. אני מטפלת בזה." },
+          { "id": "b", "moods": ["easy"], "how": "proud",
+            "en": "One second now. By dinner it will know things before they happen.",
+            "he": "עכשיו רק שנייה אחת. עד ארוחת הערב הוא ידע דברים לפני שהם קורים." },
+          { "id": "c", "moods": ["tight"], "how": "reading it off",
+            "en": "The board says we are fine. The board is two seconds behind.",
+            "he": "הלוח אומר שאנחנו בסדר. הלוח נמצא שתי שניות מאחור." }
+        ] }
+    ] },
+    { "name": "At the chess board", "lines": [
+      { "id": "chess_sit", "when": "She sits down to a game", "act": "chess",
+        "cues": ["I have a theory about this opening. I need a second player to test it."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "already moving pieces in her head",
+            "en": "I have a theory about this opening. I need a second player to test it.",
+            "he": "יש לי תאוריה על הפתיחה הזאת. אני צריכה עוד שחקן כדי לבדוק אותה." },
+          { "id": "b", "moods": ["easy"], "how": "with a small bow",
+            "en": "Please be unpredictable, Captain. It helps the data.",
+            "he": "קפטן, תהיה בלתי צפוי בבקשה. זה עוזר לנתונים.",
+            "say": { "he": "קפטן, תהיה בלתי צפוי בבקשה. זה עוזר לַנֵּתוּנִים." } }
+        ] },
+      { "id": "chess_again", "when": "An old game goes on", "act": "chess",
+        "cues": ["I've thought about this position since. Eleven times."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "quite serious",
+            "en": "I have thought about this position since. Eleven times.",
+            "he": "חשבתי על העמדה הזאת מאז. אחת עשרה פעמים." }
+        ] },
+      { "id": "chess_take", "when": "She takes a piece", "act": "chess", "often": true,
+        "cues": ["As predicted.",
+          "One variable fewer."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "noting it",
+            "en": "As predicted.",
+            "he": "כצפוי." },
+          { "id": "b", "moods": ["easy"], "how": "tidy",
+            "en": "One variable fewer.",
+            "he": "משתנה אחד פחות." },
+          { "id": "c", "moods": ["easy"], "how": "to the piece",
+            "en": "Thank you for your contribution.",
+            "he": "תודה על התרומה שלך." }
+        ] },
+      { "id": "chess_loses", "when": "She loses a piece", "act": "chess", "often": true,
+        "cues": ["That was within the error bars.",
+          "Unexpected. Lovely."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "not quite convinced",
+            "en": "That was within the margin of error.",
+            "he": "זה היה בתוך טווח הטעות." },
+          { "id": "b", "moods": ["easy"], "how": "she really means it",
+            "en": "Unexpected. Lovely!",
+            "he": "לא צפוי. מקסים!" },
+          { "id": "c", "moods": ["easy"], "how": "leaning in",
+            "en": "Oh! Do that again. No, please don't.",
+            "he": "או! תעשה את זה שוב. לא, בעצם אל." }
+        ] },
+      { "id": "chess_check", "when": "She gives check", "act": "chess", "often": true,
+        "cues": ["Check. The result repeats."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "pleased with the method",
+            "en": "Check. The result repeats.",
+            "he": "שח. התוצאה חוזרת על עצמה." },
+          { "id": "b", "moods": ["easy"], "how": "apologising",
+            "en": "Check. I'm sorry. I'm not sorry.",
+            "he": "שח. אני מצטערת. אני לא מצטערת." }
+        ] },
+      { "id": "chess_checked", "when": "She is in check", "act": "chess", "often": true,
+        "cues": ["New data."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "bending closer",
+            "en": "New data.",
+            "he": "נתונים חדשים." },
+          { "id": "b", "moods": ["easy"], "how": "fascinated",
+            "en": "Wait. Wait. That shouldn't be possible.",
+            "he": "רגע. רגע. זה לא אמור להיות אפשרי." }
+        ] },
+      { "id": "chess_win", "when": "She wins", "act": "chess",
+        "cues": ["Checkmate. I'd call that significant."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "trying to be modest",
+            "en": "Checkmate. I'd call that significant.",
+            "he": "מט. הייתי קוראת לזה מובהק." },
+          { "id": "b", "moods": ["easy"], "how": "she cannot help it",
+            "en": "Checkmate! It worked! It worked, it worked!",
+            "he": "מט! זה עבד! זה עבד, זה עבד!" }
+        ] },
+      { "id": "chess_lose", "when": "She loses", "act": "chess",
+        "cues": ["Hypothesis rejected. May I write this one down?"],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "looking for her notebook",
+            "en": "Hypothesis rejected. May I write this one down?",
+            "he": "ההשערה נדחתה. מותר לי לרשום את זה?" },
+          { "id": "b", "moods": ["easy"], "how": "full of admiration",
+            "en": "That was beautiful. I didn't see it at all. How did you think of it?",
+            "he": "זה היה יפה. לא ראיתי את זה בכלל. איך חשבת על זה?" }
+        ] },
+      { "id": "chess_draw", "when": "A draw", "act": "chess",
+        "cues": ["Inconclusive. We must repeat it."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "hopeful",
+            "en": "Inconclusive. We must repeat it.",
+            "he": "לא חד משמעי. חייבים לחזור על הניסוי." }
+        ] },
+      { "id": "chess_on", "when": "She does not want a draw yet", "act": "chess",
+        "cues": ["Not yet, Captain. Let's play on."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "asking nicely",
+            "en": "Not yet, please. It's just getting interesting.",
+            "he": "עוד לא, בבקשה. בדיוק נהיה מעניין." }
+        ] }
+    ] }
+  ]
+}

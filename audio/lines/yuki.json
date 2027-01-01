@@ -1,0 +1,55 @@
+{
+  "who": "yuki",
+  "name": { "en": "Yuki, docks", "he": "יוקי, הרציפים" },
+  "about": "At the docks, from Yokohama in Japan, thirty-five. Walks faster than anybody and says less than most; nothing surprises her.",
+  "manner": "cool, brief, unimpressed",
+  "like": "aquila",
+  "only": [
+    "morning.a", "hello.a", "evening.a", "morning_to", "hello_to", "evening_to", "friend_morning", "friend_hello",
+    "friend_evening", "cold", "bye.c", "bye.d", "greets_him.b", "greets_him.e", "greets_him.g", "after_you.a",
+    "after_you.d", "yields_one.a", "yields_one.c", "yields_one.e", "yields_many.a", "yields_many.d", "thanks.a", "thanks.d",
+    "same_way.a", "same_way.b", "full.c", "full.d", "dock_boat.a", "dock_free.a", "quiet_sea", "for_once",
+    "heard_pipes", "take_coat", "long_watch", "long_enough", "always_soup", "still_meet", "stair_quicker", "every_time",
+    "the_light", "down_here", "warm_in_here", "breathe_less", "ask_tomorrow", "old_boots", "chess_who", "chess_guess",
+    "chess_again", "book_face", "shark_do", "core_hums", "to_the_new", "four_years", "then_it_hums", "what_colour",
+    "not_paint", "tomatoes", "real_ones", "counts_them", "lunch_queue", "hard_over", "galley_light", "always_does",
+    "was_me", "a_fish", "they_answer", "my_cake", "jellyfish", "now_worried", "how_many", "shark_in_it",
+    "front_door", "what_say", "hold_breath", "report", "i_know", "since_when", "so_could_you", "no_name",
+    "humming", "not_humming", "the_lift", "it_was_five", "had_to", "crates", "calm_sea", "called_away",
+    "yesterday", "forget_it", "all_right", "noticed", "coffee_a", "say_again", "so", "yes",
+    "long_way", "it_is", "hm"
+  ],
+  "instead": {
+    "dock_boat.a": {
+      "en": "Your boat's good, Captain. I checked the lines.",
+      "he": "הספינה שלך בסדר, קפטן. בדקתי את החבלים." },
+    "dock_boat.b": {
+      "moods": ["easy"],
+      "how": "to the Captain, whom they like",
+      "en": "She's in dock two, Captain. Dry, mostly.",
+      "he": "היא ברציף שתיים, קפטן. ולא רטובה. כמעט." },
+    "dock_free.a": {
+      "en": "Dock two's open, Captain. Come in slowly.",
+      "he": "רציף שתיים פתוח, קפטן. תיכנס לאט." },
+    "dock_free.b": {
+      "moods": ["easy"],
+      "how": "to the Captain, whom they like",
+      "en": "Your berth is ready, Captain. It always is.",
+      "he": "המקום שלך מוכן, קפטן. הוא תמיד מוכן." },
+    "was_me.a": {
+      "he": "זאת הייתי אני." },
+    "now_worried.a": {
+      "he": "עכשיו אני מודאגת." },
+    "i_know.a": {
+      "he": "אני יודעת." },
+    "not_humming.a": {
+      "he": "אני לא מזמזמת." },
+    "to_the_new.a": {
+      "say": { "he": "את זה מְסַפְּרִים לכל החדשים." } },
+    "counts_them.a": {
+      "say": { "he": "ויקטור סוֹפֵר אותן. כל בוקר." } },
+    "since_when.a": {
+      "say": { "he": "מחכים לו מִשִּׁלְשׁוֹם." } }
+  },
+  "without": ["@name/Yuki"]
+}

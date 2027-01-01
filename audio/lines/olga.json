@@ -1,0 +1,43 @@
+{
+  "who": "olga",
+  "name": { "en": "Olga, engines", "he": "אולגה, המכונות" },
+  "about": "At the pumps, from Odesa in Ukraine, twenty-seven. Tough and quick; swears by her wrench, and says what everybody else only thinks.",
+  "manner": "tough, blunt, quick",
+  "like": "aquila",
+  "only": [
+    "morning.a", "hello.a", "evening.a", "morning_to", "hello_to", "evening_to", "friend_morning", "friend_hello",
+    "friend_evening", "cold", "bye.a", "bye.b", "greets_him.a", "greets_him.d", "greets_him.g", "after_you.a",
+    "after_you.c", "yields_one.a", "yields_one.c", "yields_one.e", "yields_many.a", "yields_many.c", "thanks.a", "thanks.c",
+    "same_way.a", "same_way.b", "full.a", "full.b", "pumps.a", "for_once", "heard_pipes", "still_raining",
+    "take_coat", "long_enough", "always_soup", "three_lifts", "still_meet", "every_time", "the_light", "is_it_tuesday",
+    "down_here", "breathe_less", "ask_tomorrow", "new_boots", "old_boots", "chess_guess", "book_face", "shark",
+    "shark_do", "shark_back", "to_the_new", "then_it_hums", "what_colour", "paint_sleeve", "not_paint", "not_ask",
+    "real_ones", "lunch_queue", "cruiser_in", "hard_over", "my_coffee", "always_does", "a_fish", "talks_pumps",
+    "they_answer", "they_run", "jellyfish", "how_many", "film_friday", "shark_in_it", "always_shark", "what_say",
+    "i_know", "so_could_you", "my_cup", "no_name", "my_name", "not_humming", "it_was_five", "last_coffee",
+    "had_to", "quay_in_way", "at_four", "called_away", "forget_it", "noticed", "coffee_a", "valve",
+    "say_again", "no", "so", "yes", "long_way", "it_is", "hm"
+  ],
+  "instead": {
+    "pumps.a": {
+      "en": "The pumps are good, Captain. If they stop, I kick them.",
+      "he": "המשאבות בסדר, קפטן. אם הן עוצרות, אני בועטת בהן." },
+    "pumps.b": {
+      "moods": ["easy"],
+      "how": "to the Captain, whom they like",
+      "en": "No leaks, Captain. None that I'll admit.",
+      "he": "אין דליפות, קפטן. לפחות לא כאלה שאני מודה בהן." },
+    "pumps.c": {
+      "moods": ["easy"],
+      "how": "to the Captain, whom they like",
+      "en": "Everything works, Captain. Don't touch anything.",
+      "he": "הכול עובד, קפטן. רק לא לגעת בכלום." },
+    "i_know.a": {
+      "he": "אני יודעת." },
+    "not_humming.a": {
+      "he": "אני לא מזמזמת." },
+    "to_the_new.a": {
+      "say": { "he": "את זה מְסַפְּרִים לכל החדשים." } }
+  },
+  "without": ["@name/Olga"]
+}

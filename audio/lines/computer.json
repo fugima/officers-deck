@@ -1,0 +1,223 @@
+{
+  "who": "computer",
+  "name": { "en": "Ship's computer", "he": "מחשב הספינה" },
+  "about": "The voice of the boat and the cruiser when something is coming: cool, clear, exact, urgent and never afraid. In quiet times one hears that it is fond of its people.",
+  "words": {
+  },
+  "groups": [
+    { "name": "The battle simulation", "lines": [
+      { "id": "sim_on", "when": "Battle simulation is switched on", "act": "alert",
+        "cues": ["Battle simulation on — raids will come in over the horizon. Guns are on auto.{}"],
+        "wordings": [
+          { "id": "a", "moods": ["tight"], "how": "clear, to the whole ship",
+            "en": "Battle simulation on. Raids will come in over the horizon. All guns on automatic.",
+            "he": "סימולציית הקרב פועלת. פשיטות יבואו מעבר לאופק. כל התותחים על אוטומט." },
+          { "id": "b", "moods": ["tight"], "how": "cool",
+            "en": "Battle simulation running. Good luck, everybody.",
+            "he": "סימולציית הקרב רצה. בהצלחה לכולם." }
+        ] },
+      { "id": "sim_off", "when": "Battle simulation is switched off", "act": "after_fight",
+        "cues": ["Battle simulation off — guns stood down."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "letting go",
+            "en": "Battle simulation off. All guns, stand down.",
+            "he": "סימולציית הקרב כבויה. כל התותחים, לנוח." }
+        ] }
+    ] },
+    { "name": "They are coming", "lines": [
+      { "id": "radar_boat", "when": "Fighters are on their way to the boat", "act": "raid", "info": true, "reads": {"en":"Radar contact: {n} fighters, bearing {brg}°, {km} km, low and fast. Battle stations!","he":"מגע ברדאר: {n} מטוסי קרב, כיוון {brg}°, {km} ק\"מ, נמוך ומהר. עמדות קרב!"}, "often": true,
+        "cues": ["Radar contact — {n} fighter{} bearing {brg}°, {km} km, low and fast. Battle stations!"],
+        "wordings": [
+          { "id": "a", "moods": ["tight"], "how": "fast and exact",
+            "en": "Radar contact! Fighters inbound, low and fast. Battle stations!",
+            "he": "מגע ברדאר! מטוסי קרב בדרך, נמוך ומהר. כולם לעמדות!" },
+          { "id": "b", "moods": ["tight"], "how": "urgent",
+            "en": "Contact! Fighters over the horizon. All hands to battle stations!",
+            "he": "מגע! מטוסי קרב מעבר לאופק. כולם לעמדות קרב!" }
+        ] },
+      { "id": "scope_cruiser", "when": "Fighters are on their way to the cruiser", "act": "raid", "info": true, "reads": {"en":"Bandits on the cruiser's scope: {n} fighters, bearing {brg}°, {km} km, low and fast. Battle stations!","he":"עוינים על מסך הסיירת: {n} מטוסי קרב, כיוון {brg}°, {km} ק\"מ, נמוך ומהר. עמדות קרב!"}, "often": true,
+        "cues": ["Bandits on the cruiser's scope — {n} fighter{} bearing {brg}°, {km} km, low and fast. Battle stations!"],
+        "wordings": [
+          { "id": "a", "moods": ["tight"], "how": "fast and exact",
+            "en": "Bandits on the scope, low and fast. Battle stations!",
+            "he": "עוינים על המסך, נמוך ומהר. כולם לעמדות!" },
+          { "id": "b", "moods": ["tight"], "how": "urgent",
+            "en": "Hostile fighters, closing on the cruiser. Battle stations!",
+            "he": "מטוסי אויב מתקרבים לסיירת. כולם לעמדות!" }
+        ] },
+      { "id": "hunt", "when": "Somebody is looking for the cruiser", "act": "alert",
+        "cues": ["Long-range warning: a hunting party is out looking for the cruiser."],
+        "wordings": [
+          { "id": "a", "moods": ["tight"], "how": "low",
+            "en": "Long-range warning. A hunting party is out, and it is looking for us.",
+            "he": "אזהרה מרחוק. כוח ציד יצא לדרך, והוא מחפש אותנו.",
+            "say": { "he": "אזהרה מרחוק. כוח צַיִד יצא לדרך, והוא מחפש אותנו." } }
+        ] },
+      { "id": "missile_boat", "when": "A missile is on its way to the boat", "act": "under_fire", "often": true,
+        "cues": ["Missile launch — inbound on the boat! Point defence, engage!"],
+        "wordings": [
+          { "id": "a", "moods": ["loud"], "how": "an alarm with words",
+            "en": "Missile launch! Inbound on the boat! Point defence, engage!",
+            "he": "שיגור טיל! לעבר הספינה! הגנה קרובה, אש!" },
+          { "id": "b", "moods": ["loud"], "how": "fast",
+            "en": "Missile! Missile! Coming straight at the boat!",
+            "he": "טיל! טיל! ישר לעבר הספינה!" }
+        ] },
+      { "id": "missile_cruiser", "when": "A missile is on its way to the cruiser", "act": "under_fire", "often": true,
+        "cues": ["Missile launch — inbound on the cruiser!"],
+        "wordings": [
+          { "id": "a", "moods": ["loud"], "how": "an alarm with words",
+            "en": "Missile launch! Inbound on the cruiser!",
+            "he": "שיגור טיל! לעבר הסיירת!" },
+          { "id": "b", "moods": ["loud"], "how": "fast",
+            "en": "Missile inbound! Hard turn, now!",
+            "he": "טיל בדרך! פנייה חדה, עכשיו!" }
+        ] },
+      { "id": "dark_side", "when": "The dark side of the moon is awake", "act": "alert",
+        "cues": ["Dark Side alert critical — heavy shielded gunships & patrol dreadnoughts converging!"],
+        "wordings": [
+          { "id": "a", "moods": ["loud"], "how": "urgent",
+            "en": "Dark side alert, critical! Gunships and dreadnoughts are closing in!",
+            "he": "כוננות קריטית בצד החשוך! ספינות תקיפה ומשחתות כבדות מתקרבות!" }
+        ] },
+      { "id": "blitz", "when": "Enemy fighters are still on their runways", "act": "moon_night", "info": true,
+        "cues": ["Blitz opportunity at {} Enemy interceptors scrambling on the runways — strike before launch!"],
+        "wordings": [
+          { "id": "a", "moods": ["tight"], "how": "fast, an opportunity",
+            "en": "Enemy interceptors on the runways! Strike before they launch!",
+            "he": "מיירטים של האויב על המסלולים! לתקוף לפני שהם ממריאים!" }
+        ] }
+    ] },
+    { "name": "In the fight", "lines": [
+      { "id": "splash", "when": "A fighter is shot down", "act": "under_fire", "info": true, "often": true, "rarely": true,
+        "cues": ["Splash one! {who} got it — {n} left in that group."],
+        "wordings": [
+          { "id": "a", "moods": ["tight"], "how": "crisp, a little satisfaction",
+            "en": "Splash one!",
+            "he": "אחד הושמד!" },
+          { "id": "b", "moods": ["tight"], "how": "quick",
+            "en": "One down. More to come.",
+            "he": "אחד הושמד. יש עוד." },
+          { "id": "c", "moods": ["tight"], "how": "exact",
+            "en": "Target destroyed. Next target.",
+            "he": "המטרה הושמדה. המטרה הבאה." }
+        ] },
+      { "id": "splash_last", "when": "The last of a group is shot down", "act": "after_fight", "info": true, "often": true,
+        "cues": ["Splash one! {who} got it — that group's finished."],
+        "wordings": [
+          { "id": "a", "moods": ["tight"], "how": "satisfied",
+            "en": "Splash one! That was the last of them.",
+            "he": "אחד הושמד! זה היה האחרון שלהם." },
+          { "id": "b", "moods": ["tight"], "how": "exact",
+            "en": "Last target down. The group is finished.",
+            "he": "המטרה האחרונה הושמדה. הקבוצה חוסלה." }
+        ] },
+      { "id": "enemy_big", "when": "A big enemy ship is destroyed", "act": "under_fire", "info": true,
+        "cues": ["Enemy {} destroyed!"],
+        "wordings": [
+          { "id": "a", "moods": ["tight"], "how": "satisfied",
+            "en": "Heavy target destroyed!",
+            "he": "מטרה כבדה הושמדה!" }
+        ] },
+      { "id": "ally_lost", "when": "An allied ship is lost", "act": "shield_down", "info": true,
+        "cues": ["We have lost an allied {}."],
+        "wordings": [
+          { "id": "a", "moods": ["tight"], "how": "sober",
+            "en": "We have lost an ally.",
+            "he": "איבדנו בעל ברית." }
+        ] },
+      { "id": "hull", "when": "The hull is badly hit", "act": "shield_down", "info": true, "often": true,
+        "cues": ["{who} hull at {n}% — damage control on it!"],
+        "wordings": [
+          { "id": "a", "moods": ["loud"], "how": "urgent",
+            "en": "Hull damage! Damage control, move!",
+            "he": "נזק לגוף! צוות תיקונים, קדימה!" },
+          { "id": "b", "moods": ["loud"], "how": "exact even now",
+            "en": "The hull is hit! All damage control teams!",
+            "he": "הגוף נפגע! כל צוותי התיקונים!" }
+        ] },
+      { "id": "overwhelmed", "when": "The cruiser runs for repairs", "act": "retreat",
+        "cues": ["Cruiser overwhelmed! Co-Pilot engaging emergency Auto-Retreat to Lumina Citadel for Ally repairs!"],
+        "wordings": [
+          { "id": "a", "moods": ["loud"], "how": "urgent",
+            "en": "Cruiser overwhelmed! Emergency retreat to Lumina Citadel!",
+            "he": "הסיירת קורסת! נסיגת חירום למצודת לומינה!" }
+        ] },
+      { "id": "suit", "when": "The suit's shield overloads", "act": "alert",
+        "cues": ["Spacesuit shield overload! Emergency pulse discharged."],
+        "wordings": [
+          { "id": "a", "moods": ["loud"], "how": "sharp",
+            "en": "Suit shield overload! Emergency pulse!",
+            "he": "עומס על מגן החליפה! פולס חירום!" }
+        ] },
+      { "id": "depot", "when": "An ammunition depot blows up", "act": "moon_night", "info": true,
+        "cues": ["Ammo depot detonated at {}! Secondary chain blasts tearing through nearby assets!"],
+        "wordings": [
+          { "id": "a", "moods": ["tight"], "how": "over the blasts",
+            "en": "Ammunition depot destroyed! It's taking everything around it along!",
+            "he": "מחסן התחמושת הושמד! הוא לוקח איתו את כל מה שמסביב!" }
+        ] },
+      { "id": "runway", "when": "A fighter is destroyed on the runway", "act": "moon_night", "often": true,
+        "cues": ["Runway interceptor destroyed on the tarmac before launch!"],
+        "wordings": [
+          { "id": "a", "moods": ["tight"], "how": "crisp",
+            "en": "Interceptor destroyed on the runway!",
+            "he": "מיירט הושמד על המסלול!" }
+        ] }
+    ] },
+    { "name": "It is over", "lines": [
+      { "id": "raid_over", "when": "The raid is over", "act": "after_fight", "info": true, "often": true,
+        "cues": ["Raid {id} over — {n} of {size} shot down{}; {}."],
+        "wordings": [
+          { "id": "a", "moods": ["spent"], "how": "one thing after another, quieter",
+            "en": "Raid over. Stand down from battle stations.",
+            "he": "הפשיטה נגמרה. אפשר לרדת מעמדות הקרב." },
+          { "id": "b", "moods": ["spent"], "how": "cool, relieved",
+            "en": "The sky is clear. Everybody still here.",
+            "he": "השמיים נקיים. כולם עדיין כאן." }
+        ] },
+      { "id": "lost_boat", "when": "They have lost the boat", "act": "after_fight",
+        "cues": ["They have lost the boat under the station's roof — they are breaking off."],
+        "wordings": [
+          { "id": "a", "moods": ["spent"], "how": "low, pleased",
+            "en": "They have lost us under the station's roof. They are breaking off.",
+            "he": "הם איבדו אותנו מתחת לגג של התחנה. הם נסוגים.",
+            "say": { "he": "הם איבדו אותנו מתחת לגג של התחנה. הם נְסוֹגִים." } }
+        ] },
+      { "id": "cannot_keep_up", "when": "They cannot keep up with the cruiser", "act": "after_fight",
+        "cues": ["They cannot keep up with her — they are turning back."],
+        "wordings": [
+          { "id": "a", "moods": ["spent"], "how": "a hint of pride",
+            "en": "They cannot keep up with her. They are turning back.",
+            "he": "הם לא עומדים בקצב שלה. הם חוזרים על עקבותיהם." }
+        ] },
+      { "id": "repaired", "when": "Hull and shields are whole again", "act": "shield_back",
+        "cues": ["Hull & shields 100% restored by Ally Lumina Citadel repair crews!"],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "warm",
+            "en": "Hull and shields fully restored. Our thanks to Lumina Citadel.",
+            "he": "הגוף והמגנים שוקמו במלואם. תודתנו למצודת לומינה." }
+        ] },
+      { "id": "gantries", "when": "The repair gantries take hold", "act": "moon_stand", "info": true,
+        "cues": ["{} gantries locked on — Ally assisted repairs & ordnance resupply active."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "calm",
+            "en": "Gantries locked on. Repairs and resupply are under way.",
+            "he": "המנופים ננעלו. התיקונים והאספקה בעיצומם." }
+        ] }
+    ] },
+    { "name": "At the chess board", "lines": [
+      { "id": "chess_on", "when": "It does not want a draw", "act": "holotable",
+        "cues": ["The computer would rather play on."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "polite, a hint of appetite",
+            "en": "I would rather play on.",
+            "he": "עדיף לי להמשיך לשחק." },
+          { "id": "b", "moods": ["easy"], "how": "dry",
+            "en": "A draw? The board disagrees.",
+            "he": "תיקו? הלוח חולק עליך.",
+            "say": { "he": "תֵּיְקוּ? הלוח חולק עליך." } }
+        ] }
+    ] }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "who": "freya",
+  "name": { "en": "Freya, laboratory", "he": "פרייה, המעבדה" },
+  "about": "In the laboratory, from Orkney in Scotland, sixty-five. Knows every creature in the tanks by name, and has a tale for each.",
+  "manner": "storytelling, warm, a twinkle",
+  "like": "aquila",
+  "only": [
+    "morning.b", "hello.b", "evening.b", "morning_to", "hello_to", "evening_to", "friend_morning", "friend_hello",
+    "friend_evening", "cold", "bye.b", "bye.c", "greets_him.b", "greets_him.e", "greets_him.h", "after_you.b",
+    "after_you.e", "yields_one.b", "yields_one.d", "yields_one.f", "yields_many.b", "yields_many.e", "thanks.b", "thanks.e",
+    "same_way.a", "same_way.c", "full.b", "full.c", "lab_glows.a", "for_once", "heard_pipes", "still_raining",
+    "take_coat", "long_enough", "always_soup", "three_lifts", "still_meet", "every_time", "the_light", "is_it_tuesday",
+    "down_here", "breathe_less", "ask_tomorrow", "new_boots", "old_boots", "chess_guess", "book_face", "shark",
+    "shark_do", "shark_back", "to_the_new", "then_it_hums", "what_colour", "paint_sleeve", "not_paint", "not_ask",
+    "real_ones", "lunch_queue", "cruiser_in", "hard_over", "my_coffee", "always_does", "a_fish", "talks_pumps",
+    "they_answer", "they_run", "jellyfish", "how_many", "film_friday", "shark_in_it", "always_shark", "what_say",
+    "i_know", "so_could_you", "my_cup", "no_name", "my_name", "not_humming", "it_was_five", "last_coffee",
+    "had_to", "three_samples", "called_away", "forget_it", "noticed", "coffee_a", "valve", "say_again",
+    "no", "so", "yes", "long_way", "it_is", "hm"
+  ],
+  "instead": {
+    "after_you.e": {
+      "he": "תיכנס, קפטן, אני לא ממהרת." },
+    "lab_glows.a": {
+      "en": "You must come by the laboratory, Captain. There's a wee thing in there that glows.",
+      "he": "אתה חייב לקפוץ למעבדה, קפטן. יש שם יצור קטנטן שזוהר." },
+    "lab_glows.b": {
+      "moods": ["easy"],
+      "how": "to the Captain, whom they like",
+      "en": "We've a new one in the tank, Captain. It glows when you sing.",
+      "he": "יש לנו אחד חדש במכל, קפטן. תשיר לו, והוא זוהר." },
+    "lab_glows.c": {
+      "moods": ["easy"],
+      "how": "to the Captain, whom they like",
+      "en": "Come by the laboratory, Captain. And whatever glows, don't touch it.",
+      "he": "תקפוץ למעבדה, קפטן. ומה שזוהר, לא לגעת." },
+    "i_know.a": {
+      "he": "אני יודעת." },
+    "not_humming.a": {
+      "he": "אני לא מזמזמת." }
+  },
+  "without": ["@name/Freya"]
+}

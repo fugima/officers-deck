@@ -1,0 +1,43 @@
+{
+  "who": "noah",
+  "name": { "en": "Noah, diver", "he": "נואה, צוללן" },
+  "about": "The diver, from Exmouth in the west of Australia, thirty-six. Says next to nothing, and it is always about something enormous.",
+  "manner": "laconic, easy, amused",
+  "like": "aquila",
+  "man": true,
+  "only": [
+    "morning.a", "hello.a", "evening.a", "morning_to", "hello_to", "evening_to", "friend_morning", "friend_hello",
+    "friend_evening", "cold", "bye.c", "bye.d", "greets_him.b", "greets_him.e", "greets_him.g", "after_you.b",
+    "after_you.d", "yields_one.a", "yields_one.c", "yields_one.e", "yields_many.b", "yields_many.d", "thanks.b", "thanks.d",
+    "same_way.a", "same_way.b", "full.c", "full.d", "cold_down.a", "quiet_sea", "for_once", "heard_pipes",
+    "take_coat", "long_watch", "long_enough", "always_soup", "still_meet", "stair_quicker", "every_time", "the_light",
+    "down_here", "warm_in_here", "breathe_less", "ask_tomorrow", "old_boots", "chess_who", "chess_guess", "chess_again",
+    "book_face", "shark_do", "core_hums", "to_the_new", "four_years", "then_it_hums", "what_colour", "not_paint",
+    "real_ones", "lunch_queue", "hard_over", "galley_light", "always_does", "was_me", "a_fish", "they_answer",
+    "my_cake", "jellyfish", "now_worried", "how_many", "shark_in_it", "front_door", "what_say", "hold_breath",
+    "report", "i_know", "since_when", "so_could_you", "no_name", "humming", "not_humming", "the_lift",
+    "it_was_five", "had_to", "calm_sea", "called_away", "yesterday", "forget_it", "all_right", "noticed",
+    "coffee_a", "say_again", "so", "yes", "long_way", "it_is", "hm"
+  ],
+  "instead": {
+    "cold_down.a": {
+      "en": "Cold down there today, Captain. Good cold.",
+      "he": "קר שם למטה היום, קפטן. קור טוב." },
+    "cold_down.b": {
+      "moods": ["easy"],
+      "how": "to the Captain, whom they like",
+      "en": "Two degrees at the keel, Captain. You get used to it.",
+      "he": "שתי מעלות ליד השדרית, קפטן. מתרגלים.",
+      "say": { "he": "שתי מעלות ליד השדרית, קפטן. מִתְרַגְּלִים." } },
+    "cold_down.c": {
+      "moods": ["easy"],
+      "how": "to the Captain, whom they like",
+      "en": "Something big went past me today, Captain. Very polite.",
+      "he": "משהו גדול עבר לידי היום, קפטן. מנומס מאוד." },
+    "to_the_new.a": {
+      "say": { "he": "את זה מְסַפְּרִים לכל החדשים." } },
+    "chess_who.a": {
+      "say": { "he": "מי ניצח אתמול בְּשַׁחְמָט? ניחוש אחד." } }
+  },
+  "without": ["@name/Noah"]
+}

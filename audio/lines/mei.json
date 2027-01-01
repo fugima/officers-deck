@@ -1,0 +1,45 @@
+{
+  "who": "mei",
+  "name": { "en": "Mei, watch", "he": "מיי, משמרת" },
+  "about": "On the watch, from Singapore, thirty-five. Exact and quiet; one short sentence, and it hits.",
+  "manner": "exact, quick, drily funny",
+  "like": "aquila",
+  "only": [
+    "morning.a", "hello.a", "evening.a", "morning_to", "hello_to", "evening_to", "friend_morning", "friend_hello",
+    "friend_evening", "cold", "bye.c", "bye.d", "greets_him.a", "greets_him.c", "greets_him.f", "after_you.b",
+    "after_you.d", "yields_one.a", "yields_one.c", "yields_one.e", "yields_many.b", "yields_many.d", "thanks.b", "thanks.d",
+    "same_way.a", "same_way.c", "full.c", "full.d", "watch_quiet.a", "watch_blows.a", "for_once", "heard_pipes",
+    "still_raining", "take_coat", "long_enough", "always_soup", "three_lifts", "still_meet", "every_time", "the_light",
+    "is_it_tuesday", "down_here", "breathe_less", "ask_tomorrow", "new_boots", "old_boots", "chess_guess", "book_face",
+    "shark", "shark_do", "shark_back", "to_the_new", "then_it_hums", "what_colour", "paint_sleeve", "not_paint",
+    "not_ask", "real_ones", "lunch_queue", "cruiser_in", "hard_over", "my_coffee", "always_does", "a_fish",
+    "talks_pumps", "they_answer", "they_run", "jellyfish", "how_many", "film_friday", "shark_in_it", "always_shark",
+    "what_say", "i_know", "so_could_you", "my_cup", "no_name", "my_name", "not_humming", "it_was_five",
+    "last_coffee", "had_to", "red_lamp", "called_away", "forget_it", "noticed", "coffee_a", "valve",
+    "say_again", "no", "so", "yes", "long_way", "it_is", "hm"
+  ],
+  "instead": {
+    "watch_quiet.a": {
+      "en": "All quiet, Captain. Two hundred and six contacts, all of them fish.",
+      "he": "הכול רגוע, קפטן. מאתיים ושישה מגעים, כולם דגים." },
+    "watch_quiet.b": {
+      "moods": ["easy"],
+      "how": "to the Captain, whom they like",
+      "en": "Nothing on my screen, Captain. I checked it twice.",
+      "he": "אין כלום על המסך שלי, קפטן. בדקתי פעמיים." },
+    "watch_blows.a": {
+      "en": "The wind is up, Captain. I'll tell you when it matters.",
+      "he": "הרוח עולה, קפטן. אני אגיד כשזה יהיה חשוב." },
+    "watch_blows.b": {
+      "moods": ["easy"],
+      "how": "to the Captain, whom they like",
+      "en": "It's getting rough, Captain. My tea agrees.",
+      "he": "נהיה סוער, קפטן. גם התה שלי אומר את זה.",
+      "say": { "he": "נהיה סוער, קפטן. גם הַתֵּה שלי אומר את זה." } },
+    "i_know.a": {
+      "he": "אני יודעת." },
+    "not_humming.a": {
+      "he": "אני לא מזמזמת." }
+  },
+  "without": ["@name/Mei"]
+}

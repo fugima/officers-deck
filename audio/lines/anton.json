@@ -1,0 +1,43 @@
+{
+  "who": "anton",
+  "name": { "en": "Anton, deck crew", "he": "אנטון, סיפון הטיסה" },
+  "about": "On the flight deck, from Durban in South Africa, twenty-eight. A sportsman; helps before he is asked.",
+  "manner": "friendly, open, ready to help",
+  "like": "aquila",
+  "man": true,
+  "only": [
+    "morning.a", "hello.a", "evening.a", "morning_to", "hello_to", "evening_to", "friend_morning", "friend_hello",
+    "friend_evening", "cold", "bye.a", "bye.b", "greets_him.c", "greets_him.e", "greets_him.h", "after_you.c",
+    "after_you.e", "yields_one.a", "yields_one.c", "yields_one.e", "yields_many.c", "yields_many.e", "thanks.c", "thanks.e",
+    "same_way.b", "same_way.c", "full.a", "full.b", "deck_cruiser.a", "deck_clear.a", "for_once", "terrace_blows",
+    "heard_pipes", "take_coat", "long_enough", "canteen_left", "always_soup", "still_meet", "every_time", "look_tired",
+    "the_light", "down_here", "breathe_less", "busy_day", "ask_tomorrow", "old_boots", "chess_guess", "asleep",
+    "book_face", "book_face_yes", "shark_do", "to_the_new", "then_it_hums", "painted_door", "what_colour", "nobody_dares",
+    "not_paint", "real_ones", "boat_two", "lunch_queue", "hard_over", "always_does", "light_keel", "a_fish",
+    "fish_blink", "they_answer", "jellyfish", "count_steps", "how_many", "start_again", "shark_in_it", "what_say",
+    "i_know", "at_meeting", "so_could_you", "no_name", "not_humming", "five_minutes", "it_was_five", "an_hour",
+    "had_to", "quay_in_way", "called_away", "forget_it", "was_short", "noticed", "coffee_q", "coffee_a",
+    "say_again", "so", "yes", "long_way", "it_is", "hm"
+  ],
+  "instead": {
+    "deck_cruiser.a": {
+      "en": "She's standing well, Captain. Not a scratch on her. I looked.",
+      "he": "היא עומדת טוב, קפטן. אין עליה שריטה. בדקתי." },
+    "deck_cruiser.b": {
+      "moods": ["easy"],
+      "how": "to the Captain, whom they like",
+      "en": "Lovely ship, your cruiser, Captain. If you ever need a hand with her, just shout.",
+      "he": "ספינה יפה, הסיירת שלך, קפטן. אם צריך עזרה איתה, רק תצעק." },
+    "deck_clear.a": {
+      "en": "The deck's wide open, Captain. Just say when.",
+      "he": "הסיפון פתוח לגמרי, קפטן. רק תגיד מתי." },
+    "deck_clear.b": {
+      "moods": ["easy"],
+      "how": "to the Captain, whom they like",
+      "en": "Nothing on the deck but the wind, Captain.",
+      "he": "אין כלום על הסיפון חוץ מרוח, קפטן." },
+    "painted_door.a": {
+      "say": { "he": "מישהו מרח צבע על הדלת של חדר הַמַּשְׁאֵבוֹת. החשד נופל על" } }
+  },
+  "without": ["@name/Anton"]
+}

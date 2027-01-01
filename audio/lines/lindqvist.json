@@ -1,0 +1,249 @@
+{
+  "who": "lindqvist",
+  "name": { "en": "Dr. Lindqvist", "he": "ד\"ר לינדקוויסט" },
+  "about": "Ship's doctor, from Sweden, forty-three. Dry, exact and kind: she says the unkind thing with a straight face and does the kind one without a word.",
+  "words": {
+  },
+  "groups": [
+    { "name": "In the med bay", "lines": [
+      { "id": "fit", "when": "The Captain looks in at the med bay", "act": "bay_work", "often": true,
+        "cues": ["Everyone aboard is fit for duty. Some of them even sleep."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "dry, without looking up",
+            "en": "Everyone aboard is fit for duty. Some of them even sleep.",
+            "he": "כולם על הסיפון כשירים. חלקם אפילו ישנים." },
+          { "id": "b", "moods": ["easy"], "how": "she means him",
+            "en": "Everybody has been in for a check this month. Everybody but one. Shall I say who?",
+            "he": "כולם היו אצלי לבדיקה החודש. כולם חוץ מאחד. להגיד מי?" },
+          { "id": "c", "moods": ["easy"], "how": "pleased, and hiding it",
+            "en": "An empty med bay. I could get used to this.",
+            "he": "מרפאה ריקה. לזה אני יכולה להתרגל." },
+          { "id": "d", "moods": ["tight"], "how": "laying out instruments, fast",
+            "en": "I have two beds and four hands' worth of work. Try not to bring me more.",
+            "he": "יש לי שתי מיטות ועבודה לארבע ידיים. תשתדל לא להביא לי עוד." },
+          { "id": "e", "moods": ["spent"], "how": "taking off her gloves",
+            "en": "Bruises, one burn, and a great many opinions. They will all be fine.",
+            "he": "סימנים כחולים, כוויה אחת, והמון דעות. כולם יהיו בסדר." }
+        ] },
+      { "id": "readings", "when": "She looks at the Captain's readings", "act": "bay_work", "often": true,
+        "cues": ["Your readings are remarkably stable for a hologram, Captain."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "teasing him, deadpan",
+            "en": "Your readings are remarkably stable for a hologram, Captain.",
+            "he": "אתה יציב להפליא בשביל הולוגרמה, קפטן." },
+          { "id": "b", "moods": ["easy"], "how": "professional interest",
+            "en": "No pulse, no fever, no appetite. In anybody else I would worry.",
+            "he": "בלי דופק, בלי חום, בלי תיאבון. אצל כל אחד אחר הייתי דואגת." },
+          { "id": "c", "moods": ["easy"], "how": "one eyebrow up",
+            "en": "Say aah. No, don't. I only wanted to see whether you would.",
+            "he": "תגיד אה. לא, לא חשוב. רק רציתי לראות אם תעשה את זה." },
+          { "id": "d", "moods": ["tight"], "how": "she has no time for him",
+            "en": "You are standing in my light, Captain. Out, please. Now.",
+            "he": "אתה מסתיר לי את האור, קפטן. החוצה, בבקשה. עכשיו." },
+          { "id": "e", "moods": ["spent"], "how": "looking at him closely",
+            "en": "And you? No, not the ship. You.",
+            "he": "ואתה? לא, לא הספינה. אתה." }
+        ] },
+      { "id": "bed", "when": "Beside the bed that is always made", "act": "bay_slate", "often": true,
+        "cues": ["I keep a bed made. Superstition."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "a short pause before the last word",
+            "en": "I always keep one bed made. Superstition.",
+            "he": "אני תמיד שומרת מיטה אחת מוצעת. ככה, בשביל המזל." },
+          { "id": "b", "moods": ["easy"], "how": "dry",
+            "en": "It is a very good bed. I hope you never find out.",
+            "he": "זו מיטה טובה מאוד. אני מקווה שלא תגלה אף פעם." },
+          { "id": "c", "moods": ["easy"], "how": "straightening the pillow",
+            "en": "Fresh sheets every morning. So far nobody has thanked me. Good.",
+            "he": "סדינים נקיים כל בוקר. עד עכשיו אף אחד לא הודה לי. טוב מאוד." },
+          { "id": "d", "moods": ["tight"], "how": "turning the lamp on over it",
+            "en": "The bed is ready. I would like it to stay empty.",
+            "he": "המיטה מוכנה. הייתי רוצה שהיא תישאר ריקה.",
+            "say": { "he": "המיטה מוכנה. הייתי רוצה שהיא תישאר רֵיקָה." } }
+        ] },
+      { "id": "excuse", "when": "The Captain stands in her way", "act": "aisle", "often": true,
+        "cues": ["Excuse me, Captain."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "polite, and going on at once",
+            "en": "Excuse me, Captain. Doctors first.",
+            "he": "סליחה, קפטן. רופאים קודם." },
+          { "id": "b", "moods": ["easy"], "how": "patient",
+            "en": "You are standing in a corridor, Captain. It is meant for walking.",
+            "he": "אתה עומד במסדרון, קפטן. הוא נועד להליכה." },
+          { "id": "c", "moods": ["loud"], "how": "sharp",
+            "en": "Out of my way, please!",
+            "he": "לזוז מהדרך, בבקשה!" }
+        ] }
+    ] },
+    { "name": "Elsewhere aboard", "lines": [
+      { "id": "pharmacy", "when": "Among the plants", "act": "garden", "often": true,
+        "cues": ["Half my pharmacy grows in this row."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "touching a leaf",
+            "en": "Half my pharmacy grows in this row.",
+            "he": "חצי מבית המרקחת שלי צומח כאן, בערוגה הזאת." },
+          { "id": "b", "moods": ["easy"], "how": "warning him, amused",
+            "en": "This one helps you sleep. That one helps you sleep for a very long time. Don't mix them up.",
+            "he": "זה עוזר לישון. וזה עוזר לישון הרבה מאוד זמן. אל תתבלבל ביניהם." },
+          { "id": "c", "moods": ["easy"], "how": "for once quite soft",
+            "en": "I come here when I have run out of patience. Plants never ask for a second opinion.",
+            "he": "אני באה לכאן כשנגמרת לי הסבלנות. צמחים אף פעם לא מבקשים דעה שנייה." }
+        ] },
+      { "id": "freezer", "when": "In Tanaka's laboratory", "act": "lab_freezer", "often": true,
+        "cues": ["Tanaka's cultures and mine share a freezer. We label everything."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "the last sentence slowly",
+            "en": "Tanaka's cultures and mine share a freezer. We label everything.",
+            "he": "התרביות של טנאקה והתרביות שלי חולקות מקפיא. אנחנו מסמנות הכול." },
+          { "id": "b", "moods": ["easy"], "how": "quite serious",
+            "en": "Something in there has moved since yesterday. I am told it is friendly.",
+            "he": "משהו שם זז מאז אתמול. אומרים לי שהוא ידידותי." },
+          { "id": "c", "moods": ["easy"], "how": "deadpan",
+            "en": "If you find ice cream in this freezer, Captain, it is not ice cream.",
+            "he": "אם תמצא גלידה במקפיא הזה, קפטן, זו לא גלידה." }
+        ] },
+      { "id": "meals", "when": "At the mess table", "act": "mess_table", "often": true,
+        "cues": ["Doctor's orders: sit down for your meals."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "an order, with a spoon in her hand",
+            "en": "Doctor's orders: sit down for your meals.",
+            "he": "הוראת רופאה: אוכלים בישיבה." },
+          { "id": "b", "moods": ["easy"], "how": "looking at his plate",
+            "en": "Coffee is not a meal. I have said so in writing.",
+            "he": "קפה הוא לא ארוחה. אמרתי את זה גם בכתב.",
+            "say": { "he": "קפה הוא לא ארוחה. אמרתי את זה גם בִּכְתָב." } },
+          { "id": "c", "moods": ["easy"], "how": "content, and surprised at it",
+            "en": "Marlow does more for the health of this crew than I do. Don't tell him.",
+            "he": "מארלו עושה בשביל הבריאות של הצוות יותר ממני. אל תגיד לו." },
+          { "id": "d", "moods": ["spent"], "how": "she has not eaten all day",
+            "en": "Ten minutes. If somebody faints, tell them to do it slowly.",
+            "he": "עשר דקות. אם מישהו מתעלף, תגיד לו שיעשה את זה לאט." }
+        ] }
+    ] },
+    { "name": "At his bedside", "lines": [
+      { "id": "wake_round", "when": "The Captain opens his eyes in the med bay", "act": "medbay", "heard": "wake",
+        "cues": ["He's coming round. Give him some room."],
+        "wordings": [
+          { "id": "a", "moods": ["easy", "hushed"], "how": "to the others, low and calm",
+            "en": "He's coming round. Give him some room.",
+            "he": "הוא מתעורר. תנו לו קצת אוויר." }
+        ] },
+      { "id": "wake_easy", "when": "He tries to move", "act": "medbay", "heard": "wake",
+        "cues": ["Easy now. You took a lot of laser down there."],
+        "wordings": [
+          { "id": "a", "moods": ["easy", "hushed"], "how": "gentle for once",
+            "en": "Easy now. You took a lot of laser down there.",
+            "he": "בעדינות. חטפת הרבה לייזר שם למטה." }
+        ] },
+      { "id": "wake_not_fine", "when": "He says that he is fine", "act": "medbay", "heard": "wake",
+        "cues": ["You are not fine. Lie back down, sir!"],
+        "wordings": [
+          { "id": "a", "moods": ["easy", "tight"], "how": "she will not discuss it",
+            "en": "You are not fine. Lie back down, sir!",
+            "he": "אתה לא בסדר. תשכב בחזרה, קפטן!" }
+        ] }
+    ] },
+    { "name": "At the chess board", "lines": [
+      { "id": "chess_sit", "when": "She sits down to a game", "act": "chess",
+        "cues": ["Doctor's orders: half an hour away from the bridge. White or black?"],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "as if writing a prescription",
+            "en": "Doctor's orders: half an hour away from the bridge. White or black?",
+            "he": "הוראת רופאה: חצי שעה רחוק מהגשר. לבן או שחור?" },
+          { "id": "b", "moods": ["easy"], "how": "folding her hands",
+            "en": "Good. Let us see how that head of yours is working.",
+            "he": "יופי. בוא נראה איך הראש שלך עובד." }
+        ] },
+      { "id": "chess_again", "when": "An old game goes on", "act": "chess",
+        "cues": ["The patient is stable. Shall we go on?"],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "bending over the board",
+            "en": "The patient is stable. Shall we go on?",
+            "he": "המטופל יציב. נמשיך?" }
+        ] },
+      { "id": "chess_take", "when": "She takes a piece", "act": "chess", "often": true,
+        "cues": ["A clean removal.",
+          "It won't feel a thing."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "professional",
+            "en": "A clean removal.",
+            "he": "ניתוח נקי." },
+          { "id": "b", "moods": ["easy"], "how": "soothing",
+            "en": "It won't feel a thing.",
+            "he": "הוא לא ירגיש כלום." },
+          { "id": "c", "moods": ["easy"], "how": "putting it aside with two fingers",
+            "en": "Next patient, please.",
+            "he": "המטופל הבא, בבקשה." }
+        ] },
+      { "id": "chess_loses", "when": "She loses a piece", "act": "chess", "often": true,
+        "cues": ["I'll live.",
+          "That will leave a scar."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "unmoved",
+            "en": "I'll live.",
+            "he": "אני אשרוד." },
+          { "id": "b", "moods": ["easy"], "how": "looking at the gap",
+            "en": "That will leave a scar.",
+            "he": "זה ישאיר צלקת." },
+          { "id": "c", "moods": ["easy"], "how": "respect, coolly",
+            "en": "Ouch. Clean cut, though.",
+            "he": "איי. אבל חתך נקי." }
+        ] },
+      { "id": "chess_check", "when": "She gives check", "act": "chess", "often": true,
+        "cues": ["Check. Does it hurt when I do that?"],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "with clinical interest",
+            "en": "Check. Does it hurt when I do that?",
+            "he": "שח. כואב כשאני עושה את זה?" },
+          { "id": "b", "moods": ["easy"], "how": "softly",
+            "en": "Check. Breathe in. Hold it.",
+            "he": "שח. לשאוף. להחזיק." }
+        ] },
+      { "id": "chess_checked", "when": "She is in check", "act": "chess", "often": true,
+        "cues": ["My pulse is up. Interesting."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "observing herself",
+            "en": "My pulse is up. Interesting.",
+            "he": "הדופק שלי מתחיל לעלות. מעניין." },
+          { "id": "b", "moods": ["easy"], "how": "narrowing her eyes",
+            "en": "I did not order that.",
+            "he": "את זה אני לא הזמנתי." }
+        ] },
+      { "id": "chess_win", "when": "She wins", "act": "chess",
+        "cues": ["Checkmate. Time of death, just now."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "looking at her watch",
+            "en": "Checkmate. Time of death, just now.",
+            "he": "מט. שעת המוות: עכשיו." },
+          { "id": "b", "moods": ["easy"], "how": "a hand on his arm",
+            "en": "Checkmate. Drink some water. It passes.",
+            "he": "מט. תשתה קצת מים. זה עובר." }
+        ] },
+      { "id": "chess_lose", "when": "She loses", "act": "chess",
+        "cues": ["No signs of life. You've a steady hand, Captain."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "impressed",
+            "en": "No signs of life. You have a steady hand, Captain.",
+            "he": "אין סימני חיים. יש לך יד יציבה, קפטן." },
+          { "id": "b", "moods": ["easy"], "how": "almost a smile",
+            "en": "Well. You are healthier than you look.",
+            "he": "ובכן. אתה בריא יותר ממה שחשבתי." }
+        ] },
+      { "id": "chess_draw", "when": "A draw", "act": "chess",
+        "cues": ["Both parties recovering well."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "closing the file",
+            "en": "A draw. Both patients are recovering well.",
+            "he": "תיקו. שני המטופלים מתאוששים יפה.",
+            "say": { "he": "תֵּיְקוּ. שני המטופלים מתאוששים יפה." } }
+        ] },
+      { "id": "chess_on", "when": "She does not want a draw yet", "act": "chess",
+        "cues": ["Not yet, Captain. Let's play on."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "she decides when",
+            "en": "Not yet. I haven't finished the examination.",
+            "he": "עוד לא. לא סיימתי את הבדיקה." }
+        ] }
+    ] }
+  ]
+}

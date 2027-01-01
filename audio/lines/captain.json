@@ -1,0 +1,168 @@
+{
+  "who": "captain",
+  "name": { "en": "The Captain", "he": "הקפטן" },
+  "about": "Yourself. Fifty-nine, grey, at ease with command: low, warm, short. He says things once. A dry joke when it is worst.",
+  "words": {
+  },
+  "groups": [
+    { "name": "In Aquila's lift", "lines": [
+      { "id": "up_crown", "when": "He takes the lift up to the observation deck", "act": "lift",
+        "cues": ["Up to the observation deck."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "to whoever is in the lift, friendly and short",
+            "en": "Up to the observation deck.",
+            "he": "למעלה, לסיפון התצפית." }
+        ] },
+      { "id": "up_terrace", "when": "He takes the lift up to the terrace", "act": "lift",
+        "cues": ["Up to the terrace."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "to whoever is in the lift, friendly and short",
+            "en": "Up to the terrace.",
+            "he": "למעלה, למרפסת." }
+        ] },
+      { "id": "down_terrace", "when": "He takes the lift down to the terrace", "act": "lift",
+        "cues": ["Down to the terrace."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "to whoever is in the lift, friendly and short",
+            "en": "Down to the terrace.",
+            "he": "למטה, למרפסת." }
+        ] },
+      { "id": "up_command", "when": "He takes the lift up to the command deck", "act": "lift",
+        "cues": ["Up to the command deck."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "to whoever is in the lift, friendly and short",
+            "en": "Up to the command deck.",
+            "he": "למעלה, לסיפון הפיקוד." }
+        ] },
+      { "id": "down_command", "when": "He takes the lift down to the command deck", "act": "lift",
+        "cues": ["Down to the command deck."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "to whoever is in the lift, friendly and short",
+            "en": "Down to the command deck.",
+            "he": "למטה, לסיפון הפיקוד." }
+        ] },
+      { "id": "up_flight", "when": "He takes the lift up to the flight deck", "act": "lift",
+        "cues": ["Up to the flight deck."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "to whoever is in the lift, friendly and short",
+            "en": "Up to the flight deck.",
+            "he": "למעלה, לסיפון הטיסה." }
+        ] },
+      { "id": "down_flight", "when": "He takes the lift down to the flight deck", "act": "lift",
+        "cues": ["Down to the flight deck."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "to whoever is in the lift, friendly and short",
+            "en": "Down to the flight deck.",
+            "he": "למטה, לסיפון הטיסה." }
+        ] },
+      { "id": "up_roof", "when": "He takes the lift up to the hull roof", "act": "lift",
+        "cues": ["Up to the hull roof."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "to whoever is in the lift, friendly and short",
+            "en": "Up to the hull roof.",
+            "he": "למעלה, לגג." }
+        ] },
+      { "id": "down_roof", "when": "He takes the lift down to the hull roof", "act": "lift",
+        "cues": ["Down to the hull roof."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "to whoever is in the lift, friendly and short",
+            "en": "Down to the hull roof.",
+            "he": "למטה, לגג." }
+        ] },
+      { "id": "up_harbour", "when": "He takes the lift up to the docks", "act": "lift",
+        "cues": ["Up to the docks."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "to whoever is in the lift, friendly and short",
+            "en": "Up to the docks.",
+            "he": "למעלה, לרציפים." }
+        ] },
+      { "id": "down_harbour", "when": "He takes the lift down to the docks", "act": "lift",
+        "cues": ["Down to the docks."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "to whoever is in the lift, friendly and short",
+            "en": "Down to the docks.",
+            "he": "למטה, לרציפים." }
+        ] },
+      { "id": "up_habitat", "when": "He takes the lift up to the habitat", "act": "lift",
+        "cues": ["Up to the habitat."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "to whoever is in the lift, friendly and short",
+            "en": "Up to the habitat.",
+            "he": "למעלה, למגורים." }
+        ] },
+      { "id": "down_habitat", "when": "He takes the lift down to the habitat", "act": "lift",
+        "cues": ["Down to the habitat."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "to whoever is in the lift, friendly and short",
+            "en": "Down to the habitat.",
+            "he": "למטה, למגורים." }
+        ] },
+      { "id": "up_keel", "when": "He takes the lift up to the keel core", "act": "lift",
+        "cues": ["Up to the keel core."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "to whoever is in the lift, friendly and short",
+            "en": "Up to the keel core.",
+            "he": "למעלה, לליבת השדרית." }
+        ] },
+      { "id": "down_keel", "when": "He takes the lift down to the keel core", "act": "lift",
+        "cues": ["Down to the keel core."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "to whoever is in the lift, friendly and short",
+            "en": "Down to the keel core.",
+            "he": "למטה, לליבת השדרית.",
+            "say": { "he": "למטה, לְלִיבַּת השדרית." } }
+        ] },
+      { "id": "up_deep", "when": "He takes the lift up to the open water under the keel", "act": "lift",
+        "cues": ["Up to the open water under the keel."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "to whoever is in the lift, friendly and short",
+            "en": "Up to the open water under the keel.",
+            "he": "למעלה, למים הפתוחים שמתחת לשדרית." }
+        ] },
+      { "id": "down_deep", "when": "He takes the lift down to the open water under the keel", "act": "lift",
+        "cues": ["Down to the open water under the keel."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "to whoever is in the lift, friendly and short",
+            "en": "Down to the open water under the keel.",
+            "he": "למטה, למים הפתוחים שמתחת לשדרית." }
+        ] },
+      { "id": "down_core", "when": "He takes the lift down to the Core", "act": "lift",
+        "cues": ["Down to the Core."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "to whoever is in the lift, friendly and short",
+            "en": "Down to the Core.",
+            "he": "למטה, לליבה." }
+        ] },
+      { "id": "lift_next", "when": "The others will not want to go there", "act": "lift",
+        "cues": ["You will want the next one."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "considerate",
+            "en": "You will want the next one.",
+            "he": "עדיף לכם לחכות לבאה." }
+        ] },
+      { "id": "lift_first", "when": "He lets them off first", "act": "lift",
+        "cues": ["I will let you off first."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "considerate",
+            "en": "I will let you off first.",
+            "he": "קודם אתם יורדים." }
+        ] }
+    ] },
+    { "name": "In the med bay", "lines": [
+      { "id": "wake_fine", "when": "He has just woken up", "act": "medbay", "heard": "wake",
+        "cues": ["I'm fine. Help me up."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "hoarse, already trying to sit up",
+            "en": "I'm fine. Help me up.",
+            "he": "אני בסדר. תעזרו לי לקום." }
+        ] },
+      { "id": "wake_neither", "when": "He is told that the vault is not going anywhere", "act": "medbay", "heard": "wake",
+        "cues": ["Neither am I. Not lying down."],
+        "wordings": [
+          { "id": "a", "moods": ["easy"], "how": "dry, stubborn",
+            "en": "Neither am I. Not lying down.",
+            "he": "גם אני לא. לא בשכיבה." }
+        ] }
+    ] }
+  ]
+}
